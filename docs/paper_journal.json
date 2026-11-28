@@ -248,11 +248,17 @@
         "gate",
         "bitget"
       ],
-      "state": "open",
-      "last_price_usdt": 2.03255,
-      "best_return_percent": 0,
+      "state": "closed",
+      "last_price_usdt": 2.6941,
+      "best_return_percent": 32.54778480234188,
       "worst_return_percent": 0,
-      "eligible_for_real_trade": false
+      "eligible_for_real_trade": false,
+      "last_seen_utc": "2026-11-28T23:22:02.367633+00:00",
+      "closed_at_utc": "2026-11-28T23:22:02.367633+00:00",
+      "close_reference_usdt": 2.6941,
+      "exit_reason": "target_observed",
+      "net_pnl_percent": 32.04778,
+      "note": "Observed checkpoint price, not true intrabar stop/target execution; may overstate realizable fills."
     }
   ]
 }
