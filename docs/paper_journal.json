@@ -269,12 +269,17 @@
         "okx",
         "bitget"
       ],
-      "state": "open",
-      "last_price_usdt": 0.2819,
+      "state": "closed",
+      "last_price_usdt": 0.2789,
       "best_return_percent": 2.085505735140769,
-      "worst_return_percent": -2.0159888773027546,
+      "worst_return_percent": -3.058741744873139,
       "eligible_for_real_trade": false,
-      "last_seen_utc": "2026-11-29T04:42:46.951165+00:00"
+      "last_seen_utc": "2026-11-29T05:45:34.096052+00:00",
+      "closed_at_utc": "2026-11-29T05:45:34.096052+00:00",
+      "close_reference_usdt": 0.2789,
+      "exit_reason": "stop_observed",
+      "net_pnl_percent": -3.55874,
+      "note": "Observed checkpoint price, not true intrabar stop/target execution; may overstate realizable fills."
     }
   ]
 }

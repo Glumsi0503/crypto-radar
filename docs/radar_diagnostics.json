@@ -1,72 +1,27 @@
 {
-  "generated_at_utc": "2026-11-29T04:42:47.201540+00:00",
-  "latest_generated_at_utc": "2026-11-29T04:41:54+00:00",
-  "latest_age_minutes": 0.89,
+  "generated_at_utc": "2026-11-29T05:45:34.350393+00:00",
+  "latest_generated_at_utc": "2026-11-29T05:44:36+00:00",
+  "latest_age_minutes": 0.97,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
-    "checks": 156,
-    "valid": 141,
-    "volume_1_8x": 47,
-    "invalid": 15,
-    "invalid_ValueError": 8,
-    "invalid_HTTPError": 7,
-    "gain_1_5": 2,
-    "single_venue_early": 2,
-    "single_venue_momentum": 1
+    "checks": 150,
+    "valid": 137,
+    "volume_1_8x": 18,
+    "invalid": 13,
+    "invalid_ValueError": 6,
+    "invalid_HTTPError": 7
   },
-  "single_venue_watchlist": [
-    {
-      "symbol": "TAGUSDT",
-      "venue": "bitget",
-      "candle_start_utc": "2026-11-29T04:15:00+00:00",
-      "gain_percent": 2.65968,
-      "volume_multiplier": 9.3576,
-      "quote_volume_usdt": 51224.5,
-      "reference_price_usdt": 0.00056431,
-      "two_venue_confirmed": false,
-      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
-      "not_a_buy_signal": true
-    },
-    {
-      "symbol": "TAGUSDT",
-      "venue": "gate",
-      "candle_start_utc": "2026-11-29T04:15:00+00:00",
-      "gain_percent": 2.33696,
-      "volume_multiplier": 5.7179,
-      "quote_volume_usdt": 69075.9,
-      "reference_price_usdt": 0.0005649,
-      "two_venue_confirmed": false,
-      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
-      "not_a_buy_signal": true
-    }
-  ],
-  "single_venue_watchlist_total": 2,
-  "discovery_status": "ok",
+  "single_venue_watchlist": [],
+  "single_venue_watchlist_total": 0,
+  "discovery_status": "no_correlated_candidates",
   "discovery_diagnostics": {
-    "gate_shortlist": 19,
-    "ticker_correlated": 6,
+    "gate_shortlist": 18,
+    "ticker_correlated": 0,
     "okx_bitget_pairs": 0,
-    "candle_checked": 6,
-    "candle_rejected": [
-      {
-        "symbol": "BTWUSDT",
-        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "GRAMUSDT",
-        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "WLDUSDT",
-        "reason": "ValueError: okx:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "BNBUSDT",
-        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
-      }
-    ],
-    "validated": 2
+    "candle_checked": 0,
+    "candle_rejected": [],
+    "validated": 0
   },
   "discovery_venue_fetch_errors": {},
   "discovery_venues_reached": [
