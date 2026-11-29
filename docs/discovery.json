@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T07:59:49+00:00",
+  "generated_at_utc": "2026-11-29T08:55:40+00:00",
   "source_urls": {
     "gate": "https://api.gateio.ws/api/v4/spot/tickers",
     "okx": "https://www.okx.com/api/v5/market/tickers?instType=SPOT",
@@ -24,18 +24,14 @@
     "okx"
   ],
   "diagnostics": {
-    "gate_shortlist": 19,
-    "ticker_correlated": 2,
+    "gate_shortlist": 20,
+    "ticker_correlated": 1,
     "okx_bitget_pairs": 0,
-    "candle_checked": 2,
+    "candle_checked": 1,
     "candle_rejected": [
       {
-        "symbol": "GRAMUSDT",
-        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
-      },
-      {
         "symbol": "USD1USDT",
-        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+        "reason": "ValueError: okx:insufficient_closed_15m_quote_volume"
       }
     ],
     "validated": 0
