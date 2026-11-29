@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-11-29T00:08:20.821845+00:00",
+  "generated_at_utc": "2026-11-29T01:19:12.775799+00:00",
   "research_only": true,
   "no_actual_orders_or_fills": true,
   "fee_assumption_roundtrip_percent": 0.5,
   "slippage_modelled": false,
-  "observation_count": 58,
+  "observation_count": 59,
   "checkpoint_summary": {
     "0.25h": {
       "observed": 0,
-      "missed": 56,
+      "missed": 57,
       "median_net_percent": null,
       "positive_fraction": null,
       "sufficient_sample": false
@@ -21,10 +21,10 @@
       "sufficient_sample": false
     },
     "1h": {
-      "observed": 38,
+      "observed": 39,
       "missed": 18,
-      "median_net_percent": -0.1667,
-      "positive_fraction": 0.3947,
+      "median_net_percent": -0.158,
+      "positive_fraction": 0.4103,
       "sufficient_sample": true
     },
     "2h": {
@@ -75,9 +75,9 @@
           "wins": 0
         },
         "1h": {
-          "n": 0,
-          "mean_net": null,
-          "wins": 0
+          "n": 1,
+          "mean_net": 1.5855,
+          "wins": 1
         },
         "2h": {
           "n": 0,
@@ -112,9 +112,9 @@
           "wins": 0
         },
         "1h": {
-          "n": 0,
-          "mean_net": null,
-          "wins": 0
+          "n": 1,
+          "mean_net": 1.5855,
+          "wins": 1
         },
         "2h": {
           "n": 0,
@@ -186,9 +186,9 @@
           "wins": 0
         },
         "1h": {
-          "n": 0,
-          "mean_net": null,
-          "wins": 0
+          "n": 1,
+          "mean_net": 1.5855,
+          "wins": 1
         },
         "2h": {
           "n": 0,
@@ -350,6 +350,13 @@
       },
       {
         "first_seen_minute_utc": "2026-11-29T00:08",
+        "simultaneous_events": 1,
+        "observed_4h": 0,
+        "positive_4h": 0,
+        "mean_net_4h": null
+      },
+      {
+        "first_seen_minute_utc": "2026-11-29T01:19",
         "simultaneous_events": 1,
         "observed_4h": 0,
         "positive_4h": 0,

@@ -1,63 +1,36 @@
 {
-  "generated_at_utc": "2026-11-29T00:08:20.889050+00:00",
-  "latest_generated_at_utc": "2026-11-29T00:07:25+00:00",
-  "latest_age_minutes": 0.93,
+  "generated_at_utc": "2026-11-29T01:19:12.878670+00:00",
+  "latest_generated_at_utc": "2026-11-29T01:18:12+00:00",
+  "latest_age_minutes": 1.01,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
     "checks": 150,
     "valid": 137,
-    "volume_1_8x": 8,
+    "volume_1_8x": 18,
     "invalid": 13,
     "invalid_ValueError": 6,
     "invalid_HTTPError": 7,
-    "gain_1_5": 3,
-    "single_venue_early": 3,
-    "single_venue_momentum": 1,
-    "two_venue_early": 1
+    "gain_1_5": 3
   },
   "single_venue_watchlist": [
     {
       "symbol": "ONDOUSDT",
-      "venue": "bitget",
-      "candle_start_utc": "2026-11-28T23:45:00+00:00",
-      "gain_percent": 2.8164,
-      "volume_multiplier": 79.6387,
-      "quote_volume_usdt": 3713266.01,
-      "reference_price_usdt": 0.2884,
-      "two_venue_confirmed": false,
-      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
-      "not_a_buy_signal": true
-    },
-    {
-      "symbol": "ONDOUSDT",
       "venue": "okx",
-      "candle_start_utc": "2026-11-28T23:45:00+00:00",
-      "gain_percent": 2.35378,
-      "volume_multiplier": 53.7262,
-      "quote_volume_usdt": 336167.04,
-      "reference_price_usdt": 0.287,
-      "two_venue_confirmed": false,
-      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
-      "not_a_buy_signal": true
-    },
-    {
-      "symbol": "ONDOUSDT",
-      "venue": "gate",
-      "candle_start_utc": "2026-11-28T23:45:00+00:00",
-      "gain_percent": 2.46077,
-      "volume_multiplier": 25.9976,
-      "quote_volume_usdt": 79979.56,
-      "reference_price_usdt": 0.2873,
+      "candle_start_utc": "2026-11-29T01:00:00+00:00",
+      "gain_percent": 1.55655,
+      "volume_multiplier": 1.7012,
+      "quote_volume_usdt": 166152.09,
+      "reference_price_usdt": 0.2936,
       "two_venue_confirmed": false,
       "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
       "not_a_buy_signal": true
     }
   ],
-  "single_venue_watchlist_total": 3,
+  "single_venue_watchlist_total": 1,
   "discovery_status": "no_correlated_candidates",
   "discovery_diagnostics": {
-    "gate_shortlist": 21,
+    "gate_shortlist": 20,
     "ticker_correlated": 0,
     "okx_bitget_pairs": 0,
     "candle_checked": 0,
@@ -71,7 +44,7 @@
     "okx"
   ],
   "feed_current_candidates": 1,
-  "feed_recent_events_3h": 2,
+  "feed_recent_events_3h": 3,
   "trade_ready": false,
   "auto_push_connected": false,
   "note": "Diagnostic counts only. No independent live validation, fills or trading signals."
