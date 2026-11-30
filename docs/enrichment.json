@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-30T10:07:48+00:00",
+  "generated_at_utc": "2026-11-30T11:20:05+00:00",
   "research_only": true,
   "exchange_availability_status": "NOT_CHECKED",
   "alerts_permitted": false,
@@ -11,16 +11,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:53+00:00",
+      "queried_at_utc": "2026-11-30T11:19:11+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 59271.8,
-        "last_bar_change_percent": -0.48004,
-        "last_bar_quote_volume_usdt": 11422693.89,
-        "observed_period_change_percent": -0.35121
+        "latest_close_usdt": 59693.9,
+        "last_bar_change_percent": 0.71197,
+        "last_bar_quote_volume_usdt": 19337972.13,
+        "observed_period_change_percent": 0.59182
       }
     },
     {
@@ -28,16 +28,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=BTC_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:53+00:00",
+      "queried_at_utc": "2026-11-30T11:19:11+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 59267.0,
-        "last_bar_change_percent": -0.48943,
-        "last_bar_quote_volume_usdt": 27959487.5,
-        "observed_period_change_percent": -0.36179
+        "latest_close_usdt": 59693.7,
+        "last_bar_change_percent": 0.71962,
+        "last_bar_quote_volume_usdt": 23189425.84,
+        "observed_period_change_percent": 0.58962
       }
     },
     {
@@ -45,7 +45,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:54+00:00",
+      "queried_at_utc": "2026-11-30T11:19:12+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -62,7 +62,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=BTC_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:54+00:00",
+      "queried_at_utc": "2026-11-30T11:19:12+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -79,16 +79,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=ETH-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:55+00:00",
+      "queried_at_utc": "2026-11-30T11:19:13+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 1649.21,
-        "last_bar_change_percent": -0.55115,
-        "last_bar_quote_volume_usdt": 2574498.7,
-        "observed_period_change_percent": 0.03154
+        "latest_close_usdt": 1665.65,
+        "last_bar_change_percent": 0.99623,
+        "last_bar_quote_volume_usdt": 3055811.89,
+        "observed_period_change_percent": 1.12438
       }
     },
     {
@@ -96,16 +96,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ETH_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:55+00:00",
+      "queried_at_utc": "2026-11-30T11:19:13+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 1649.42,
-        "last_bar_change_percent": -0.54328,
-        "last_bar_quote_volume_usdt": 5743343.51,
-        "observed_period_change_percent": 0.04124
+        "latest_close_usdt": 1665.52,
+        "last_bar_change_percent": 0.99202,
+        "last_bar_quote_volume_usdt": 7352648.91,
+        "observed_period_change_percent": 1.11956
       }
     },
     {
@@ -113,7 +113,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=ETH-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:56+00:00",
+      "queried_at_utc": "2026-11-30T11:19:13+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -130,7 +130,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ETH_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:56+00:00",
+      "queried_at_utc": "2026-11-30T11:19:14+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -147,16 +147,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=SOL-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:56+00:00",
+      "queried_at_utc": "2026-11-30T11:19:14+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 71.25,
-        "last_bar_change_percent": -0.5305,
-        "last_bar_quote_volume_usdt": 718976.85,
-        "observed_period_change_percent": 1.09251
+        "latest_close_usdt": 71.76,
+        "last_bar_change_percent": 0.71579,
+        "last_bar_quote_volume_usdt": 809704.0,
+        "observed_period_change_percent": 1.67186
       }
     },
     {
@@ -164,16 +164,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SOL_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:57+00:00",
+      "queried_at_utc": "2026-11-30T11:19:14+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 71.23,
-        "last_bar_change_percent": -0.55843,
-        "last_bar_quote_volume_usdt": 1983558.73,
-        "observed_period_change_percent": 1.06413
+        "latest_close_usdt": 71.75,
+        "last_bar_change_percent": 0.70175,
+        "last_bar_quote_volume_usdt": 2513201.3,
+        "observed_period_change_percent": 1.68651
       }
     },
     {
@@ -181,7 +181,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=SOL-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:57+00:00",
+      "queried_at_utc": "2026-11-30T11:19:15+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -198,7 +198,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SOL_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:58+00:00",
+      "queried_at_utc": "2026-11-30T11:19:15+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -215,16 +215,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=LINK-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:58+00:00",
+      "queried_at_utc": "2026-11-30T11:19:16+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 9.006,
-        "last_bar_change_percent": -0.51916,
-        "last_bar_quote_volume_usdt": 140100.5,
-        "observed_period_change_percent": -0.88048
+        "latest_close_usdt": 9.101,
+        "last_bar_change_percent": 1.03242,
+        "last_bar_quote_volume_usdt": 155600.87,
+        "observed_period_change_percent": 0.68592
       }
     },
     {
@@ -232,16 +232,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=LINK_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:58+00:00",
+      "queried_at_utc": "2026-11-30T11:19:16+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 9.005,
-        "last_bar_change_percent": -0.59609,
-        "last_bar_quote_volume_usdt": 754777.29,
-        "observed_period_change_percent": -0.88057
+        "latest_close_usdt": 9.101,
+        "last_bar_change_percent": 1.03242,
+        "last_bar_quote_volume_usdt": 686533.94,
+        "observed_period_change_percent": 0.68592
       }
     },
     {
@@ -249,7 +249,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=LINK-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:59+00:00",
+      "queried_at_utc": "2026-11-30T11:19:18+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -266,7 +266,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=LINK_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:06:59+00:00",
+      "queried_at_utc": "2026-11-30T11:19:18+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -283,16 +283,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=AAVE-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:00+00:00",
+      "queried_at_utc": "2026-11-30T11:19:19+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 91.79,
-        "last_bar_change_percent": -0.73537,
-        "last_bar_quote_volume_usdt": 50546.19,
-        "observed_period_change_percent": -0.42309
+        "latest_close_usdt": 92.71,
+        "last_bar_change_percent": 0.98029,
+        "last_bar_quote_volume_usdt": 14139.74,
+        "observed_period_change_percent": 0.74984
       }
     },
     {
@@ -300,16 +300,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=AAVE_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:00+00:00",
+      "queried_at_utc": "2026-11-30T11:19:19+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 91.86,
-        "last_bar_change_percent": -0.71336,
-        "last_bar_quote_volume_usdt": 328640.41,
-        "observed_period_change_percent": -0.34715
+        "latest_close_usdt": 92.76,
+        "last_bar_change_percent": 0.95777,
+        "last_bar_quote_volume_usdt": 128043.3,
+        "observed_period_change_percent": 0.79322
       }
     },
     {
@@ -317,7 +317,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=AAVE-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:01+00:00",
+      "queried_at_utc": "2026-11-30T11:19:20+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -334,7 +334,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=AAVE_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:01+00:00",
+      "queried_at_utc": "2026-11-30T11:19:20+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -351,16 +351,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=UNI-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:01+00:00",
+      "queried_at_utc": "2026-11-30T11:19:20+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 4.615,
-        "last_bar_change_percent": -0.53879,
-        "last_bar_quote_volume_usdt": 127030.69,
-        "observed_period_change_percent": -1.07181
+        "latest_close_usdt": 4.68,
+        "last_bar_change_percent": 1.40845,
+        "last_bar_quote_volume_usdt": 135659.95,
+        "observed_period_change_percent": 0.27855
       }
     },
     {
@@ -368,16 +368,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=UNI_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:02+00:00",
+      "queried_at_utc": "2026-11-30T11:19:21+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 4.617,
-        "last_bar_change_percent": -0.51713,
-        "last_bar_quote_volume_usdt": 97196.04,
-        "observed_period_change_percent": -0.96525
+        "latest_close_usdt": 4.679,
+        "last_bar_change_percent": 1.27706,
+        "last_bar_quote_volume_usdt": 168825.09,
+        "observed_period_change_percent": 0.30011
       }
     },
     {
@@ -385,7 +385,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=UNI-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:02+00:00",
+      "queried_at_utc": "2026-11-30T11:19:21+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -402,7 +402,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=UNI_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:02+00:00",
+      "queried_at_utc": "2026-11-30T11:19:21+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -419,16 +419,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=AVAX-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:03+00:00",
+      "queried_at_utc": "2026-11-30T11:19:22+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 6.375,
-        "last_bar_change_percent": -0.29715,
-        "last_bar_quote_volume_usdt": 39401.98,
-        "observed_period_change_percent": -1.07076
+        "latest_close_usdt": 6.454,
+        "last_bar_change_percent": 1.17573,
+        "last_bar_quote_volume_usdt": 125270.01,
+        "observed_period_change_percent": 0.23296
       }
     },
     {
@@ -436,16 +436,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=AVAX_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:04+00:00",
+      "queried_at_utc": "2026-11-30T11:19:22+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 6.375,
-        "last_bar_change_percent": -0.32833,
-        "last_bar_quote_volume_usdt": 5322.7,
-        "observed_period_change_percent": -1.07076
+        "latest_close_usdt": 6.452,
+        "last_bar_change_percent": 1.16024,
+        "last_bar_quote_volume_usdt": 14090.75,
+        "observed_period_change_percent": 0.18634
       }
     },
     {
@@ -453,7 +453,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=AVAX-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:04+00:00",
+      "queried_at_utc": "2026-11-30T11:19:23+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -470,7 +470,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=AVAX_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:05+00:00",
+      "queried_at_utc": "2026-11-30T11:19:23+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -487,16 +487,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=NEAR-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:05+00:00",
+      "queried_at_utc": "2026-11-30T11:19:24+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 2.988,
-        "last_bar_change_percent": -0.16706,
-        "last_bar_quote_volume_usdt": 214438.15,
-        "observed_period_change_percent": 1.52905
+        "latest_close_usdt": 3.008,
+        "last_bar_change_percent": 0.63566,
+        "last_bar_quote_volume_usdt": 254386.03,
+        "observed_period_change_percent": 2.38257
       }
     },
     {
@@ -504,16 +504,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=NEAR_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:06+00:00",
+      "queried_at_utc": "2026-11-30T11:19:24+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 2.988,
-        "last_bar_change_percent": -0.2004,
-        "last_bar_quote_volume_usdt": 325552.51,
-        "observed_period_change_percent": 1.52905
+        "latest_close_usdt": 3.006,
+        "last_bar_change_percent": 0.63609,
+        "last_bar_quote_volume_usdt": 466729.01,
+        "observed_period_change_percent": 2.3145
       }
     },
     {
@@ -521,7 +521,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=NEAR-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:06+00:00",
+      "queried_at_utc": "2026-11-30T11:19:24+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -538,7 +538,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=NEAR_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:06+00:00",
+      "queried_at_utc": "2026-11-30T11:19:25+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -555,16 +555,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=ATOM-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:07+00:00",
+      "queried_at_utc": "2026-11-30T11:19:25+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 1.169,
-        "last_bar_change_percent": -1.18343,
-        "last_bar_quote_volume_usdt": 26717.97,
-        "observed_period_change_percent": -1.51643
+        "latest_close_usdt": 1.181,
+        "last_bar_change_percent": 0.94017,
+        "last_bar_quote_volume_usdt": 9781.76,
+        "observed_period_change_percent": -0.33755
       }
     },
     {
@@ -572,16 +572,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ATOM_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:07+00:00",
+      "queried_at_utc": "2026-11-30T11:19:25+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 1.168,
-        "last_bar_change_percent": -1.10076,
-        "last_bar_quote_volume_usdt": 927.0,
-        "observed_period_change_percent": -1.60067
+        "latest_close_usdt": 1.186,
+        "last_bar_change_percent": 1.19454,
+        "last_bar_quote_volume_usdt": 483.45,
+        "observed_period_change_percent": 0.16892
       }
     },
     {
@@ -589,7 +589,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=ATOM-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:08+00:00",
+      "queried_at_utc": "2026-11-30T11:19:26+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -606,7 +606,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ATOM_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:08+00:00",
+      "queried_at_utc": "2026-11-30T11:19:26+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -623,16 +623,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=INJ-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:09+00:00",
+      "queried_at_utc": "2026-11-30T11:19:27+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 5.851,
-        "last_bar_change_percent": -1.29892,
-        "last_bar_quote_volume_usdt": 35118.0,
-        "observed_period_change_percent": -6.03822
+        "latest_close_usdt": 5.909,
+        "last_bar_change_percent": 0.99128,
+        "last_bar_quote_volume_usdt": 45716.24,
+        "observed_period_change_percent": -5.65224
       }
     },
     {
@@ -640,16 +640,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=INJ_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:09+00:00",
+      "queried_at_utc": "2026-11-30T11:19:27+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 5.852,
-        "last_bar_change_percent": -1.31535,
-        "last_bar_quote_volume_usdt": 68003.19,
-        "observed_period_change_percent": -5.82556
+        "latest_close_usdt": 5.916,
+        "last_bar_change_percent": 1.07637,
+        "last_bar_quote_volume_usdt": 89414.89,
+        "observed_period_change_percent": -5.55556
       }
     },
     {
@@ -657,7 +657,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=INJ-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:09+00:00",
+      "queried_at_utc": "2026-11-30T11:19:28+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -674,7 +674,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=INJ_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:10+00:00",
+      "queried_at_utc": "2026-11-30T11:19:28+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -691,16 +691,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=ARB-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:10+00:00",
+      "queried_at_utc": "2026-11-30T11:19:28+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.10776,
-        "last_bar_change_percent": -0.79175,
-        "last_bar_quote_volume_usdt": 157182.31,
-        "observed_period_change_percent": -2.77001
+        "latest_close_usdt": 0.10908,
+        "last_bar_change_percent": 1.25313,
+        "last_bar_quote_volume_usdt": 77091.65,
+        "observed_period_change_percent": -1.65885
       }
     },
     {
@@ -708,16 +708,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ARB_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:10+00:00",
+      "queried_at_utc": "2026-11-30T11:19:29+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.1077,
-        "last_bar_change_percent": -0.84699,
-        "last_bar_quote_volume_usdt": 20416.59,
-        "observed_period_change_percent": -2.84168
+        "latest_close_usdt": 0.10912,
+        "last_bar_change_percent": 1.34671,
+        "last_bar_quote_volume_usdt": 13938.49,
+        "observed_period_change_percent": -1.68484
       }
     },
     {
@@ -725,7 +725,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=ARB-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:12+00:00",
+      "queried_at_utc": "2026-11-30T11:19:29+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -742,7 +742,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ARB_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:12+00:00",
+      "queried_at_utc": "2026-11-30T11:19:29+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -759,16 +759,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=OP-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:13+00:00",
+      "queried_at_utc": "2026-11-30T11:19:30+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.06851,
-        "last_bar_change_percent": -0.81077,
-        "last_bar_quote_volume_usdt": 79968.09,
-        "observed_period_change_percent": 1.2114
+        "latest_close_usdt": 0.06924,
+        "last_bar_change_percent": 1.08029,
+        "last_bar_quote_volume_usdt": 111271.09,
+        "observed_period_change_percent": 2.07873
       }
     },
     {
@@ -776,16 +776,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=OP_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:13+00:00",
+      "queried_at_utc": "2026-11-30T11:19:30+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.0685,
-        "last_bar_change_percent": -0.91133,
-        "last_bar_quote_volume_usdt": 14544.97,
-        "observed_period_change_percent": 1.22654
+        "latest_close_usdt": 0.06921,
+        "last_bar_change_percent": 1.02175,
+        "last_bar_quote_volume_usdt": 40735.03,
+        "observed_period_change_percent": 1.8693
       }
     },
     {
@@ -793,7 +793,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=OP-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:13+00:00",
+      "queried_at_utc": "2026-11-30T11:19:31+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -810,7 +810,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=OP_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:14+00:00",
+      "queried_at_utc": "2026-11-30T11:19:31+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -827,16 +827,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=SUI-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:14+00:00",
+      "queried_at_utc": "2026-11-30T11:19:32+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.6522,
-        "last_bar_change_percent": -0.42748,
-        "last_bar_quote_volume_usdt": 125159.46,
-        "observed_period_change_percent": -0.70037
+        "latest_close_usdt": 0.6595,
+        "last_bar_change_percent": 1.05731,
+        "last_bar_quote_volume_usdt": 98689.9,
+        "observed_period_change_percent": 0.61022
       }
     },
     {
@@ -844,16 +844,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SUI_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:14+00:00",
+      "queried_at_utc": "2026-11-30T11:19:32+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.6523,
-        "last_bar_change_percent": -0.45781,
-        "last_bar_quote_volume_usdt": 151909.06,
-        "observed_period_change_percent": -0.68514
+        "latest_close_usdt": 0.659,
+        "last_bar_change_percent": 1.05812,
+        "last_bar_quote_volume_usdt": 178289.11,
+        "observed_period_change_percent": 0.48795
       }
     },
     {
@@ -861,7 +861,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=SUI-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:15+00:00",
+      "queried_at_utc": "2026-11-30T11:19:33+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -878,7 +878,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SUI_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:15+00:00",
+      "queried_at_utc": "2026-11-30T11:19:33+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -895,16 +895,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=SEI-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:16+00:00",
+      "queried_at_utc": "2026-11-30T11:19:33+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.03636,
-        "last_bar_change_percent": -0.68287,
-        "last_bar_quote_volume_usdt": 16887.47,
-        "observed_period_change_percent": -2.17918
+        "latest_close_usdt": 0.03648,
+        "last_bar_change_percent": 0.33003,
+        "last_bar_quote_volume_usdt": 7910.81,
+        "observed_period_change_percent": -1.98818
       }
     },
     {
@@ -912,16 +912,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SEI_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:17+00:00",
+      "queried_at_utc": "2026-11-30T11:19:34+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.03638,
-        "last_bar_change_percent": -0.60109,
-        "last_bar_quote_volume_usdt": 3712.16,
-        "observed_period_change_percent": -2.28311
+        "latest_close_usdt": 0.03648,
+        "last_bar_change_percent": 0.38525,
+        "last_bar_quote_volume_usdt": 8406.77,
+        "observed_period_change_percent": -2.19839
       }
     },
     {
@@ -929,7 +929,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=SEI-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:17+00:00",
+      "queried_at_utc": "2026-11-30T11:19:34+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -946,7 +946,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SEI_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:17+00:00",
+      "queried_at_utc": "2026-11-30T11:19:34+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -963,16 +963,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=APT-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:18+00:00",
+      "queried_at_utc": "2026-11-30T11:19:35+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.3755,
-        "last_bar_change_percent": -0.81881,
-        "last_bar_quote_volume_usdt": 7926.3,
-        "observed_period_change_percent": 0.26702
+        "latest_close_usdt": 0.3779,
+        "last_bar_change_percent": 0.69278,
+        "last_bar_quote_volume_usdt": 36026.21,
+        "observed_period_change_percent": 0.58557
       }
     },
     {
@@ -980,16 +980,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=APT_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:18+00:00",
+      "queried_at_utc": "2026-11-30T11:19:35+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.3761,
-        "last_bar_change_percent": -0.73898,
-        "last_bar_quote_volume_usdt": 8103.49,
-        "observed_period_change_percent": 0.45406
+        "latest_close_usdt": 0.3772,
+        "last_bar_change_percent": 0.58667,
+        "last_bar_quote_volume_usdt": 8783.14,
+        "observed_period_change_percent": 0.39925
       }
     },
     {
@@ -997,7 +997,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=APT-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:19+00:00",
+      "queried_at_utc": "2026-11-30T11:19:36+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1014,7 +1014,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=APT_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:19+00:00",
+      "queried_at_utc": "2026-11-30T11:19:36+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1031,16 +1031,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=TIA-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:20+00:00",
+      "queried_at_utc": "2026-11-30T11:19:37+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.3267,
-        "last_bar_change_percent": -0.93996,
-        "last_bar_quote_volume_usdt": 14679.37,
-        "observed_period_change_percent": 0.39951
+        "latest_close_usdt": 0.3321,
+        "last_bar_change_percent": 1.62179,
+        "last_bar_quote_volume_usdt": 9941.6,
+        "observed_period_change_percent": 1.83993
       }
     },
     {
@@ -1048,16 +1048,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=TIA_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:20+00:00",
+      "queried_at_utc": "2026-11-30T11:19:37+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.3273,
-        "last_bar_change_percent": -0.69782,
-        "last_bar_quote_volume_usdt": 1609.21,
-        "observed_period_change_percent": 0.553
+        "latest_close_usdt": 0.3325,
+        "last_bar_change_percent": 1.86887,
+        "last_bar_quote_volume_usdt": 3593.69,
+        "observed_period_change_percent": 2.02516
       }
     },
     {
@@ -1065,7 +1065,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=TIA-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:21+00:00",
+      "queried_at_utc": "2026-11-30T11:19:38+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1082,7 +1082,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=TIA_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:21+00:00",
+      "queried_at_utc": "2026-11-30T11:19:38+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1099,16 +1099,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=FET-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:21+00:00",
+      "queried_at_utc": "2026-11-30T11:19:39+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.123,
-        "last_bar_change_percent": -0.88638,
-        "last_bar_quote_volume_usdt": 24658.4,
-        "observed_period_change_percent": 1.0682
+        "latest_close_usdt": 0.1233,
+        "last_bar_change_percent": 0.16247,
+        "last_bar_quote_volume_usdt": 36243.48,
+        "observed_period_change_percent": 0.57096
       }
     },
     {
@@ -1116,16 +1116,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=FET_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:22+00:00",
+      "queried_at_utc": "2026-11-30T11:19:39+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.123,
-        "last_bar_change_percent": -0.80645,
-        "last_bar_quote_volume_usdt": 2808.11,
-        "observed_period_change_percent": 1.15132
+        "latest_close_usdt": 0.1233,
+        "last_bar_change_percent": 0.16247,
+        "last_bar_quote_volume_usdt": 15131.41,
+        "observed_period_change_percent": 0.489
       }
     },
     {
@@ -1133,7 +1133,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=FET-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:22+00:00",
+      "queried_at_utc": "2026-11-30T11:19:39+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1150,7 +1150,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=FET_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:22+00:00",
+      "queried_at_utc": "2026-11-30T11:19:40+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1167,16 +1167,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=RENDER-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:23+00:00",
+      "queried_at_utc": "2026-11-30T11:19:40+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 1.282,
-        "last_bar_change_percent": -0.92736,
-        "last_bar_quote_volume_usdt": 6233.75,
-        "observed_period_change_percent": -3.46386
+        "latest_close_usdt": 1.291,
+        "last_bar_change_percent": 0.62354,
+        "last_bar_quote_volume_usdt": 23454.83,
+        "observed_period_change_percent": -2.78614
       }
     },
     {
@@ -1184,16 +1184,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=RENDER_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:23+00:00",
+      "queried_at_utc": "2026-11-30T11:19:40+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 1.2811,
-        "last_bar_change_percent": -1.07336,
-        "last_bar_quote_volume_usdt": 21648.9,
-        "observed_period_change_percent": -3.53163
+        "latest_close_usdt": 1.29,
+        "last_bar_change_percent": 0.69472,
+        "last_bar_quote_volume_usdt": 15246.39,
+        "observed_period_change_percent": -2.80289
       }
     },
     {
@@ -1201,7 +1201,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=RENDER-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:24+00:00",
+      "queried_at_utc": "2026-11-30T11:19:41+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1218,7 +1218,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=RENDER_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:24+00:00",
+      "queried_at_utc": "2026-11-30T11:19:41+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1235,16 +1235,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=ONDO-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:25+00:00",
+      "queried_at_utc": "2026-11-30T11:19:42+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.273,
-        "last_bar_change_percent": -1.30152,
-        "last_bar_quote_volume_usdt": 79188.97,
-        "observed_period_change_percent": -2.15054
+        "latest_close_usdt": 0.2761,
+        "last_bar_change_percent": 1.0985,
+        "last_bar_quote_volume_usdt": 52155.19,
+        "observed_period_change_percent": -0.71917
       }
     },
     {
@@ -1252,16 +1252,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ONDO_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:25+00:00",
+      "queried_at_utc": "2026-11-30T11:19:42+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.2731,
-        "last_bar_change_percent": -1.30105,
-        "last_bar_quote_volume_usdt": 123702.85,
-        "observed_period_change_percent": -2.14977
+        "latest_close_usdt": 0.276,
+        "last_bar_change_percent": 1.06188,
+        "last_bar_quote_volume_usdt": 69325.64,
+        "observed_period_change_percent": -0.71942
       }
     },
     {
@@ -1269,7 +1269,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=ONDO-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:26+00:00",
+      "queried_at_utc": "2026-11-30T11:19:43+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1286,7 +1286,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ONDO_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:26+00:00",
+      "queried_at_utc": "2026-11-30T11:19:43+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1303,16 +1303,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=HYPE-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:27+00:00",
+      "queried_at_utc": "2026-11-30T11:19:44+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 66.327,
-        "last_bar_change_percent": -0.34407,
-        "last_bar_quote_volume_usdt": 622560.61,
-        "observed_period_change_percent": 6.14358
+        "latest_close_usdt": 66.492,
+        "last_bar_change_percent": 0.24726,
+        "last_bar_quote_volume_usdt": 1121466.31,
+        "observed_period_change_percent": 6.1935
       }
     },
     {
@@ -1320,16 +1320,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=HYPE_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:27+00:00",
+      "queried_at_utc": "2026-11-30T11:19:44+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 66.33,
-        "last_bar_change_percent": -0.3156,
-        "last_bar_quote_volume_usdt": 1039529.0,
-        "observed_period_change_percent": 6.14498
+        "latest_close_usdt": 66.49,
+        "last_bar_change_percent": 0.211,
+        "last_bar_quote_volume_usdt": 1081171.51,
+        "observed_period_change_percent": 6.18013
       }
     },
     {
@@ -1337,7 +1337,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=HYPE-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:28+00:00",
+      "queried_at_utc": "2026-11-30T11:19:44+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1354,7 +1354,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=HYPE_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:28+00:00",
+      "queried_at_utc": "2026-11-30T11:19:45+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1371,16 +1371,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=ADA-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:28+00:00",
+      "queried_at_utc": "2026-11-30T11:19:45+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.1434,
-        "last_bar_change_percent": -0.41667,
-        "last_bar_quote_volume_usdt": 46442.19,
-        "observed_period_change_percent": -1.10345
+        "latest_close_usdt": 0.1452,
+        "last_bar_change_percent": 1.18467,
+        "last_bar_quote_volume_usdt": 70984.39,
+        "observed_period_change_percent": 0.34554
       }
     },
     {
@@ -1388,16 +1388,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ADA_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:29+00:00",
+      "queried_at_utc": "2026-11-30T11:19:45+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.14342,
-        "last_bar_change_percent": -0.43044,
-        "last_bar_quote_volume_usdt": 51074.38,
-        "observed_period_change_percent": -1.0009
+        "latest_close_usdt": 0.14507,
+        "last_bar_change_percent": 1.11522,
+        "last_bar_quote_volume_usdt": 85107.35,
+        "observed_period_change_percent": 0.29729
       }
     },
     {
@@ -1405,7 +1405,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=ADA-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:29+00:00",
+      "queried_at_utc": "2026-11-30T11:19:46+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1422,7 +1422,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ADA_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:29+00:00",
+      "queried_at_utc": "2026-11-30T11:19:46+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1439,16 +1439,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=XRP-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:30+00:00",
+      "queried_at_utc": "2026-11-30T11:19:47+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.9342,
-        "last_bar_change_percent": -0.68042,
-        "last_bar_quote_volume_usdt": 450332.59,
-        "observed_period_change_percent": -0.44757
+        "latest_close_usdt": 0.9438,
+        "last_bar_change_percent": 1.0168,
+        "last_bar_quote_volume_usdt": 485324.01,
+        "observed_period_change_percent": 0.57545
       }
     },
     {
@@ -1456,16 +1456,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=XRP_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:30+00:00",
+      "queried_at_utc": "2026-11-30T11:19:47+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.9343,
-        "last_bar_change_percent": -0.63809,
-        "last_bar_quote_volume_usdt": 1000944.5,
-        "observed_period_change_percent": -0.4263
+        "latest_close_usdt": 0.9432,
+        "last_bar_change_percent": 0.94178,
+        "last_bar_quote_volume_usdt": 665777.31,
+        "observed_period_change_percent": 0.51151
       }
     },
     {
@@ -1473,7 +1473,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=XRP-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:31+00:00",
+      "queried_at_utc": "2026-11-30T11:19:48+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1490,7 +1490,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=XRP_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:31+00:00",
+      "queried_at_utc": "2026-11-30T11:19:48+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1507,16 +1507,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=DOGE-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:32+00:00",
+      "queried_at_utc": "2026-11-30T11:19:49+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.05774,
-        "last_bar_change_percent": 0.22566,
-        "last_bar_quote_volume_usdt": 1241595.34,
-        "observed_period_change_percent": 2.3396
+        "latest_close_usdt": 0.05841,
+        "last_bar_change_percent": 1.12535,
+        "last_bar_quote_volume_usdt": 893488.9,
+        "observed_period_change_percent": 3.56383
       }
     },
     {
@@ -1524,16 +1524,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=DOGE_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:32+00:00",
+      "queried_at_utc": "2026-11-30T11:19:49+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 0.05774,
-        "last_bar_change_percent": 0.20826,
-        "last_bar_quote_volume_usdt": 1324095.74,
-        "observed_period_change_percent": 2.3396
+        "latest_close_usdt": 0.0584,
+        "last_bar_change_percent": 1.10803,
+        "last_bar_quote_volume_usdt": 1448709.16,
+        "observed_period_change_percent": 3.60121
       }
     },
     {
@@ -1541,7 +1541,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=DOGE-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:33+00:00",
+      "queried_at_utc": "2026-11-30T11:19:49+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1558,7 +1558,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=DOGE_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:33+00:00",
+      "queried_at_utc": "2026-11-30T11:19:50+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1575,16 +1575,16 @@
       "interval": "1h",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=TAO-USDT&bar=1H&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:33+00:00",
+      "queried_at_utc": "2026-11-30T11:19:50+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 182.99,
-        "last_bar_change_percent": -0.69463,
-        "last_bar_quote_volume_usdt": 70099.55,
-        "observed_period_change_percent": 1.09386
+        "latest_close_usdt": 184.4,
+        "last_bar_change_percent": 0.77053,
+        "last_bar_quote_volume_usdt": 38360.67,
+        "observed_period_change_percent": 1.82782
       }
     },
     {
@@ -1592,16 +1592,16 @@
       "interval": "1h",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=TAO_USDT&interval=1h&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:34+00:00",
+      "queried_at_utc": "2026-11-30T11:19:50+00:00",
       "status": "ok",
       "data": {
         "valid": true,
-        "latest_closed_start_utc": "2026-11-30T09:00:00+00:00",
+        "latest_closed_start_utc": "2026-11-30T10:00:00+00:00",
         "closed_bars": 39,
-        "latest_close_usdt": 182.97,
-        "last_bar_change_percent": -0.71087,
-        "last_bar_quote_volume_usdt": 60170.89,
-        "observed_period_change_percent": 1.0884
+        "latest_close_usdt": 184.37,
+        "last_bar_change_percent": 0.74313,
+        "last_bar_quote_volume_usdt": 26755.54,
+        "observed_period_change_percent": 1.85625
       }
     },
     {
@@ -1609,7 +1609,7 @@
       "interval": "1d",
       "venue": "okx",
       "url": "https://www.okx.com/api/v5/market/history-candles?instId=TAO-USDT&bar=1Dutc&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:34+00:00",
+      "queried_at_utc": "2026-11-30T11:19:51+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1626,7 +1626,7 @@
       "interval": "1d",
       "venue": "gate",
       "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=TAO_USDT&interval=1d&limit=40",
-      "queried_at_utc": "2026-11-30T10:07:34+00:00",
+      "queried_at_utc": "2026-11-30T11:19:51+00:00",
       "status": "ok",
       "data": {
         "valid": true,
@@ -1645,7 +1645,7 @@
       "protocol_slug": "aave",
       "kind": "protocol",
       "url": "https://api.llama.fi/protocol/aave",
-      "queried_at_utc": "2026-11-30T10:07:35+00:00",
+      "queried_at_utc": "2026-11-30T11:19:52+00:00",
       "status": "error",
       "error": "ValueError: response_too_large"
     },
@@ -1654,7 +1654,7 @@
       "protocol_slug": "aave",
       "kind": "fees",
       "url": "https://api.llama.fi/summary/fees/aave?dataType=dailyFees",
-      "queried_at_utc": "2026-11-30T10:07:35+00:00",
+      "queried_at_utc": "2026-11-30T11:19:52+00:00",
       "status": "reachable",
       "data_keys": [
         "id",
@@ -1690,7 +1690,7 @@
       "protocol_slug": "aave",
       "kind": "dex",
       "url": "https://api.llama.fi/summary/dexs/aave?dataType=dailyVolume",
-      "queried_at_utc": "2026-11-30T10:07:35+00:00",
+      "queried_at_utc": "2026-11-30T11:19:53+00:00",
       "status": "error",
       "error": "HTTPError: HTTP Error 400: Bad Request"
     },
@@ -1699,7 +1699,7 @@
       "protocol_slug": "uniswap",
       "kind": "protocol",
       "url": "https://api.llama.fi/protocol/uniswap",
-      "queried_at_utc": "2026-11-30T10:07:36+00:00",
+      "queried_at_utc": "2026-11-30T11:19:54+00:00",
       "status": "error",
       "error": "ValueError: response_too_large"
     },
@@ -1708,7 +1708,7 @@
       "protocol_slug": "uniswap",
       "kind": "fees",
       "url": "https://api.llama.fi/summary/fees/uniswap?dataType=dailyFees",
-      "queried_at_utc": "2026-11-30T10:07:36+00:00",
+      "queried_at_utc": "2026-11-30T11:19:54+00:00",
       "status": "error",
       "error": "ValueError: response_too_large"
     },
@@ -1717,7 +1717,7 @@
       "protocol_slug": "uniswap",
       "kind": "dex",
       "url": "https://api.llama.fi/summary/dexs/uniswap?dataType=dailyVolume",
-      "queried_at_utc": "2026-11-30T10:07:37+00:00",
+      "queried_at_utc": "2026-11-30T11:19:55+00:00",
       "status": "error",
       "error": "ValueError: response_too_large"
     },
@@ -1726,7 +1726,7 @@
       "protocol_slug": "chainlink",
       "kind": "protocol",
       "url": "https://api.llama.fi/protocol/chainlink",
-      "queried_at_utc": "2026-11-30T10:07:38+00:00",
+      "queried_at_utc": "2026-11-30T11:19:57+00:00",
       "status": "error",
       "error": "ValueError: response_too_large"
     },
@@ -1735,7 +1735,7 @@
       "protocol_slug": "chainlink",
       "kind": "fees",
       "url": "https://api.llama.fi/summary/fees/chainlink?dataType=dailyFees",
-      "queried_at_utc": "2026-11-30T10:07:40+00:00",
+      "queried_at_utc": "2026-11-30T11:19:59+00:00",
       "status": "reachable",
       "data_keys": [
         "id",
@@ -1771,7 +1771,7 @@
       "protocol_slug": "chainlink",
       "kind": "dex",
       "url": "https://api.llama.fi/summary/dexs/chainlink?dataType=dailyVolume",
-      "queried_at_utc": "2026-11-30T10:07:41+00:00",
+      "queried_at_utc": "2026-11-30T11:20:00+00:00",
       "status": "error",
       "error": "HTTPError: HTTP Error 400: Bad Request"
     },
@@ -1780,7 +1780,7 @@
       "protocol_slug": "arbitrum",
       "kind": "protocol",
       "url": "https://api.llama.fi/protocol/arbitrum",
-      "queried_at_utc": "2026-11-30T10:07:42+00:00",
+      "queried_at_utc": "2026-11-30T11:20:01+00:00",
       "status": "error",
       "error": "HTTPError: HTTP Error 400: Bad Request"
     },
@@ -1789,7 +1789,7 @@
       "protocol_slug": "arbitrum",
       "kind": "fees",
       "url": "https://api.llama.fi/summary/fees/arbitrum?dataType=dailyFees",
-      "queried_at_utc": "2026-11-30T10:07:43+00:00",
+      "queried_at_utc": "2026-11-30T11:20:02+00:00",
       "status": "reachable",
       "data_keys": [
         "name",
@@ -1825,7 +1825,7 @@
       "protocol_slug": "arbitrum",
       "kind": "dex",
       "url": "https://api.llama.fi/summary/dexs/arbitrum?dataType=dailyVolume",
-      "queried_at_utc": "2026-11-30T10:07:44+00:00",
+      "queried_at_utc": "2026-11-30T11:20:03+00:00",
       "status": "error",
       "error": "HTTPError: HTTP Error 400: Bad Request"
     },
@@ -1834,7 +1834,7 @@
       "protocol_slug": "optimism",
       "kind": "protocol",
       "url": "https://api.llama.fi/protocol/optimism",
-      "queried_at_utc": "2026-11-30T10:07:45+00:00",
+      "queried_at_utc": "2026-11-30T11:20:03+00:00",
       "status": "error",
       "error": "HTTPError: HTTP Error 400: Bad Request"
     },
@@ -1843,7 +1843,7 @@
       "protocol_slug": "optimism",
       "kind": "fees",
       "url": "https://api.llama.fi/summary/fees/optimism?dataType=dailyFees",
-      "queried_at_utc": "2026-11-30T10:07:46+00:00",
+      "queried_at_utc": "2026-11-30T11:20:04+00:00",
       "status": "error",
       "error": "HTTPError: HTTP Error 400: Bad Request"
     },
@@ -1852,7 +1852,7 @@
       "protocol_slug": "optimism",
       "kind": "dex",
       "url": "https://api.llama.fi/summary/dexs/optimism?dataType=dailyVolume",
-      "queried_at_utc": "2026-11-30T10:07:47+00:00",
+      "queried_at_utc": "2026-11-30T11:20:05+00:00",
       "status": "error",
       "error": "HTTPError: HTTP Error 400: Bad Request"
     }
