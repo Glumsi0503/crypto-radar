@@ -1,19 +1,58 @@
 {
-  "generated_at_utc": "2026-11-30T19:56:05.731898+00:00",
-  "latest_generated_at_utc": "2026-11-30T19:55:03+00:00",
-  "latest_age_minutes": 1.05,
+  "generated_at_utc": "2026-11-30T20:54:35.434361+00:00",
+  "latest_generated_at_utc": "2026-11-30T20:53:39+00:00",
+  "latest_age_minutes": 0.94,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
     "checks": 150,
     "valid": 137,
-    "volume_1_8x": 19,
+    "gain_1_5": 13,
+    "volume_1_8x": 11,
+    "single_venue_early": 2,
     "invalid": 13,
     "invalid_ValueError": 6,
     "invalid_HTTPError": 7
   },
-  "single_venue_watchlist": [],
-  "single_venue_watchlist_total": 0,
+  "single_venue_watchlist": [
+    {
+      "symbol": "NEARUSDT",
+      "venue": "bitget",
+      "candle_start_utc": "2026-11-30T20:30:00+00:00",
+      "gain_percent": 1.60684,
+      "volume_multiplier": 2.5137,
+      "quote_volume_usdt": 93188.47,
+      "reference_price_usdt": 2.972,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "ENAUSDT",
+      "venue": "okx",
+      "candle_start_utc": "2026-11-30T20:30:00+00:00",
+      "gain_percent": 1.41031,
+      "volume_multiplier": 2.2238,
+      "quote_volume_usdt": 38167.37,
+      "reference_price_usdt": 0.09995,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "TAOUSDT",
+      "venue": "gate",
+      "candle_start_utc": "2026-11-30T20:30:00+00:00",
+      "gain_percent": 1.20638,
+      "volume_multiplier": 1.8241,
+      "quote_volume_usdt": 30917.95,
+      "reference_price_usdt": 179.53,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    }
+  ],
+  "single_venue_watchlist_total": 3,
   "discovery_status": "no_correlated_candidates",
   "discovery_diagnostics": {
     "gate_shortlist": 22,
