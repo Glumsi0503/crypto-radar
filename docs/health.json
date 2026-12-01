@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-11-30T23:18:01.479157+00:00",
+  "generated_at_utc": "2026-12-01T00:13:28.132797+00:00",
   "data_quality": "USABLE_RESEARCH_ONLY",
   "checks": {
     "latest": {
       "exists": true,
       "fresh": true,
       "valid": true,
-      "age_minutes": 1.17,
+      "age_minutes": 0.94,
       "historical_usable": true,
-      "checks": 150,
-      "valid_checks": 137
+      "checks": 153,
+      "valid_checks": 140
     },
     "enrichment": {
       "exists": true,
       "fresh": true,
       "valid": true,
-      "age_minutes": 0.06,
+      "age_minutes": 0.05,
       "historical_usable": true,
       "market_valid": 96,
       "fundamental_reachable": 3
@@ -33,17 +33,17 @@
       "valid": true,
       "age_minutes": 0.01,
       "historical_usable": true,
-      "source_age_minutes": 1.17,
+      "source_age_minutes": 0.94,
       "source_classification": "current",
-      "new_event_count": 4
+      "new_event_count": 0
     },
     "discovery": {
       "exists": true,
       "fresh": true,
       "valid": true,
-      "age_minutes": 2.57,
+      "age_minutes": 2.15,
       "historical_usable": true,
-      "discovered": 0
+      "discovered": 1
     },
     "derivatives": {
       "exists": true,
@@ -57,9 +57,9 @@
       "exists": true,
       "fresh": true,
       "valid": true,
-      "age_minutes": 0.0,
+      "age_minutes": 0.01,
       "historical_usable": true,
-      "evaluated": 50
+      "evaluated": 51
     },
     "observed_outcomes": {
       "exists": true,
@@ -73,7 +73,7 @@
       "exists": true,
       "fresh": true,
       "valid": true,
-      "age_minutes": 0.0,
+      "age_minutes": 0.01,
       "historical_usable": true,
       "candidate_count": 0
     }
