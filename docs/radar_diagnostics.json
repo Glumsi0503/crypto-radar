@@ -1,27 +1,66 @@
 {
-  "generated_at_utc": "2026-12-01T00:13:28.096352+00:00",
-  "latest_generated_at_utc": "2026-12-01T00:12:32+00:00",
-  "latest_age_minutes": 0.93,
+  "generated_at_utc": "2026-12-01T02:27:09.316938+00:00",
+  "latest_generated_at_utc": "2026-12-01T02:26:07+00:00",
+  "latest_age_minutes": 1.04,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
-    "checks": 153,
-    "valid": 140,
-    "volume_1_8x": 18,
+    "checks": 150,
+    "valid": 137,
+    "volume_1_8x": 27,
+    "gain_1_5": 4,
     "invalid": 13,
     "invalid_ValueError": 6,
-    "invalid_HTTPError": 7
+    "invalid_HTTPError": 7,
+    "single_venue_early": 1
   },
-  "single_venue_watchlist": [],
-  "single_venue_watchlist_total": 0,
-  "discovery_status": "ok",
+  "single_venue_watchlist": [
+    {
+      "symbol": "NEARUSDT",
+      "venue": "okx",
+      "candle_start_utc": "2026-12-01T02:00:00+00:00",
+      "gain_percent": 2.36399,
+      "volume_multiplier": 1.686,
+      "quote_volume_usdt": 504196.99,
+      "reference_price_usdt": 3.161,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "NEARUSDT",
+      "venue": "bitget",
+      "candle_start_utc": "2026-12-01T02:00:00+00:00",
+      "gain_percent": 2.29848,
+      "volume_multiplier": 1.5148,
+      "quote_volume_usdt": 156727.75,
+      "reference_price_usdt": 3.16,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "venue": "okx",
+      "candle_start_utc": "2026-12-01T02:00:00+00:00",
+      "gain_percent": 1.63585,
+      "volume_multiplier": 2.0908,
+      "quote_volume_usdt": 113950.98,
+      "reference_price_usdt": 0.002858,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    }
+  ],
+  "single_venue_watchlist_total": 3,
+  "discovery_status": "no_correlated_candidates",
   "discovery_diagnostics": {
     "gate_shortlist": 23,
-    "ticker_correlated": 1,
+    "ticker_correlated": 0,
     "okx_bitget_pairs": 0,
-    "candle_checked": 1,
+    "candle_checked": 0,
     "candle_rejected": [],
-    "validated": 1
+    "validated": 0
   },
   "discovery_venue_fetch_errors": {},
   "discovery_venues_reached": [
@@ -29,8 +68,8 @@
     "gate",
     "okx"
   ],
-  "feed_current_candidates": 0,
-  "feed_recent_events_3h": 5,
+  "feed_current_candidates": 2,
+  "feed_recent_events_3h": 2,
   "trade_ready": false,
   "auto_push_connected": false,
   "note": "Diagnostic counts only. No independent live validation, fills or trading signals."
