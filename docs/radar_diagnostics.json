@@ -1,58 +1,20 @@
 {
-  "generated_at_utc": "2026-12-01T18:34:28.393224+00:00",
-  "latest_generated_at_utc": "2026-12-01T18:33:23+00:00",
-  "latest_age_minutes": 1.09,
+  "generated_at_utc": "2026-12-01T20:45:14.400968+00:00",
+  "latest_generated_at_utc": "2026-12-01T20:44:25+00:00",
+  "latest_age_minutes": 0.82,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
     "checks": 150,
     "valid": 137,
-    "volume_1_8x": 14,
+    "volume_1_8x": 8,
     "invalid": 13,
     "invalid_ValueError": 6,
     "invalid_HTTPError": 7,
-    "gain_1_5": 2,
-    "single_venue_early": 1
+    "gain_1_5": 1
   },
-  "single_venue_watchlist": [
-    {
-      "symbol": "ZECUSDT",
-      "venue": "bitget",
-      "candle_start_utc": "2026-12-01T18:15:00+00:00",
-      "gain_percent": 1.46807,
-      "volume_multiplier": 7.3198,
-      "quote_volume_usdt": 1033928.06,
-      "reference_price_usdt": 870.18,
-      "two_venue_confirmed": false,
-      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
-      "not_a_buy_signal": true
-    },
-    {
-      "symbol": "ZECUSDT",
-      "venue": "okx",
-      "candle_start_utc": "2026-12-01T18:15:00+00:00",
-      "gain_percent": 1.72939,
-      "volume_multiplier": 2.2507,
-      "quote_volume_usdt": 969383.91,
-      "reference_price_usdt": 871.77,
-      "two_venue_confirmed": false,
-      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
-      "not_a_buy_signal": true
-    },
-    {
-      "symbol": "ZECUSDT",
-      "venue": "gate",
-      "candle_start_utc": "2026-12-01T18:15:00+00:00",
-      "gain_percent": 1.81271,
-      "volume_multiplier": 1.5676,
-      "quote_volume_usdt": 396068.01,
-      "reference_price_usdt": 872.26,
-      "two_venue_confirmed": false,
-      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
-      "not_a_buy_signal": true
-    }
-  ],
-  "single_venue_watchlist_total": 3,
+  "single_venue_watchlist": [],
+  "single_venue_watchlist_total": 0,
   "discovery_status": "no_correlated_candidates",
   "discovery_diagnostics": {
     "gate_shortlist": 25,
@@ -68,7 +30,7 @@
     "gate",
     "okx"
   ],
-  "feed_current_candidates": 1,
+  "feed_current_candidates": 0,
   "feed_recent_events_3h": 1,
   "trade_ready": false,
   "auto_push_connected": false,
