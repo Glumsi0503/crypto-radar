@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T06:38:02.406585+00:00",
+  "generated_at_utc": "2026-12-02T06:25:41.783904+00:00",
   "source_urls": {
     "markets": "https://api.bitvavo.com/v2/markets",
     "assets": "https://api.bitvavo.com/v2/assets"
@@ -11,8 +11,8 @@
   "mandatory_trade_filter": false,
   "universe_source": "Public Bitvavo EUR market metadata, not German account entitlements",
   "counts": {
-    "eur_markets": 420,
-    "public_trading_eur_markets": 416,
+    "eur_markets": 421,
+    "public_trading_eur_markets": 417,
     "core_radar_coins": 50,
     "core_radar_with_public_trading_eur_market": 47
   },
@@ -237,7 +237,7 @@
       "symbol": "ANTS",
       "name": "Antseed",
       "market": "ANTS-EUR",
-      "public_market_status": "auction"
+      "public_market_status": "halted"
     },
     {
       "symbol": "APE",
@@ -597,7 +597,7 @@
       "symbol": "CLEAR",
       "name": "Clearpool",
       "market": "CLEAR-EUR",
-      "public_market_status": "auction"
+      "public_market_status": "trading"
     },
     {
       "symbol": "CNPY",
@@ -2092,6 +2092,12 @@
       "name": "Starknet Token",
       "market": "STRK-EUR",
       "public_market_status": "trading"
+    },
+    {
+      "symbol": "STRN",
+      "name": "Saturn",
+      "market": "STRN-EUR",
+      "public_market_status": "auction"
     },
     {
       "symbol": "STX",
