@@ -1,164 +1,13 @@
 {
-  "generated_at_utc": "2026-12-03T21:33:32+00:00",
+  "generated_at_utc": "2026-12-03T23:20:33+00:00",
   "source_urls": {
     "gate": "https://api.gateio.ws/api/v4/spot/tickers",
     "okx": "https://www.okx.com/api/v5/market/tickers?instType=SPOT",
     "bitget": "https://api.bitget.com/api/v3/market/tickers?category=SPOT"
   },
-  "status": "ok",
+  "status": "no_correlated_candidates",
   "research_only": true,
-  "candidates": [
-    {
-      "symbol": "STRKUSDT",
-      "quote_volume_24h_usdt": 7520759.63,
-      "abs_change_24h_percent": 43.88,
-      "gate_last_usdt": 0.03669,
-      "second_venue": "bitget",
-      "second_venue_quote_volume_24h_usdt": 3543920.69,
-      "second_venue_last_usdt": 0.03677,
-      "ticker_price_disagreement_percent": 0.218,
-      "validated_spot_venues": [
-        "gate",
-        "bitget"
-      ],
-      "verified_same_closed_15m_candle_utc": "2026-12-03T21:15:00+00:00",
-      "closed_15m_quote_volume_usdt": {
-        "gate": 132671.87,
-        "bitget": 81673.23
-      },
-      "closed_15m_price_disagreement_percent": 0.16,
-      "source_urls": {
-        "gate": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=STRK_USDT&interval=15m&limit=30",
-        "bitget": "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=STRKUSDT&interval=15m&limit=30"
-      },
-      "two_venue_ohlcv_verified": true
-    },
-    {
-      "symbol": "BNBUSDT",
-      "quote_volume_24h_usdt": 34520303.98,
-      "abs_change_24h_percent": 7.35,
-      "gate_last_usdt": 521.6,
-      "second_venue": "bitget",
-      "second_venue_quote_volume_24h_usdt": 7752678.6,
-      "second_venue_last_usdt": 521.84,
-      "ticker_price_disagreement_percent": 0.046,
-      "validated_spot_venues": [
-        "gate",
-        "bitget"
-      ],
-      "verified_same_closed_15m_candle_utc": "2026-12-03T21:15:00+00:00",
-      "closed_15m_quote_volume_usdt": {
-        "gate": 993420.83,
-        "bitget": 514340.47
-      },
-      "closed_15m_price_disagreement_percent": 0.025,
-      "source_urls": {
-        "gate": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=BNB_USDT&interval=15m&limit=30",
-        "bitget": "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=BNBUSDT&interval=15m&limit=30"
-      },
-      "two_venue_ohlcv_verified": true
-    },
-    {
-      "symbol": "GRAMUSDT",
-      "quote_volume_24h_usdt": 7164666.49,
-      "abs_change_24h_percent": 5.81,
-      "gate_last_usdt": 0.8791,
-      "second_venue": "bitget",
-      "second_venue_quote_volume_24h_usdt": 1742869.46,
-      "second_venue_last_usdt": 0.879,
-      "ticker_price_disagreement_percent": 0.011,
-      "validated_spot_venues": [
-        "gate",
-        "bitget"
-      ],
-      "verified_same_closed_15m_candle_utc": "2026-12-03T21:15:00+00:00",
-      "closed_15m_quote_volume_usdt": {
-        "gate": 80364.6,
-        "bitget": 33681.51
-      },
-      "closed_15m_price_disagreement_percent": 0.011,
-      "source_urls": {
-        "gate": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=GRAM_USDT&interval=15m&limit=30",
-        "bitget": "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=GRAMUSDT&interval=15m&limit=30"
-      },
-      "two_venue_ohlcv_verified": true
-    },
-    {
-      "symbol": "FILUSDT",
-      "quote_volume_24h_usdt": 3434531.99,
-      "abs_change_24h_percent": 3.8,
-      "gate_last_usdt": 0.5004,
-      "second_venue": "bitget",
-      "second_venue_quote_volume_24h_usdt": 1428481.91,
-      "second_venue_last_usdt": 0.5,
-      "ticker_price_disagreement_percent": 0.08,
-      "validated_spot_venues": [
-        "gate",
-        "bitget"
-      ],
-      "verified_same_closed_15m_candle_utc": "2026-12-03T21:15:00+00:00",
-      "closed_15m_quote_volume_usdt": {
-        "gate": 117588.56,
-        "bitget": 82161.43
-      },
-      "closed_15m_price_disagreement_percent": 0.0,
-      "source_urls": {
-        "gate": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=FIL_USDT&interval=15m&limit=30",
-        "bitget": "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=FILUSDT&interval=15m&limit=30"
-      },
-      "two_venue_ohlcv_verified": true
-    },
-    {
-      "symbol": "WLDUSDT",
-      "quote_volume_24h_usdt": 9436727.38,
-      "abs_change_24h_percent": 1.57,
-      "gate_last_usdt": 0.2375,
-      "second_venue": "bitget",
-      "second_venue_quote_volume_24h_usdt": 3902029.92,
-      "second_venue_last_usdt": 0.2377,
-      "ticker_price_disagreement_percent": 0.084,
-      "validated_spot_venues": [
-        "gate",
-        "bitget"
-      ],
-      "verified_same_closed_15m_candle_utc": "2026-12-03T21:15:00+00:00",
-      "closed_15m_quote_volume_usdt": {
-        "gate": 212786.28,
-        "bitget": 79812.4
-      },
-      "closed_15m_price_disagreement_percent": 0.042,
-      "source_urls": {
-        "gate": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=WLD_USDT&interval=15m&limit=30",
-        "bitget": "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=WLDUSDT&interval=15m&limit=30"
-      },
-      "two_venue_ohlcv_verified": true
-    },
-    {
-      "symbol": "XPLUSDT",
-      "quote_volume_24h_usdt": 2211868.42,
-      "abs_change_24h_percent": 2.47,
-      "gate_last_usdt": 0.04671,
-      "second_venue": "bitget",
-      "second_venue_quote_volume_24h_usdt": 1437804.55,
-      "second_venue_last_usdt": 0.04672,
-      "ticker_price_disagreement_percent": 0.021,
-      "validated_spot_venues": [
-        "gate",
-        "bitget"
-      ],
-      "verified_same_closed_15m_candle_utc": "2026-12-03T21:15:00+00:00",
-      "closed_15m_quote_volume_usdt": {
-        "gate": 71987.33,
-        "bitget": 31099.44
-      },
-      "closed_15m_price_disagreement_percent": 0.086,
-      "source_urls": {
-        "gate": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=XPL_USDT&interval=15m&limit=30",
-        "bitget": "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=XPLUSDT&interval=15m&limit=30"
-      },
-      "two_venue_ohlcv_verified": true
-    }
-  ],
+  "candidates": [],
   "selection_rules": {
     "independent_venues": 2,
     "min_gate_quote_24h_usdt": 2000000,
@@ -176,31 +25,10 @@
   ],
   "diagnostics": {
     "gate_shortlist": 32,
-    "ticker_correlated": 11,
+    "ticker_correlated": 0,
     "okx_bitget_pairs": 0,
-    "candle_checked": 11,
-    "candle_rejected": [
-      {
-        "symbol": "ALGOUSDT",
-        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "BRUSDT",
-        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "ZROUSDT",
-        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "XAUTUSDT",
-        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "DGAIUSDT",
-        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
-      }
-    ],
-    "validated": 6
+    "candle_checked": 0,
+    "candle_rejected": [],
+    "validated": 0
   }
 }
