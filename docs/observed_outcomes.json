@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-03T05:44:21.496638+00:00",
+  "generated_at_utc": "2026-12-03T08:00:26.282797+00:00",
   "research_only": true,
   "no_actual_orders_or_fills": true,
   "fee_assumption_roundtrip_percent": 0.5,
   "slippage_modelled": false,
-  "observation_count": 73,
+  "observation_count": 74,
   "checkpoint_summary": {
     "0.25h": {
       "observed": 0,
-      "missed": 72,
+      "missed": 73,
       "median_net_percent": null,
       "positive_fraction": null,
       "sufficient_sample": false
     },
     "0.5h": {
       "observed": 7,
-      "missed": 65,
+      "missed": 66,
       "median_net_percent": -0.6034,
       "positive_fraction": 0.4286,
       "sufficient_sample": false
@@ -420,6 +420,13 @@
       },
       {
         "first_seen_minute_utc": "2026-12-03T05:44",
+        "simultaneous_events": 1,
+        "observed_4h": 0,
+        "positive_4h": 0,
+        "mean_net_4h": null
+      },
+      {
+        "first_seen_minute_utc": "2026-12-03T08:00",
         "simultaneous_events": 1,
         "observed_4h": 0,
         "positive_4h": 0,
