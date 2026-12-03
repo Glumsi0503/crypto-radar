@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-03T19:34:42.799836+00:00",
-  "spot_source_at_utc": "2026-12-03T19:33:41+00:00",
+  "generated_at_utc": "2026-12-03T21:35:54.019866+00:00",
+  "spot_source_at_utc": "2026-12-03T21:34:48+00:00",
   "enrichment_fresh": true,
   "derivatives_fresh": true,
   "research_only": true,
@@ -15,7 +15,7 @@
     "fundamental_divergence",
     "catalyst"
   ],
-  "symbols_evaluated": 50,
+  "symbols_evaluated": 56,
   "coins": [
     {
       "symbol": "AAVEUSDT",
@@ -127,9 +127,26 @@
       "symbol": "ARBUSDT",
       "methods": {
         "momentum": {
-          "status": "not_confirmed",
-          "reason": "No matching two-venue momentum pattern",
-          "evidence": []
+          "status": "supported",
+          "reason": "Two independent spot venues confirmed momentum",
+          "evidence": [
+            {
+              "candle_start_utc": "2026-12-03T21:15:00+00:00",
+              "venues": [
+                "bitget",
+                "gate",
+                "okx"
+              ],
+              "spot_usdt_reference": 0.12164,
+              "gain_percent_min": 2.538,
+              "volume_multiple_min": 3.491,
+              "source_urls": [
+                "https://www.okx.com/api/v5/market/candles?instId=ARB-USDT&bar=15m&limit=30",
+                "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ARB_USDT&interval=15m&limit=30",
+                "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=ARBUSDT&interval=15m&limit=30"
+              ]
+            }
+          ]
         },
         "smart_money": {
           "status": "not_evaluable",
@@ -159,7 +176,9 @@
           "evidence": []
         }
       },
-      "supported_methods": [],
+      "supported_methods": [
+        "momentum"
+      ],
       "trade_ready": false,
       "exchange_buyability_checked": false
     },
@@ -263,6 +282,39 @@
       "exchange_buyability_checked": false
     },
     {
+      "symbol": "BNBUSDT",
+      "methods": {
+        "momentum": {
+          "status": "not_confirmed",
+          "reason": "No matching two-venue momentum pattern",
+          "evidence": []
+        },
+        "smart_money": {
+          "status": "not_evaluable",
+          "reason": "No independently verified wallet purchases",
+          "evidence": []
+        },
+        "short_squeeze": {
+          "status": "not_evaluable",
+          "reason": "No fresh and verified funding/OI pair",
+          "evidence": []
+        },
+        "fundamental_divergence": {
+          "status": "not_evaluable",
+          "reason": "No verified comparable 7-day fundamental metrics",
+          "evidence": []
+        },
+        "catalyst": {
+          "status": "not_evaluable",
+          "reason": "No dated official catalyst events ingested",
+          "evidence": []
+        }
+      },
+      "supported_methods": [],
+      "trade_ready": false,
+      "exchange_buyability_checked": false
+    },
+    {
       "symbol": "BONKUSDT",
       "methods": {
         "momentum": {
@@ -299,9 +351,24 @@
       "symbol": "BTCUSDT",
       "methods": {
         "momentum": {
-          "status": "not_confirmed",
-          "reason": "No matching two-venue momentum pattern",
-          "evidence": []
+          "status": "supported",
+          "reason": "Two independent spot venues confirmed momentum",
+          "evidence": [
+            {
+              "candle_start_utc": "2026-12-03T21:15:00+00:00",
+              "venues": [
+                "bitget",
+                "okx"
+              ],
+              "spot_usdt_reference": 54127.73,
+              "gain_percent_min": 3.819,
+              "volume_multiple_min": 3.869,
+              "source_urls": [
+                "https://www.okx.com/api/v5/market/candles?instId=BTC-USDT&bar=15m&limit=30",
+                "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=BTCUSDT&interval=15m&limit=30"
+              ]
+            }
+          ]
         },
         "smart_money": {
           "status": "not_evaluable",
@@ -313,8 +380,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": 0.00968,
-              "oi_change_4h_percent": -0.597,
+              "funding_percent": 0.01,
+              "oi_change_4h_percent": -1.336,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=BTC-USDT-SWAP"
@@ -332,7 +399,9 @@
           "evidence": []
         }
       },
-      "supported_methods": [],
+      "supported_methods": [
+        "momentum"
+      ],
       "trade_ready": false,
       "exchange_buyability_checked": false
     },
@@ -406,6 +475,97 @@
       "symbol": "ENAUSDT",
       "methods": {
         "momentum": {
+          "status": "supported",
+          "reason": "Two independent spot venues confirmed momentum",
+          "evidence": [
+            {
+              "candle_start_utc": "2026-12-03T21:15:00+00:00",
+              "venues": [
+                "bitget",
+                "okx"
+              ],
+              "spot_usdt_reference": 0.103685,
+              "gain_percent_min": 3.525,
+              "volume_multiple_min": 4.22,
+              "source_urls": [
+                "https://www.okx.com/api/v5/market/candles?instId=ENA-USDT&bar=15m&limit=30",
+                "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=ENAUSDT&interval=15m&limit=30"
+              ]
+            }
+          ]
+        },
+        "smart_money": {
+          "status": "not_evaluable",
+          "reason": "No independently verified wallet purchases",
+          "evidence": []
+        },
+        "short_squeeze": {
+          "status": "not_evaluable",
+          "reason": "No fresh and verified funding/OI pair",
+          "evidence": []
+        },
+        "fundamental_divergence": {
+          "status": "not_evaluable",
+          "reason": "No verified comparable 7-day fundamental metrics",
+          "evidence": []
+        },
+        "catalyst": {
+          "status": "not_evaluable",
+          "reason": "No dated official catalyst events ingested",
+          "evidence": []
+        }
+      },
+      "supported_methods": [
+        "momentum"
+      ],
+      "trade_ready": false,
+      "exchange_buyability_checked": false
+    },
+    {
+      "symbol": "ETHUSDT",
+      "methods": {
+        "momentum": {
+          "status": "not_confirmed",
+          "reason": "No matching two-venue momentum pattern",
+          "evidence": []
+        },
+        "smart_money": {
+          "status": "not_evaluable",
+          "reason": "No independently verified wallet purchases",
+          "evidence": []
+        },
+        "short_squeeze": {
+          "status": "not_evaluable",
+          "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
+          "evidence": [
+            {
+              "funding_percent": 0.004752,
+              "oi_change_4h_percent": -10.452,
+              "funding_interval_unverified": true,
+              "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=ETH-USDT-SWAP",
+              "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=ETH-USDT-SWAP"
+            }
+          ]
+        },
+        "fundamental_divergence": {
+          "status": "not_evaluable",
+          "reason": "No verified comparable 7-day fundamental metrics",
+          "evidence": []
+        },
+        "catalyst": {
+          "status": "not_evaluable",
+          "reason": "No dated official catalyst events ingested",
+          "evidence": []
+        }
+      },
+      "supported_methods": [],
+      "trade_ready": false,
+      "exchange_buyability_checked": false
+    },
+    {
+      "symbol": "FETUSDT",
+      "methods": {
+        "momentum": {
           "status": "not_confirmed",
           "reason": "No matching two-venue momentum pattern",
           "evidence": []
@@ -436,7 +596,7 @@
       "exchange_buyability_checked": false
     },
     {
-      "symbol": "ETHUSDT",
+      "symbol": "FILUSDT",
       "methods": {
         "momentum": {
           "status": "not_confirmed",
@@ -450,16 +610,8 @@
         },
         "short_squeeze": {
           "status": "not_evaluable",
-          "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
-          "evidence": [
-            {
-              "funding_percent": -0.000983,
-              "oi_change_4h_percent": -1.807,
-              "funding_interval_unverified": true,
-              "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=ETH-USDT-SWAP",
-              "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=ETH-USDT-SWAP"
-            }
-          ]
+          "reason": "No fresh and verified funding/OI pair",
+          "evidence": []
         },
         "fundamental_divergence": {
           "status": "not_evaluable",
@@ -477,7 +629,7 @@
       "exchange_buyability_checked": false
     },
     {
-      "symbol": "FETUSDT",
+      "symbol": "GRAMUSDT",
       "methods": {
         "momentum": {
           "status": "not_confirmed",
@@ -560,8 +712,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": -0.001236,
-              "oi_change_4h_percent": -5.383,
+              "funding_percent": 0.003901,
+              "oi_change_4h_percent": 3.884,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=HYPE-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=HYPE-USDT-SWAP"
@@ -924,9 +1076,24 @@
       "symbol": "NEARUSDT",
       "methods": {
         "momentum": {
-          "status": "not_confirmed",
-          "reason": "No matching two-venue momentum pattern",
-          "evidence": []
+          "status": "supported",
+          "reason": "Two independent spot venues confirmed momentum",
+          "evidence": [
+            {
+              "candle_start_utc": "2026-12-03T21:15:00+00:00",
+              "venues": [
+                "bitget",
+                "okx"
+              ],
+              "spot_usdt_reference": 3.4875,
+              "gain_percent_min": 3.104,
+              "volume_multiple_min": 2.69,
+              "source_urls": [
+                "https://www.okx.com/api/v5/market/candles?instId=NEAR-USDT&bar=15m&limit=30",
+                "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=NEARUSDT&interval=15m&limit=30"
+              ]
+            }
+          ]
         },
         "smart_money": {
           "status": "not_evaluable",
@@ -949,7 +1116,9 @@
           "evidence": []
         }
       },
-      "supported_methods": [],
+      "supported_methods": [
+        "momentum"
+      ],
       "trade_ready": false,
       "exchange_buyability_checked": false
     },
@@ -957,9 +1126,24 @@
       "symbol": "ONDOUSDT",
       "methods": {
         "momentum": {
-          "status": "not_confirmed",
-          "reason": "No matching two-venue momentum pattern",
-          "evidence": []
+          "status": "supported",
+          "reason": "Two independent spot venues confirmed momentum",
+          "evidence": [
+            {
+              "candle_start_utc": "2026-12-03T21:15:00+00:00",
+              "venues": [
+                "bitget",
+                "okx"
+              ],
+              "spot_usdt_reference": 0.27155,
+              "gain_percent_min": 2.84,
+              "volume_multiple_min": 4.53,
+              "source_urls": [
+                "https://www.okx.com/api/v5/market/candles?instId=ONDO-USDT&bar=15m&limit=30",
+                "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=ONDOUSDT&interval=15m&limit=30"
+              ]
+            }
+          ]
         },
         "smart_money": {
           "status": "not_evaluable",
@@ -982,7 +1166,9 @@
           "evidence": []
         }
       },
-      "supported_methods": [],
+      "supported_methods": [
+        "momentum"
+      ],
       "trade_ready": false,
       "exchange_buyability_checked": false
     },
@@ -1301,8 +1487,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": -0.003814,
-              "oi_change_4h_percent": -3.711,
+              "funding_percent": 0.004886,
+              "oi_change_4h_percent": -6.455,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=SOL-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=SOL-USDT-SWAP"
@@ -1358,7 +1544,7 @@
       "exchange_buyability_checked": false
     },
     {
-      "symbol": "SUIUSDT",
+      "symbol": "STRKUSDT",
       "methods": {
         "momentum": {
           "status": "not_confirmed",
@@ -1372,11 +1558,59 @@
         },
         "short_squeeze": {
           "status": "not_evaluable",
+          "reason": "No fresh and verified funding/OI pair",
+          "evidence": []
+        },
+        "fundamental_divergence": {
+          "status": "not_evaluable",
+          "reason": "No verified comparable 7-day fundamental metrics",
+          "evidence": []
+        },
+        "catalyst": {
+          "status": "not_evaluable",
+          "reason": "No dated official catalyst events ingested",
+          "evidence": []
+        }
+      },
+      "supported_methods": [],
+      "trade_ready": false,
+      "exchange_buyability_checked": false
+    },
+    {
+      "symbol": "SUIUSDT",
+      "methods": {
+        "momentum": {
+          "status": "supported",
+          "reason": "Two independent spot venues confirmed momentum",
+          "evidence": [
+            {
+              "candle_start_utc": "2026-12-03T21:15:00+00:00",
+              "venues": [
+                "bitget",
+                "okx"
+              ],
+              "spot_usdt_reference": 0.65735,
+              "gain_percent_min": 2.558,
+              "volume_multiple_min": 3.021,
+              "source_urls": [
+                "https://www.okx.com/api/v5/market/candles?instId=SUI-USDT&bar=15m&limit=30",
+                "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=SUIUSDT&interval=15m&limit=30"
+              ]
+            }
+          ]
+        },
+        "smart_money": {
+          "status": "not_evaluable",
+          "reason": "No independently verified wallet purchases",
+          "evidence": []
+        },
+        "short_squeeze": {
+          "status": "not_evaluable",
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": 0.003666,
-              "oi_change_4h_percent": -3.864,
+              "funding_percent": 0.000349,
+              "oi_change_4h_percent": -1.671,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=SUI-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=SUI-USDT-SWAP"
@@ -1394,7 +1628,9 @@
           "evidence": []
         }
       },
-      "supported_methods": [],
+      "supported_methods": [
+        "momentum"
+      ],
       "trade_ready": false,
       "exchange_buyability_checked": false
     },
@@ -1534,9 +1770,24 @@
       "symbol": "UNIUSDT",
       "methods": {
         "momentum": {
-          "status": "not_confirmed",
-          "reason": "No matching two-venue momentum pattern",
-          "evidence": []
+          "status": "supported",
+          "reason": "Two independent spot venues confirmed momentum",
+          "evidence": [
+            {
+              "candle_start_utc": "2026-12-03T21:15:00+00:00",
+              "venues": [
+                "bitget",
+                "okx"
+              ],
+              "spot_usdt_reference": 4.5385,
+              "gain_percent_min": 2.716,
+              "volume_multiple_min": 2.87,
+              "source_urls": [
+                "https://www.okx.com/api/v5/market/candles?instId=UNI-USDT&bar=15m&limit=30",
+                "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=UNIUSDT&interval=15m&limit=30"
+              ]
+            }
+          ]
         },
         "smart_money": {
           "status": "not_evaluable",
@@ -1559,7 +1810,9 @@
           "evidence": []
         }
       },
-      "supported_methods": [],
+      "supported_methods": [
+        "momentum"
+      ],
       "trade_ready": false,
       "exchange_buyability_checked": false
     },
@@ -1597,7 +1850,73 @@
       "exchange_buyability_checked": false
     },
     {
+      "symbol": "WLDUSDT",
+      "methods": {
+        "momentum": {
+          "status": "not_confirmed",
+          "reason": "No matching two-venue momentum pattern",
+          "evidence": []
+        },
+        "smart_money": {
+          "status": "not_evaluable",
+          "reason": "No independently verified wallet purchases",
+          "evidence": []
+        },
+        "short_squeeze": {
+          "status": "not_evaluable",
+          "reason": "No fresh and verified funding/OI pair",
+          "evidence": []
+        },
+        "fundamental_divergence": {
+          "status": "not_evaluable",
+          "reason": "No verified comparable 7-day fundamental metrics",
+          "evidence": []
+        },
+        "catalyst": {
+          "status": "not_evaluable",
+          "reason": "No dated official catalyst events ingested",
+          "evidence": []
+        }
+      },
+      "supported_methods": [],
+      "trade_ready": false,
+      "exchange_buyability_checked": false
+    },
+    {
       "symbol": "XLMUSDT",
+      "methods": {
+        "momentum": {
+          "status": "not_confirmed",
+          "reason": "No matching two-venue momentum pattern",
+          "evidence": []
+        },
+        "smart_money": {
+          "status": "not_evaluable",
+          "reason": "No independently verified wallet purchases",
+          "evidence": []
+        },
+        "short_squeeze": {
+          "status": "not_evaluable",
+          "reason": "No fresh and verified funding/OI pair",
+          "evidence": []
+        },
+        "fundamental_divergence": {
+          "status": "not_evaluable",
+          "reason": "No verified comparable 7-day fundamental metrics",
+          "evidence": []
+        },
+        "catalyst": {
+          "status": "not_evaluable",
+          "reason": "No dated official catalyst events ingested",
+          "evidence": []
+        }
+      },
+      "supported_methods": [],
+      "trade_ready": false,
+      "exchange_buyability_checked": false
+    },
+    {
+      "symbol": "XPLUSDT",
       "methods": {
         "momentum": {
           "status": "not_confirmed",

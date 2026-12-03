@@ -1,22 +1,557 @@
 {
-  "generated_at_utc": "2026-12-03T19:34:42.840391+00:00",
-  "feed_generated_at_utc": "2026-12-03T19:34:42.725211+00:00",
-  "audit_generated_at_utc": "2026-12-03T19:34:42.799836+00:00",
+  "generated_at_utc": "2026-12-03T21:35:54.110615+00:00",
+  "feed_generated_at_utc": "2026-12-03T21:35:53.546907+00:00",
+  "audit_generated_at_utc": "2026-12-03T21:35:54.019866+00:00",
   "research_only": true,
   "push_service_configured": false,
   "reliable_user_delivery_tested": false,
   "requires_independent_live_check": true,
-  "candidate_count": 0,
-  "candidates": [],
-  "historical_candidate_count": 4,
-  "historical_candidates": [
+  "candidate_count": 23,
+  "candidates": [
     {
+      "event_id": "BTCUSDT|2026-12-03T21:15:00+00:00|MOMENTUM_RESEARCH",
+      "symbol": "BTCUSDT",
+      "research_stage": "MOMENTUM_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 54127.73,
+      "venues": [
+        "bitget",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "supported",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "higher"
+    },
+    {
+      "event_id": "UNIUSDT|2026-12-03T21:15:00+00:00|MOMENTUM_RESEARCH",
+      "symbol": "UNIUSDT",
+      "research_stage": "MOMENTUM_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 4.5385,
+      "venues": [
+        "bitget",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "supported",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "higher"
+    },
+    {
+      "event_id": "NEARUSDT|2026-12-03T21:15:00+00:00|MOMENTUM_RESEARCH",
       "symbol": "NEARUSDT",
       "research_stage": "MOMENTUM_RESEARCH",
-      "first_seen_utc": "2026-12-02T20:43:08.783328+00:00",
-      "classification": "historical_only",
-      "not_a_buy_signal": true
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 3.48733333,
+      "venues": [
+        "bitget",
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "supported",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "higher"
     },
+    {
+      "event_id": "ARBUSDT|2026-12-03T21:15:00+00:00|MOMENTUM_RESEARCH",
+      "symbol": "ARBUSDT",
+      "research_stage": "MOMENTUM_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 0.12164,
+      "venues": [
+        "bitget",
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "supported",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_confirmed",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "higher"
+    },
+    {
+      "event_id": "SUIUSDT|2026-12-03T21:15:00+00:00|MOMENTUM_RESEARCH",
+      "symbol": "SUIUSDT",
+      "research_stage": "MOMENTUM_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 0.65735,
+      "venues": [
+        "bitget",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "supported",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "higher"
+    },
+    {
+      "event_id": "ONDOUSDT|2026-12-03T21:15:00+00:00|MOMENTUM_RESEARCH",
+      "symbol": "ONDOUSDT",
+      "research_stage": "MOMENTUM_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 0.27155,
+      "venues": [
+        "bitget",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "supported",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "higher"
+    },
+    {
+      "event_id": "ENAUSDT|2026-12-03T21:15:00+00:00|MOMENTUM_RESEARCH",
+      "symbol": "ENAUSDT",
+      "research_stage": "MOMENTUM_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 0.103685,
+      "venues": [
+        "bitget",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "supported",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "higher"
+    },
+    {
+      "event_id": "ETHUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "ETHUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 1643.04,
+      "venues": [
+        "bitget",
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    },
+    {
+      "event_id": "SOLUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "SOLUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 69.29333333,
+      "venues": [
+        "bitget",
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    },
+    {
+      "event_id": "LINKUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "LINKUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 8.703,
+      "venues": [
+        "bitget",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_confirmed",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    },
+    {
+      "event_id": "PEPEUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "PEPEUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 3.36e-06,
+      "venues": [
+        "bitget",
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    },
+    {
+      "event_id": "HYPEUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "HYPEUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 65.497,
+      "venues": [
+        "bitget",
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    },
+    {
+      "event_id": "ADAUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "ADAUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 0.14258667,
+      "venues": [
+        "bitget",
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    },
+    {
+      "event_id": "XRPUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "XRPUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 0.87383333,
+      "venues": [
+        "bitget",
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    },
+    {
+      "event_id": "DOGEUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "DOGEUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 0.05715,
+      "venues": [
+        "bitget",
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    },
+    {
+      "event_id": "LTCUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "LTCUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 40.775,
+      "venues": [
+        "bitget",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    },
+    {
+      "event_id": "BCHUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "BCHUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 211.035,
+      "venues": [
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    },
+    {
+      "event_id": "TAOUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "TAOUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 177.90666667,
+      "venues": [
+        "bitget",
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    },
+    {
+      "event_id": "PUMPUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "PUMPUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 0.00263033,
+      "venues": [
+        "bitget",
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    },
+    {
+      "event_id": "XLMUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "XLMUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 0.11891,
+      "venues": [
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    },
+    {
+      "event_id": "BNBUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "BNBUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 522.77333333,
+      "venues": [
+        "bitget",
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    },
+    {
+      "event_id": "FILUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "FILUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 0.501,
+      "venues": [
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    },
+    {
+      "event_id": "WLDUSDT|2026-12-03T21:15:00+00:00|EARLY_RESEARCH",
+      "symbol": "WLDUSDT",
+      "research_stage": "EARLY_RESEARCH",
+      "first_seen_utc": "2026-12-03T21:35:53.546907+00:00",
+      "candle_start_utc": "2026-12-03T21:15:00+00:00",
+      "reference_price_usdt": 0.23825,
+      "venues": [
+        "gate",
+        "okx"
+      ],
+      "methods": {
+        "momentum": "not_confirmed",
+        "smart_money": "not_evaluable",
+        "short_squeeze": "not_evaluable",
+        "fundamental_divergence": "not_evaluable",
+        "catalyst": "not_evaluable"
+      },
+      "coin_exchange_buyability_checked": false,
+      "must_recheck_live_price": true,
+      "not_a_buy_signal": true,
+      "priority": "watch"
+    }
+  ],
+  "historical_candidate_count": 3,
+  "historical_candidates": [
     {
       "symbol": "ZECUSDT",
       "research_stage": "EARLY_RESEARCH",
@@ -39,9 +574,9 @@
       "not_a_buy_signal": true
     }
   ],
-  "historical_event_count": 4,
+  "historical_event_count": 3,
   "underlying_source_classification": "current",
   "historical_research_max_age_minutes": 1440,
-  "status": "NO_CURRENT_VALIDATED_CANDIDATES",
+  "status": "RESEARCH_CANDIDATES",
   "notice": "Reader inbox only; ChatGPT tasks must fetch and independently validate. No direct push or trading permission."
 }
