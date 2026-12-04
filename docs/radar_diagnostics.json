@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-04T12:10:32.240589+00:00",
-  "latest_generated_at_utc": "2026-12-04T12:09:34+00:00",
-  "latest_age_minutes": 0.97,
+  "generated_at_utc": "2026-12-04T13:47:16.964958+00:00",
+  "latest_generated_at_utc": "2026-12-04T13:46:16+00:00",
+  "latest_age_minutes": 1.02,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
     "checks": 150,
     "valid": 137,
-    "volume_1_8x": 15,
+    "volume_1_8x": 23,
     "invalid": 13,
     "invalid_ValueError": 6,
     "invalid_HTTPError": 7
@@ -16,20 +16,11 @@
   "single_venue_watchlist_total": 0,
   "discovery_status": "no_correlated_candidates",
   "discovery_diagnostics": {
-    "gate_shortlist": 28,
-    "ticker_correlated": 2,
+    "gate_shortlist": 29,
+    "ticker_correlated": 0,
     "okx_bitget_pairs": 0,
-    "candle_checked": 2,
-    "candle_rejected": [
-      {
-        "symbol": "PONSUSDT",
-        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "XPLUSDT",
-        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
-      }
-    ],
+    "candle_checked": 0,
+    "candle_rejected": [],
     "validated": 0
   },
   "discovery_venue_fetch_errors": {},
