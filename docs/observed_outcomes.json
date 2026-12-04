@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T10:00:39.624788+00:00",
+  "generated_at_utc": "2026-12-04T11:04:36.923554+00:00",
   "research_only": true,
   "no_actual_orders_or_fills": true,
   "fee_assumption_roundtrip_percent": 0.5,
@@ -8,14 +8,14 @@
   "checkpoint_summary": {
     "0.25h": {
       "observed": 0,
-      "missed": 105,
+      "missed": 112,
       "median_net_percent": null,
       "positive_fraction": null,
       "sufficient_sample": false
     },
     "0.5h": {
       "observed": 7,
-      "missed": 98,
+      "missed": 105,
       "median_net_percent": -0.6034,
       "positive_fraction": 0.4286,
       "sufficient_sample": false
@@ -28,10 +28,10 @@
       "sufficient_sample": true
     },
     "2h": {
-      "observed": 12,
+      "observed": 19,
       "missed": 93,
-      "median_net_percent": -0.0313,
-      "positive_fraction": 0.5,
+      "median_net_percent": 0.0214,
+      "positive_fraction": 0.5263,
       "sufficient_sample": false
     },
     "4h": {
@@ -80,9 +80,9 @@
           "wins": 6
         },
         "2h": {
-          "n": 12,
-          "mean_net": 0.8862,
-          "wins": 6
+          "n": 19,
+          "mean_net": 0.5723,
+          "wins": 10
         },
         "4h": {
           "n": 8,
@@ -117,9 +117,9 @@
           "wins": 6
         },
         "2h": {
-          "n": 12,
-          "mean_net": 0.8862,
-          "wins": 6
+          "n": 19,
+          "mean_net": 0.5723,
+          "wins": 10
         },
         "4h": {
           "n": 8,
@@ -228,9 +228,9 @@
           "wins": 4
         },
         "2h": {
-          "n": 4,
-          "mean_net": 0.2429,
-          "wins": 2
+          "n": 11,
+          "mean_net": 0.11,
+          "wins": 6
         },
         "4h": {
           "n": 4,
