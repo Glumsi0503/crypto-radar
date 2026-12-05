@@ -462,12 +462,17 @@
         "okx",
         "gate"
       ],
-      "state": "open",
-      "last_price_usdt": 782.6,
+      "state": "closed",
+      "last_price_usdt": 779.44,
       "best_return_percent": 0,
-      "worst_return_percent": -2.4633427430159616,
+      "worst_return_percent": -2.8571784661594157,
       "eligible_for_real_trade": false,
-      "last_seen_utc": "2026-12-05T15:55:44.764338+00:00"
+      "last_seen_utc": "2026-12-05T16:55:45.575067+00:00",
+      "closed_at_utc": "2026-12-05T16:55:45.575067+00:00",
+      "close_reference_usdt": 779.44,
+      "exit_reason": "stop_observed",
+      "net_pnl_percent": -3.35718,
+      "note": "Observed checkpoint price, not true intrabar stop/target execution; may overstate realizable fills."
     }
   ]
 }
