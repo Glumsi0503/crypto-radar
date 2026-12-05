@@ -376,12 +376,17 @@
         "gate",
         "bitget"
       ],
-      "state": "open",
-      "last_price_usdt": 7.528,
+      "state": "closed",
+      "last_price_usdt": 7.247,
       "best_return_percent": 0.9724364563074239,
-      "worst_return_percent": 0,
+      "worst_return_percent": -2.7965931191737625,
       "eligible_for_real_trade": false,
-      "last_seen_utc": "2026-12-05T00:37:35.975723+00:00"
+      "last_seen_utc": "2026-12-05T02:11:32.228925+00:00",
+      "closed_at_utc": "2026-12-05T02:11:32.228925+00:00",
+      "close_reference_usdt": 7.247,
+      "exit_reason": "stop_observed",
+      "net_pnl_percent": -3.29659,
+      "note": "Observed checkpoint price, not true intrabar stop/target execution; may overstate realizable fills."
     },
     {
       "symbol": "AAVEUSDT",
@@ -392,12 +397,17 @@
         "gate",
         "bitget"
       ],
-      "state": "open",
-      "last_price_usdt": 76.98,
+      "state": "closed",
+      "last_price_usdt": 73.28,
       "best_return_percent": 0.5288932419196923,
-      "worst_return_percent": 0,
+      "worst_return_percent": -4.3029709435194246,
       "eligible_for_real_trade": false,
-      "last_seen_utc": "2026-12-05T00:37:35.975723+00:00"
+      "last_seen_utc": "2026-12-05T02:11:32.228925+00:00",
+      "closed_at_utc": "2026-12-05T02:11:32.228925+00:00",
+      "close_reference_usdt": 73.28,
+      "exit_reason": "stop_observed",
+      "net_pnl_percent": -4.80297,
+      "note": "Observed checkpoint price, not true intrabar stop/target execution; may overstate realizable fills."
     },
     {
       "symbol": "NEARUSDT",
@@ -409,12 +419,17 @@
         "gate",
         "bitget"
       ],
-      "state": "open",
-      "last_price_usdt": 2.901,
+      "state": "closed",
+      "last_price_usdt": 2.697,
       "best_return_percent": 0,
-      "worst_return_percent": -1.3712600876827574,
+      "worst_return_percent": -8.306890195270721,
       "eligible_for_real_trade": false,
-      "last_seen_utc": "2026-12-05T00:37:35.975723+00:00"
+      "last_seen_utc": "2026-12-05T02:11:32.228925+00:00",
+      "closed_at_utc": "2026-12-05T02:11:32.228925+00:00",
+      "close_reference_usdt": 2.697,
+      "exit_reason": "stop_observed",
+      "net_pnl_percent": -8.80689,
+      "note": "Observed checkpoint price, not true intrabar stop/target execution; may overstate realizable fills."
     }
   ]
 }
