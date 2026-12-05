@@ -1,37 +1,13 @@
 {
-  "generated_at_utc": "2026-12-05T14:16:57.863565+00:00",
-  "feed_generated_at_utc": "2026-12-05T14:16:57.549384+00:00",
-  "audit_generated_at_utc": "2026-12-05T14:16:57.813007+00:00",
+  "generated_at_utc": "2026-12-05T15:06:55.262212+00:00",
+  "feed_generated_at_utc": "2026-12-05T15:06:54.880389+00:00",
+  "audit_generated_at_utc": "2026-12-05T15:06:55.201561+00:00",
   "research_only": true,
   "push_service_configured": false,
   "reliable_user_delivery_tested": false,
   "requires_independent_live_check": true,
-  "candidate_count": 1,
-  "candidates": [
-    {
-      "event_id": "ZECUSDT|2026-12-05T13:45:00+00:00|MOMENTUM_RESEARCH",
-      "symbol": "ZECUSDT",
-      "research_stage": "MOMENTUM_RESEARCH",
-      "first_seen_utc": "2026-12-05T14:16:57.549384+00:00",
-      "candle_start_utc": "2026-12-05T13:45:00+00:00",
-      "reference_price_usdt": 802.365,
-      "venues": [
-        "gate",
-        "okx"
-      ],
-      "methods": {
-        "momentum": "supported",
-        "smart_money": "not_evaluable",
-        "short_squeeze": "not_evaluable",
-        "fundamental_divergence": "not_evaluable",
-        "catalyst": "not_evaluable"
-      },
-      "coin_exchange_buyability_checked": false,
-      "must_recheck_live_price": true,
-      "not_a_buy_signal": true,
-      "priority": "higher"
-    }
-  ],
+  "candidate_count": 0,
+  "candidates": [],
   "historical_candidate_count": 44,
   "historical_candidates": [
     {
@@ -346,6 +322,6 @@
   "historical_event_count": 44,
   "underlying_source_classification": "current",
   "historical_research_max_age_minutes": 1440,
-  "status": "RESEARCH_CANDIDATES",
+  "status": "NO_CURRENT_VALIDATED_CANDIDATES",
   "notice": "Reader inbox only; ChatGPT tasks must fetch and independently validate. No direct push or trading permission."
 }

@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-05T14:16:57.813007+00:00",
-  "spot_source_at_utc": "2026-12-05T14:15:55+00:00",
+  "generated_at_utc": "2026-12-05T15:06:55.201561+00:00",
+  "spot_source_at_utc": "2026-12-05T15:05:55+00:00",
   "enrichment_fresh": true,
   "derivatives_fresh": true,
   "research_only": true,
@@ -313,8 +313,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": 0.001711,
-              "oi_change_4h_percent": -1.705,
+              "funding_percent": 0.002389,
+              "oi_change_4h_percent": 2.642,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=BTC-USDT-SWAP"
@@ -453,8 +453,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": 0.000132,
-              "oi_change_4h_percent": -4.055,
+              "funding_percent": -0.001912,
+              "oi_change_4h_percent": -2.9,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=ETH-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=ETH-USDT-SWAP"
@@ -560,8 +560,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": 0.008354,
-              "oi_change_4h_percent": -7.297,
+              "funding_percent": 0.005889,
+              "oi_change_4h_percent": -7.148,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=HYPE-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=HYPE-USDT-SWAP"
@@ -1301,8 +1301,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": 0.003323,
-              "oi_change_4h_percent": -1.491,
+              "funding_percent": 3.9e-05,
+              "oi_change_4h_percent": -0.746,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=SOL-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=SOL-USDT-SWAP"
@@ -1375,8 +1375,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": -0.010948,
-              "oi_change_4h_percent": 0.526,
+              "funding_percent": -0.008994,
+              "oi_change_4h_percent": -6.273,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=SUI-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=SUI-USDT-SWAP"
@@ -1666,24 +1666,9 @@
       "symbol": "ZECUSDT",
       "methods": {
         "momentum": {
-          "status": "supported",
-          "reason": "Two independent spot venues confirmed momentum",
-          "evidence": [
-            {
-              "candle_start_utc": "2026-12-05T13:45:00+00:00",
-              "venues": [
-                "gate",
-                "okx"
-              ],
-              "spot_usdt_reference": 802.365,
-              "gain_percent_min": 2.572,
-              "volume_multiple_min": 2.63,
-              "source_urls": [
-                "https://www.okx.com/api/v5/market/candles?instId=ZEC-USDT&bar=15m&limit=30",
-                "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ZEC_USDT&interval=15m&limit=30"
-              ]
-            }
-          ]
+          "status": "not_confirmed",
+          "reason": "No matching two-venue momentum pattern",
+          "evidence": []
         },
         "smart_money": {
           "status": "not_evaluable",
@@ -1706,9 +1691,7 @@
           "evidence": []
         }
       },
-      "supported_methods": [
-        "momentum"
-      ],
+      "supported_methods": [],
       "trade_ready": false,
       "exchange_buyability_checked": false
     },

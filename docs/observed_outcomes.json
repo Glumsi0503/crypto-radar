@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T14:16:58.052950+00:00",
+  "generated_at_utc": "2026-12-05T15:06:55.488980+00:00",
   "research_only": true,
   "no_actual_orders_or_fills": true,
   "fee_assumption_roundtrip_percent": 0.5,
@@ -14,10 +14,10 @@
       "sufficient_sample": false
     },
     "0.5h": {
-      "observed": 18,
+      "observed": 19,
       "missed": 138,
-      "median_net_percent": -1.269,
-      "positive_fraction": 0.1667,
+      "median_net_percent": -1.3132,
+      "positive_fraction": 0.1579,
       "sufficient_sample": false
     },
     "1h": {
@@ -35,10 +35,10 @@
       "sufficient_sample": true
     },
     "4h": {
-      "observed": 61,
+      "observed": 72,
       "missed": 84,
-      "median_net_percent": -0.88,
-      "positive_fraction": 0.3607,
+      "median_net_percent": -1.5701,
+      "positive_fraction": 0.3194,
       "sufficient_sample": true
     },
     "24h": {
@@ -70,8 +70,8 @@
           "wins": 0
         },
         "0.5h": {
-          "n": 18,
-          "mean_net": -1.2973,
+          "n": 19,
+          "mean_net": -1.2982,
           "wins": 3
         },
         "1h": {
@@ -85,9 +85,9 @@
           "wins": 10
         },
         "4h": {
-          "n": 13,
-          "mean_net": 0.0347,
-          "wins": 7
+          "n": 24,
+          "mean_net": -2.0932,
+          "wins": 8
         },
         "24h": {
           "n": 15,
@@ -122,9 +122,9 @@
           "wins": 10
         },
         "4h": {
-          "n": 13,
-          "mean_net": 0.0347,
-          "wins": 7
+          "n": 23,
+          "mean_net": -2.0204,
+          "wins": 8
         },
         "24h": {
           "n": 15,
@@ -181,8 +181,8 @@
           "wins": 0
         },
         "0.5h": {
-          "n": 3,
-          "mean_net": -1.6954,
+          "n": 4,
+          "mean_net": -1.5998,
           "wins": 0
         },
         "1h": {
@@ -196,8 +196,8 @@
           "wins": 4
         },
         "4h": {
-          "n": 9,
-          "mean_net": 0.032,
+          "n": 10,
+          "mean_net": -0.348,
           "wins": 5
         },
         "24h": {
@@ -218,8 +218,8 @@
           "wins": 0
         },
         "0.5h": {
-          "n": 2,
-          "mean_net": -0.8972,
+          "n": 3,
+          "mean_net": -1.0358,
           "wins": 0
         },
         "1h": {
@@ -484,9 +484,9 @@
       {
         "first_seen_minute_utc": "2026-12-05T11:00",
         "simultaneous_events": 11,
-        "observed_4h": 0,
-        "positive_4h": 0,
-        "mean_net_4h": null
+        "observed_4h": 11,
+        "positive_4h": 1,
+        "mean_net_4h": -4.608
       },
       {
         "first_seen_minute_utc": "2026-12-05T14:16",
