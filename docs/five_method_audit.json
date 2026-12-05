@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-05T09:59:58.342784+00:00",
-  "spot_source_at_utc": "2026-12-05T09:59:03+00:00",
+  "generated_at_utc": "2026-12-05T11:00:24.274804+00:00",
+  "spot_source_at_utc": "2026-12-05T10:59:22+00:00",
   "enrichment_fresh": true,
   "derivatives_fresh": true,
   "research_only": true,
@@ -313,8 +313,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": -0.001553,
-              "oi_change_4h_percent": -0.303,
+              "funding_percent": -0.001081,
+              "oi_change_4h_percent": -3.077,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=BTC-USDT-SWAP"
@@ -453,8 +453,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": -0.003265,
-              "oi_change_4h_percent": 1.777,
+              "funding_percent": -0.003226,
+              "oi_change_4h_percent": -1.28,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=ETH-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=ETH-USDT-SWAP"
@@ -560,8 +560,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": 0.000121,
-              "oi_change_4h_percent": -2.194,
+              "funding_percent": 3.4e-05,
+              "oi_change_4h_percent": -1.079,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=HYPE-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=HYPE-USDT-SWAP"
@@ -1301,8 +1301,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": -0.001315,
-              "oi_change_4h_percent": -2.851,
+              "funding_percent": 0.00185,
+              "oi_change_4h_percent": -1.796,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=SOL-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=SOL-USDT-SWAP"
@@ -1375,8 +1375,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": -0.018705,
-              "oi_change_4h_percent": -2.652,
+              "funding_percent": -0.019104,
+              "oi_change_4h_percent": 2.24,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=SUI-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=SUI-USDT-SWAP"
@@ -1666,9 +1666,24 @@
       "symbol": "ZECUSDT",
       "methods": {
         "momentum": {
-          "status": "not_confirmed",
-          "reason": "No matching two-venue momentum pattern",
-          "evidence": []
+          "status": "supported",
+          "reason": "Two independent spot venues confirmed momentum",
+          "evidence": [
+            {
+              "candle_start_utc": "2026-12-05T10:30:00+00:00",
+              "venues": [
+                "bitget",
+                "okx"
+              ],
+              "spot_usdt_reference": 822.44,
+              "gain_percent_min": 3.693,
+              "volume_multiple_min": 4.166,
+              "source_urls": [
+                "https://www.okx.com/api/v5/market/candles?instId=ZEC-USDT&bar=15m&limit=30",
+                "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=ZECUSDT&interval=15m&limit=30"
+              ]
+            }
+          ]
         },
         "smart_money": {
           "status": "not_evaluable",
@@ -1691,7 +1706,9 @@
           "evidence": []
         }
       },
-      "supported_methods": [],
+      "supported_methods": [
+        "momentum"
+      ],
       "trade_ready": false,
       "exchange_buyability_checked": false
     },

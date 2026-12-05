@@ -1,39 +1,176 @@
 {
-  "generated_at_utc": "2026-12-05T09:59:59.535446+00:00",
-  "latest_generated_at_utc": "2026-12-05T09:59:03+00:00",
-  "latest_age_minutes": 0.94,
+  "generated_at_utc": "2026-12-05T11:00:25.738599+00:00",
+  "latest_generated_at_utc": "2026-12-05T10:59:22+00:00",
+  "latest_age_minutes": 1.06,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
     "checks": 150,
     "valid": 137,
+    "gain_1_5": 15,
+    "volume_1_8x": 129,
+    "single_venue_early": 12,
     "invalid": 13,
     "invalid_ValueError": 6,
     "invalid_HTTPError": 7,
-    "volume_1_8x": 9
+    "single_venue_momentum": 2,
+    "two_venue_early": 3,
+    "two_venue_momentum": 1
   },
-  "single_venue_watchlist": [],
-  "single_venue_watchlist_total": 0,
+  "single_venue_watchlist": [
+    {
+      "symbol": "TIAUSDT",
+      "venue": "bitget",
+      "candle_start_utc": "2026-12-05T10:30:00+00:00",
+      "gain_percent": 1.33678,
+      "volume_multiplier": 30.1156,
+      "quote_volume_usdt": 43311.7,
+      "reference_price_usdt": 0.235,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "venue": "bitget",
+      "candle_start_utc": "2026-12-05T10:30:00+00:00",
+      "gain_percent": 1.15191,
+      "volume_multiplier": 30.8036,
+      "quote_volume_usdt": 880892.22,
+      "reference_price_usdt": 2.81e-06,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "ARBUSDT",
+      "venue": "bitget",
+      "candle_start_utc": "2026-12-05T10:30:00+00:00",
+      "gain_percent": 1.09225,
+      "volume_multiplier": 25.7065,
+      "quote_volume_usdt": 282147.24,
+      "reference_price_usdt": 0.10181,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "ZECUSDT",
+      "venue": "bitget",
+      "candle_start_utc": "2026-12-05T10:30:00+00:00",
+      "gain_percent": 3.69343,
+      "volume_multiplier": 6.0268,
+      "quote_volume_usdt": 1492230.6,
+      "reference_price_usdt": 822.04,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "venue": "okx",
+      "candle_start_utc": "2026-12-05T10:30:00+00:00",
+      "gain_percent": 1.0772,
+      "volume_multiplier": 19.3601,
+      "quote_volume_usdt": 774716.75,
+      "reference_price_usdt": 0.002252,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "WIFUSDT",
+      "venue": "bitget",
+      "candle_start_utc": "2026-12-05T10:30:00+00:00",
+      "gain_percent": 1.30662,
+      "volume_multiplier": 15.5259,
+      "quote_volume_usdt": 30156.31,
+      "reference_price_usdt": 0.1163,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "venue": "gate",
+      "candle_start_utc": "2026-12-05T10:30:00+00:00",
+      "gain_percent": 1.03185,
+      "volume_multiplier": 19.6209,
+      "quote_volume_usdt": 556650.44,
+      "reference_price_usdt": 0.002252,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "TIAUSDT",
+      "venue": "okx",
+      "candle_start_utc": "2026-12-05T10:30:00+00:00",
+      "gain_percent": 1.42303,
+      "volume_multiplier": 13.9083,
+      "quote_volume_usdt": 64434.02,
+      "reference_price_usdt": 0.2352,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "BTCUSDT",
+      "venue": "okx",
+      "candle_start_utc": "2026-12-05T10:30:00+00:00",
+      "gain_percent": 1.72154,
+      "volume_multiplier": 10.8014,
+      "quote_volume_usdt": 130788564.25,
+      "reference_price_usdt": 44404.4,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "ZECUSDT",
+      "venue": "okx",
+      "candle_start_utc": "2026-12-05T10:30:00+00:00",
+      "gain_percent": 3.93331,
+      "volume_multiplier": 4.1663,
+      "quote_volume_usdt": 2946668.4,
+      "reference_price_usdt": 822.84,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "FETUSDT",
+      "venue": "bitget",
+      "candle_start_utc": "2026-12-05T10:30:00+00:00",
+      "gain_percent": 1.03413,
+      "volume_multiplier": 15.5396,
+      "quote_volume_usdt": 95679.92,
+      "reference_price_usdt": 0.0977,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "ENAUSDT",
+      "venue": "bitget",
+      "candle_start_utc": "2026-12-05T10:30:00+00:00",
+      "gain_percent": 1.14877,
+      "volume_multiplier": 13.9854,
+      "quote_volume_usdt": 752385.62,
+      "reference_price_usdt": 0.08805,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    }
+  ],
+  "single_venue_watchlist_total": 36,
   "discovery_status": "no_correlated_candidates",
   "discovery_diagnostics": {
-    "gate_shortlist": 32,
-    "ticker_correlated": 3,
+    "gate_shortlist": 33,
+    "ticker_correlated": 0,
     "okx_bitget_pairs": 0,
-    "candle_checked": 3,
-    "candle_rejected": [
-      {
-        "symbol": "XPLUSDT",
-        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "ZROUSDT",
-        "reason": "ValueError: okx:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "CCUSDT",
-        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
-      }
-    ],
+    "candle_checked": 0,
+    "candle_rejected": [],
     "validated": 0
   },
   "discovery_venue_fetch_errors": {},
@@ -42,8 +179,8 @@
     "gate",
     "okx"
   ],
-  "feed_current_candidates": 0,
-  "feed_recent_events_3h": 0,
+  "feed_current_candidates": 11,
+  "feed_recent_events_3h": 11,
   "trade_ready": false,
   "auto_push_connected": false,
   "note": "Diagnostic counts only. No independent live validation, fills or trading signals."

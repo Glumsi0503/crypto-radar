@@ -1,9 +1,24 @@
 {
-  "generated_at_utc": "2026-12-05T09:59:58.051524+00:00",
+  "generated_at_utc": "2026-12-05T11:00:23.764490+00:00",
   "status": "RESEARCH_ONLY",
   "eligible_for_real_trading": false,
-  "candidates": [],
-  "paper_open": 0,
+  "candidates": [
+    {
+      "symbol": "ZECUSDT",
+      "candle_start_utc": "2026-12-05T10:30:00+00:00",
+      "price_reference_usdt": 822.72333333,
+      "venues": [
+        "okx",
+        "gate",
+        "bitget"
+      ],
+      "min_quote_volume_usdt": 550004.78,
+      "min_volume_multiplier": 2.497,
+      "label": "RESEARCH_PAPER_ONLY",
+      "exchange_buyability_verified": false
+    }
+  ],
+  "paper_open": 1,
   "paper_performance": {
     "closed": 20,
     "winners": 5,
