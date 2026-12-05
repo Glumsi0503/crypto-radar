@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-05T04:38:23.699998+00:00",
+  "generated_at_utc": "2026-12-05T05:38:53.807271+00:00",
   "research_only": true,
   "no_actual_orders_or_fills": true,
   "fee_assumption_roundtrip_percent": 0.5,
   "slippage_modelled": false,
-  "observation_count": 143,
+  "observation_count": 145,
   "checkpoint_summary": {
     "0.25h": {
       "observed": 0,
-      "missed": 142,
+      "missed": 143,
       "median_net_percent": null,
       "positive_fraction": null,
       "sufficient_sample": false
     },
     "0.5h": {
       "observed": 7,
-      "missed": 135,
+      "missed": 136,
       "median_net_percent": -0.6034,
       "positive_fraction": 0.4286,
       "sufficient_sample": false
@@ -28,15 +28,15 @@
       "sufficient_sample": true
     },
     "2h": {
-      "observed": 19,
+      "observed": 20,
       "missed": 123,
-      "median_net_percent": 0.0214,
-      "positive_fraction": 0.5263,
+      "median_net_percent": 0.005,
+      "positive_fraction": 0.5,
       "sufficient_sample": false
     },
     "4h": {
       "observed": 58,
-      "missed": 56,
+      "missed": 84,
       "median_net_percent": -0.873,
       "positive_fraction": 0.3621,
       "sufficient_sample": true
@@ -80,8 +80,8 @@
           "wins": 19
         },
         "2h": {
-          "n": 19,
-          "mean_net": 0.5723,
+          "n": 20,
+          "mean_net": 0.5431,
           "wins": 10
         },
         "4h": {
@@ -117,8 +117,8 @@
           "wins": 18
         },
         "2h": {
-          "n": 19,
-          "mean_net": 0.5723,
+          "n": 20,
+          "mean_net": 0.5431,
           "wins": 10
         },
         "4h": {
@@ -191,8 +191,8 @@
           "wins": 6
         },
         "2h": {
-          "n": 8,
-          "mean_net": 0.8744,
+          "n": 9,
+          "mean_net": 0.776,
           "wins": 4
         },
         "4h": {
@@ -470,6 +470,13 @@
       {
         "first_seen_minute_utc": "2026-12-05T03:29",
         "simultaneous_events": 1,
+        "observed_4h": 0,
+        "positive_4h": 0,
+        "mean_net_4h": null
+      },
+      {
+        "first_seen_minute_utc": "2026-12-05T05:38",
+        "simultaneous_events": 2,
         "observed_4h": 0,
         "positive_4h": 0,
         "mean_net_4h": null
