@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-04T23:34:45.684707+00:00",
+  "generated_at_utc": "2026-12-05T00:37:36.611379+00:00",
   "research_only": true,
   "no_actual_orders_or_fills": true,
   "fee_assumption_roundtrip_percent": 0.5,
   "slippage_modelled": false,
-  "observation_count": 140,
+  "observation_count": 142,
   "checkpoint_summary": {
     "0.25h": {
       "observed": 0,
@@ -21,10 +21,10 @@
       "sufficient_sample": false
     },
     "1h": {
-      "observed": 52,
+      "observed": 80,
       "missed": 60,
       "median_net_percent": -0.197,
-      "positive_fraction": 0.4038,
+      "positive_fraction": 0.4125,
       "sufficient_sample": true
     },
     "2h": {
@@ -75,9 +75,9 @@
           "wins": 3
         },
         "1h": {
-          "n": 14,
-          "mean_net": -0.496,
-          "wins": 6
+          "n": 42,
+          "mean_net": -0.3136,
+          "wins": 18
         },
         "2h": {
           "n": 19,
@@ -112,9 +112,9 @@
           "wins": 3
         },
         "1h": {
-          "n": 14,
-          "mean_net": -0.496,
-          "wins": 6
+          "n": 41,
+          "mean_net": -0.3544,
+          "wins": 17
         },
         "2h": {
           "n": 19,
@@ -186,9 +186,9 @@
           "wins": 0
         },
         "1h": {
-          "n": 6,
-          "mean_net": -1.1374,
-          "wins": 3
+          "n": 10,
+          "mean_net": -0.641,
+          "wins": 5
         },
         "2h": {
           "n": 8,
@@ -223,9 +223,9 @@
           "wins": 0
         },
         "1h": {
-          "n": 12,
-          "mean_net": -1.1518,
-          "wins": 4
+          "n": 40,
+          "mean_net": -0.5012,
+          "wins": 16
         },
         "2h": {
           "n": 11,
@@ -456,6 +456,13 @@
       {
         "first_seen_minute_utc": "2026-12-04T23:34",
         "simultaneous_events": 28,
+        "observed_4h": 0,
+        "positive_4h": 0,
+        "mean_net_4h": null
+      },
+      {
+        "first_seen_minute_utc": "2026-12-05T00:37",
+        "simultaneous_events": 2,
         "observed_4h": 0,
         "positive_4h": 0,
         "mean_net_4h": null
