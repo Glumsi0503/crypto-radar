@@ -25,12 +25,12 @@ def segments(b):
         out[-1].append(x)
     return out
 def main():
-    report={"research_only":True,"fee_slippage_roundtrip":.007,"results":[]}
-    for year in range(2022,2027):
+    report={"research_only":True,"fee_slippage_roundtrip":.007,"requested_start":"2017-01-01","end_policy":"Completed monthly archives only; missing months and pre-listing periods are not simulated","results":[]}
+    for year in range(2017,dt.date.today().year+1):
         btc=load("BTCUSDT",year)
         br={btc[i][0]:btc[i][4]/btc[i-16][4]-1 for i in range(16,len(btc)) if btc[i][0]-btc[i-16][0]==14400000}
         for s in ("BTCUSDT","ETHUSDT","SOLUSDT","LINKUSDT","AVAXUSDT","UNIUSDT","NEARUSDT","SUIUSDT"):
             b=btc if s=="BTCUSDT" else load(s,year)
-            report["results"].append({"symbol":s,"year":year,"bars":len(b),"segments":[replay(x,br) for x in segments(b) if len(x)>51]})
+            report["results"].append({"symbol":s,"year":year,"bars":len(b),"first_bar_utc":dt.datetime.fromtimestamp(b[0][0]/1000,dt.timezone.utc).isoformat() if b else None,"last_bar_utc":dt.datetime.fromtimestamp(b[-1][0]/1000,dt.timezone.utc).isoformat() if b else None,"segments":[replay(x,br) for x in segments(b) if len(x)>51]})
     Path("v3_backtest.json").write_text(json.dumps(report,indent=2))
 if __name__=="__main__":main()
