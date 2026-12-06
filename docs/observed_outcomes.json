@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-06T13:02:54.053201+00:00",
+  "generated_at_utc": "2026-12-06T14:08:39.072708+00:00",
   "research_only": true,
   "no_actual_orders_or_fills": true,
   "fee_assumption_roundtrip_percent": 0.5,
   "slippage_modelled": false,
-  "observation_count": 169,
+  "observation_count": 170,
   "checkpoint_summary": {
     "0.25h": {
       "observed": 0,
-      "missed": 167,
+      "missed": 169,
       "median_net_percent": null,
       "positive_fraction": null,
       "sufficient_sample": false
     },
     "0.5h": {
       "observed": 26,
-      "missed": 141,
+      "missed": 143,
       "median_net_percent": -1.1771,
       "positive_fraction": 0.1923,
       "sufficient_sample": false
@@ -28,17 +28,17 @@
       "sufficient_sample": true
     },
     "2h": {
-      "observed": 35,
-      "missed": 130,
-      "median_net_percent": -1.1677,
-      "positive_fraction": 0.2857,
+      "observed": 37,
+      "missed": 132,
+      "median_net_percent": -1.0214,
+      "positive_fraction": 0.2973,
       "sufficient_sample": true
     },
     "4h": {
-      "observed": 75,
+      "observed": 77,
       "missed": 90,
-      "median_net_percent": -1.5434,
-      "positive_fraction": 0.3333,
+      "median_net_percent": -1.38,
+      "positive_fraction": 0.3506,
       "sufficient_sample": true
     },
     "24h": {
@@ -80,14 +80,14 @@
           "wins": 20
         },
         "2h": {
-          "n": 35,
-          "mean_net": -2.3315,
-          "wins": 10
+          "n": 37,
+          "mean_net": -2.2215,
+          "wins": 11
         },
         "4h": {
-          "n": 27,
-          "mean_net": -1.7627,
-          "wins": 10
+          "n": 29,
+          "mean_net": -1.2411,
+          "wins": 12
         },
         "24h": {
           "n": 18,
@@ -117,14 +117,14 @@
           "wins": 19
         },
         "2h": {
-          "n": 34,
-          "mean_net": -2.1481,
-          "wins": 10
+          "n": 36,
+          "mean_net": -2.0452,
+          "wins": 11
         },
         "4h": {
-          "n": 25,
-          "mean_net": -1.8697,
-          "wins": 9
+          "n": 27,
+          "mean_net": -1.3015,
+          "wins": 11
         },
         "24h": {
           "n": 18,
@@ -159,9 +159,9 @@
           "wins": 3
         },
         "4h": {
-          "n": 6,
-          "mean_net": 0.2385,
-          "wins": 3
+          "n": 8,
+          "mean_net": 1.6291,
+          "wins": 5
         },
         "24h": {
           "n": 6,
@@ -196,9 +196,9 @@
           "wins": 4
         },
         "4h": {
-          "n": 11,
-          "mean_net": -0.0513,
-          "wins": 6
+          "n": 12,
+          "mean_net": 0.1764,
+          "wins": 7
         },
         "24h": {
           "n": 8,
@@ -540,13 +540,20 @@
       {
         "first_seen_minute_utc": "2026-12-06T09:59",
         "simultaneous_events": 2,
+        "observed_4h": 2,
+        "positive_4h": 2,
+        "mean_net_4h": 5.8008
+      },
+      {
+        "first_seen_minute_utc": "2026-12-06T11:54",
+        "simultaneous_events": 2,
         "observed_4h": 0,
         "positive_4h": 0,
         "mean_net_4h": null
       },
       {
-        "first_seen_minute_utc": "2026-12-06T11:54",
-        "simultaneous_events": 2,
+        "first_seen_minute_utc": "2026-12-06T14:08",
+        "simultaneous_events": 1,
         "observed_4h": 0,
         "positive_4h": 0,
         "mean_net_4h": null
