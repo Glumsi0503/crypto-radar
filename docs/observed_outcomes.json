@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-06T14:08:39.072708+00:00",
+  "generated_at_utc": "2026-12-06T14:58:22.276932+00:00",
   "research_only": true,
   "no_actual_orders_or_fills": true,
   "fee_assumption_roundtrip_percent": 0.5,
   "slippage_modelled": false,
-  "observation_count": 170,
+  "observation_count": 172,
   "checkpoint_summary": {
     "0.25h": {
       "observed": 0,
@@ -14,10 +14,10 @@
       "sufficient_sample": false
     },
     "0.5h": {
-      "observed": 26,
+      "observed": 27,
       "missed": 143,
-      "median_net_percent": -1.1771,
-      "positive_fraction": 0.1923,
+      "median_net_percent": -1.1606,
+      "positive_fraction": 0.2222,
       "sufficient_sample": false
     },
     "1h": {
@@ -70,9 +70,9 @@
           "wins": 0
         },
         "0.5h": {
-          "n": 26,
-          "mean_net": -1.082,
-          "wins": 5
+          "n": 27,
+          "mean_net": -0.9073,
+          "wins": 6
         },
         "1h": {
           "n": 47,
@@ -107,9 +107,9 @@
           "wins": 0
         },
         "0.5h": {
-          "n": 24,
-          "mean_net": -1.017,
-          "wins": 5
+          "n": 25,
+          "mean_net": -0.8309,
+          "wins": 6
         },
         "1h": {
           "n": 46,
@@ -181,9 +181,9 @@
           "wins": 0
         },
         "0.5h": {
-          "n": 5,
-          "mean_net": -1.376,
-          "wins": 0
+          "n": 6,
+          "mean_net": -0.5409,
+          "wins": 1
         },
         "1h": {
           "n": 12,
@@ -554,6 +554,13 @@
       {
         "first_seen_minute_utc": "2026-12-06T14:08",
         "simultaneous_events": 1,
+        "observed_4h": 0,
+        "positive_4h": 0,
+        "mean_net_4h": null
+      },
+      {
+        "first_seen_minute_utc": "2026-12-06T14:58",
+        "simultaneous_events": 2,
         "observed_4h": 0,
         "positive_4h": 0,
         "mean_net_4h": null
