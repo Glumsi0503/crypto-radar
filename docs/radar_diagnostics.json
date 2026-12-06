@@ -1,74 +1,24 @@
 {
-  "generated_at_utc": "2026-12-06T00:08:49.103325+00:00",
-  "latest_generated_at_utc": "2026-12-06T00:07:48+00:00",
-  "latest_age_minutes": 1.02,
+  "generated_at_utc": "2026-12-06T01:22:27.461654+00:00",
+  "latest_generated_at_utc": "2026-12-06T01:21:01+00:00",
+  "latest_age_minutes": 1.44,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
     "checks": 150,
     "valid": 137,
-    "volume_1_8x": 16,
+    "volume_1_8x": 11,
     "invalid": 13,
     "invalid_ValueError": 6,
     "invalid_HTTPError": 7,
-    "gain_1_5": 11,
-    "single_venue_early": 4,
-    "two_venue_early": 1
+    "gain_1_5": 2,
+    "single_venue_early": 1
   },
-  "single_venue_watchlist": [
-    {
-      "symbol": "XLMUSDT",
-      "venue": "okx",
-      "candle_start_utc": "2026-12-05T23:45:00+00:00",
-      "gain_percent": 1.62503,
-      "volume_multiplier": 4.8648,
-      "quote_volume_usdt": 298881.8,
-      "reference_price_usdt": 0.11757,
-      "two_venue_confirmed": false,
-      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
-      "not_a_buy_signal": true
-    },
-    {
-      "symbol": "XLMUSDT",
-      "venue": "gate",
-      "candle_start_utc": "2026-12-05T23:45:00+00:00",
-      "gain_percent": 1.65153,
-      "volume_multiplier": 4.2125,
-      "quote_volume_usdt": 238890.16,
-      "reference_price_usdt": 0.11756,
-      "two_venue_confirmed": false,
-      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
-      "not_a_buy_signal": true
-    },
-    {
-      "symbol": "TAOUSDT",
-      "venue": "gate",
-      "candle_start_utc": "2026-12-05T23:45:00+00:00",
-      "gain_percent": 1.02248,
-      "volume_multiplier": 2.8026,
-      "quote_volume_usdt": 67222.37,
-      "reference_price_usdt": 144.25,
-      "two_venue_confirmed": false,
-      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
-      "not_a_buy_signal": true
-    },
-    {
-      "symbol": "TAOUSDT",
-      "venue": "okx",
-      "candle_start_utc": "2026-12-05T23:45:00+00:00",
-      "gain_percent": 1.03641,
-      "volume_multiplier": 2.1246,
-      "quote_volume_usdt": 50969.41,
-      "reference_price_usdt": 144.28,
-      "two_venue_confirmed": false,
-      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
-      "not_a_buy_signal": true
-    }
-  ],
-  "single_venue_watchlist_total": 4,
+  "single_venue_watchlist": [],
+  "single_venue_watchlist_total": 0,
   "discovery_status": "no_correlated_candidates",
   "discovery_diagnostics": {
-    "gate_shortlist": 34,
+    "gate_shortlist": 36,
     "ticker_correlated": 0,
     "okx_bitget_pairs": 0,
     "candle_checked": 0,
@@ -81,7 +31,7 @@
     "gate",
     "okx"
   ],
-  "feed_current_candidates": 1,
+  "feed_current_candidates": 0,
   "feed_recent_events_3h": 3,
   "trade_ready": false,
   "auto_push_connected": false,
