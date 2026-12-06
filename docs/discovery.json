@@ -1,13 +1,64 @@
 {
-  "generated_at_utc": "2026-12-06T03:33:33+00:00",
+  "generated_at_utc": "2026-12-06T04:41:49+00:00",
   "source_urls": {
     "gate": "https://api.gateio.ws/api/v4/spot/tickers",
     "okx": "https://www.okx.com/api/v5/market/tickers?instType=SPOT",
     "bitget": "https://api.bitget.com/api/v3/market/tickers?category=SPOT"
   },
-  "status": "no_correlated_candidates",
+  "status": "ok",
   "research_only": true,
-  "candidates": [],
+  "candidates": [
+    {
+      "symbol": "EVAAUSDT",
+      "quote_volume_24h_usdt": 37938695.4,
+      "abs_change_24h_percent": 27.58,
+      "gate_last_usdt": 0.4166,
+      "second_venue": "bitget",
+      "second_venue_quote_volume_24h_usdt": 13935771.38,
+      "second_venue_last_usdt": 0.4165,
+      "ticker_price_disagreement_percent": 0.024,
+      "validated_spot_venues": [
+        "gate",
+        "bitget"
+      ],
+      "verified_same_closed_15m_candle_utc": "2026-12-06T04:15:00+00:00",
+      "closed_15m_quote_volume_usdt": {
+        "gate": 133084.77,
+        "bitget": 40653.36
+      },
+      "closed_15m_price_disagreement_percent": 0.138,
+      "source_urls": {
+        "gate": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=EVAA_USDT&interval=15m&limit=30",
+        "bitget": "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=EVAAUSDT&interval=15m&limit=30"
+      },
+      "two_venue_ohlcv_verified": true
+    },
+    {
+      "symbol": "DGAIUSDT",
+      "quote_volume_24h_usdt": 2965642.9,
+      "abs_change_24h_percent": 0.3,
+      "gate_last_usdt": 0.8227,
+      "second_venue": "bitget",
+      "second_venue_quote_volume_24h_usdt": 4469611.54,
+      "second_venue_last_usdt": 0.822511,
+      "ticker_price_disagreement_percent": 0.023,
+      "validated_spot_venues": [
+        "gate",
+        "bitget"
+      ],
+      "verified_same_closed_15m_candle_utc": "2026-12-06T04:15:00+00:00",
+      "closed_15m_quote_volume_usdt": {
+        "gate": 26532.38,
+        "bitget": 46518.84
+      },
+      "closed_15m_price_disagreement_percent": 0.072,
+      "source_urls": {
+        "gate": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=DGAI_USDT&interval=15m&limit=30",
+        "bitget": "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=DGAIUSDT&interval=15m&limit=30"
+      },
+      "two_venue_ohlcv_verified": true
+    }
+  ],
   "selection_rules": {
     "independent_venues": 2,
     "min_gate_quote_24h_usdt": 2000000,
@@ -24,11 +75,32 @@
     "okx"
   ],
   "diagnostics": {
-    "gate_shortlist": 32,
-    "ticker_correlated": 0,
+    "gate_shortlist": 31,
+    "ticker_correlated": 7,
     "okx_bitget_pairs": 0,
-    "candle_checked": 0,
-    "candle_rejected": [],
-    "validated": 0
+    "candle_checked": 7,
+    "candle_rejected": [
+      {
+        "symbol": "BTWUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "CKBUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "ALGOUSDT",
+        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "UAIUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "FARTCOINUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      }
+    ],
+    "validated": 2
   }
 }
