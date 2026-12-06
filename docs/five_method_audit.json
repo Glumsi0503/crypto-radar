@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-06T01:22:25.930116+00:00",
-  "spot_source_at_utc": "2026-12-06T01:21:01+00:00",
+  "generated_at_utc": "2026-12-06T02:30:25.360651+00:00",
+  "spot_source_at_utc": "2026-12-06T02:29:02+00:00",
   "enrichment_fresh": true,
   "derivatives_fresh": true,
   "research_only": true,
@@ -41,7 +41,7 @@
           "evidence": [
             {
               "metric": "fees",
-              "growth_7d_percent": 551.987,
+              "growth_7d_percent": 499.946,
               "window_end_utc": "2026-12-06T00:00:00+00:00",
               "source": "https://api.llama.fi/summary/fees/aave?dataType=dailyFees"
             }
@@ -306,8 +306,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": 0.002527,
-              "oi_change_4h_percent": -2.163,
+              "funding_percent": 0.002861,
+              "oi_change_4h_percent": -0.464,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=BTC-USDT-SWAP"
@@ -446,8 +446,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": -0.002665,
-              "oi_change_4h_percent": -0.351,
+              "funding_percent": -0.004571,
+              "oi_change_4h_percent": 1.214,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=ETH-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=ETH-USDT-SWAP"
@@ -553,8 +553,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": 0.01,
-              "oi_change_4h_percent": -0.078,
+              "funding_percent": 0.009472,
+              "oi_change_4h_percent": 0.041,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=HYPE-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=HYPE-USDT-SWAP"
@@ -798,7 +798,7 @@
           "evidence": [
             {
               "metric": "fees",
-              "growth_7d_percent": -1.679,
+              "growth_7d_percent": -1.675,
               "window_end_utc": "2026-12-06T00:00:00+00:00",
               "source": "https://api.llama.fi/summary/fees/chainlink?dataType=dailyFees"
             }
@@ -1294,8 +1294,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": -0.011846,
-              "oi_change_4h_percent": 1.385,
+              "funding_percent": -0.016347,
+              "oi_change_4h_percent": 4.651,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=SOL-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=SOL-USDT-SWAP"
@@ -1368,8 +1368,8 @@
           "reason": "Funding interval and 4h OI plus spot confirmation not yet complete",
           "evidence": [
             {
-              "funding_percent": -0.005149,
-              "oi_change_4h_percent": -3.519,
+              "funding_percent": -0.005357,
+              "oi_change_4h_percent": -1.807,
               "funding_interval_unverified": true,
               "funding_url": "https://www.okx.com/api/v5/public/funding-rate?instId=SUI-USDT-SWAP",
               "oi_url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=SUI-USDT-SWAP"
