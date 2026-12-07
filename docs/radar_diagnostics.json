@@ -1,28 +1,47 @@
 {
-  "generated_at_utc": "2026-12-07T18:40:06.311837+00:00",
-  "latest_generated_at_utc": "2026-12-07T18:39:07+00:00",
-  "latest_age_minutes": 0.99,
+  "generated_at_utc": "2026-12-07T20:22:12.470950+00:00",
+  "latest_generated_at_utc": "2026-12-07T20:20:47+00:00",
+  "latest_age_minutes": 1.42,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
     "checks": 153,
     "valid": 140,
-    "volume_1_8x": 19,
+    "volume_1_8x": 9,
     "invalid": 13,
     "invalid_ValueError": 6,
-    "invalid_HTTPError": 7,
-    "gain_1_5": 2,
-    "single_venue_early": 1
+    "invalid_HTTPError": 7
   },
   "single_venue_watchlist": [],
   "single_venue_watchlist_total": 0,
   "discovery_status": "ok",
   "discovery_diagnostics": {
     "gate_shortlist": 30,
-    "ticker_correlated": 1,
+    "ticker_correlated": 6,
     "okx_bitget_pairs": 0,
-    "candle_checked": 1,
-    "candle_rejected": [],
+    "candle_checked": 6,
+    "candle_rejected": [
+      {
+        "symbol": "STRKUSDT",
+        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "SKYAIUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "POWERUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "GRAMUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "XAUTUSDT",
+        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
+      }
+    ],
     "validated": 1
   },
   "discovery_venue_fetch_errors": {},
