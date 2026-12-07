@@ -1,56 +1,19 @@
 {
-  "generated_at_utc": "2026-12-07T05:44:03.851287+00:00",
-  "latest_generated_at_utc": "2026-12-07T05:42:40+00:00",
-  "latest_age_minutes": 1.4,
+  "generated_at_utc": "2026-12-07T07:04:38.274981+00:00",
+  "latest_generated_at_utc": "2026-12-07T07:03:35+00:00",
+  "latest_age_minutes": 1.05,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
     "checks": 150,
     "valid": 137,
-    "volume_1_8x": 43,
+    "volume_1_8x": 27,
     "invalid": 13,
     "invalid_ValueError": 6,
     "invalid_HTTPError": 7
   },
-  "single_venue_watchlist": [
-    {
-      "symbol": "PEPEUSDT",
-      "venue": "gate",
-      "candle_start_utc": "2026-12-07T05:15:00+00:00",
-      "gain_percent": 1.42617,
-      "volume_multiplier": 3.8602,
-      "quote_volume_usdt": 654554.67,
-      "reference_price_usdt": 3.627e-06,
-      "two_venue_confirmed": false,
-      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
-      "not_a_buy_signal": true
-    },
-    {
-      "symbol": "PEPEUSDT",
-      "venue": "okx",
-      "candle_start_utc": "2026-12-07T05:15:00+00:00",
-      "gain_percent": 1.41436,
-      "volume_multiplier": 3.3268,
-      "quote_volume_usdt": 345207.41,
-      "reference_price_usdt": 3.6282e-06,
-      "two_venue_confirmed": false,
-      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
-      "not_a_buy_signal": true
-    },
-    {
-      "symbol": "PEPEUSDT",
-      "venue": "bitget",
-      "candle_start_utc": "2026-12-07T05:15:00+00:00",
-      "gain_percent": 1.34191,
-      "volume_multiplier": 3.4141,
-      "quote_volume_usdt": 64047.5,
-      "reference_price_usdt": 3.625e-06,
-      "two_venue_confirmed": false,
-      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
-      "not_a_buy_signal": true
-    }
-  ],
-  "single_venue_watchlist_total": 3,
+  "single_venue_watchlist": [],
+  "single_venue_watchlist_total": 0,
   "discovery_status": "no_correlated_candidates",
   "discovery_diagnostics": {
     "gate_shortlist": 29,
@@ -66,8 +29,8 @@
     "gate",
     "okx"
   ],
-  "feed_current_candidates": 1,
-  "feed_recent_events_3h": 3,
+  "feed_current_candidates": 0,
+  "feed_recent_events_3h": 1,
   "trade_ready": false,
   "auto_push_connected": false,
   "note": "Diagnostic counts only. No independent live validation, fills or trading signals."
