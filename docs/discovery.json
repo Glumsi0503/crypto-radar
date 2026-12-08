@@ -1,13 +1,164 @@
 {
-  "generated_at_utc": "2026-12-08T14:23:55+00:00",
+  "generated_at_utc": "2026-12-08T15:39:37+00:00",
   "source_urls": {
     "gate": "https://api.gateio.ws/api/v4/spot/tickers",
     "okx": "https://www.okx.com/api/v5/market/tickers?instType=SPOT",
     "bitget": "https://api.bitget.com/api/v3/market/tickers?category=SPOT"
   },
-  "status": "no_correlated_candidates",
+  "status": "ok",
   "research_only": true,
-  "candidates": [],
+  "candidates": [
+    {
+      "symbol": "STRKUSDT",
+      "quote_volume_24h_usdt": 8656252.28,
+      "abs_change_24h_percent": 6.42,
+      "gate_last_usdt": 0.05216,
+      "second_venue": "okx",
+      "second_venue_quote_volume_24h_usdt": 34862350.92,
+      "second_venue_last_usdt": 0.05224,
+      "ticker_price_disagreement_percent": 0.153,
+      "validated_spot_venues": [
+        "gate",
+        "okx"
+      ],
+      "verified_same_closed_15m_candle_utc": "2026-12-08T15:15:00+00:00",
+      "closed_15m_quote_volume_usdt": {
+        "gate": 109319.1,
+        "okx": 707164.92
+      },
+      "closed_15m_price_disagreement_percent": 0.058,
+      "source_urls": {
+        "gate": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=STRK_USDT&interval=15m&limit=30",
+        "okx": "https://www.okx.com/api/v5/market/candles?instId=STRK-USDT&bar=15m&limit=30"
+      },
+      "two_venue_ohlcv_verified": true
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "quote_volume_24h_usdt": 2942549.24,
+      "abs_change_24h_percent": 10.71,
+      "gate_last_usdt": 0.10174,
+      "second_venue": "okx",
+      "second_venue_quote_volume_24h_usdt": 4581740.09,
+      "second_venue_last_usdt": 0.10162,
+      "ticker_price_disagreement_percent": 0.118,
+      "validated_spot_venues": [
+        "gate",
+        "okx"
+      ],
+      "verified_same_closed_15m_candle_utc": "2026-12-08T15:15:00+00:00",
+      "closed_15m_quote_volume_usdt": {
+        "gate": 57554.24,
+        "okx": 96466.35
+      },
+      "closed_15m_price_disagreement_percent": 0.02,
+      "source_urls": {
+        "gate": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ALGO_USDT&interval=15m&limit=30",
+        "okx": "https://www.okx.com/api/v5/market/candles?instId=ALGO-USDT&bar=15m&limit=30"
+      },
+      "two_venue_ohlcv_verified": true
+    },
+    {
+      "symbol": "BNBUSDT",
+      "quote_volume_24h_usdt": 18101459.32,
+      "abs_change_24h_percent": 4.02,
+      "gate_last_usdt": 438.6,
+      "second_venue": "okx",
+      "second_venue_quote_volume_24h_usdt": 6129937.36,
+      "second_venue_last_usdt": 438.56,
+      "ticker_price_disagreement_percent": 0.009,
+      "validated_spot_venues": [
+        "gate",
+        "okx"
+      ],
+      "verified_same_closed_15m_candle_utc": "2026-12-08T15:15:00+00:00",
+      "closed_15m_quote_volume_usdt": {
+        "gate": 300401.14,
+        "okx": 108892.07
+      },
+      "closed_15m_price_disagreement_percent": 0.055,
+      "source_urls": {
+        "gate": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=BNB_USDT&interval=15m&limit=30",
+        "okx": "https://www.okx.com/api/v5/market/candles?instId=BNB-USDT&bar=15m&limit=30"
+      },
+      "two_venue_ohlcv_verified": true
+    },
+    {
+      "symbol": "GRAMUSDT",
+      "quote_volume_24h_usdt": 3062590.51,
+      "abs_change_24h_percent": 3.08,
+      "gate_last_usdt": 0.77,
+      "second_venue": "okx",
+      "second_venue_quote_volume_24h_usdt": 2756898.28,
+      "second_venue_last_usdt": 0.7706,
+      "ticker_price_disagreement_percent": 0.078,
+      "validated_spot_venues": [
+        "gate",
+        "okx"
+      ],
+      "verified_same_closed_15m_candle_utc": "2026-12-08T15:15:00+00:00",
+      "closed_15m_quote_volume_usdt": {
+        "gate": 68843.97,
+        "okx": 51717.87
+      },
+      "closed_15m_price_disagreement_percent": 0.078,
+      "source_urls": {
+        "gate": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=GRAM_USDT&interval=15m&limit=30",
+        "okx": "https://www.okx.com/api/v5/market/candles?instId=GRAM-USDT&bar=15m&limit=30"
+      },
+      "two_venue_ohlcv_verified": true
+    },
+    {
+      "symbol": "XPLUSDT",
+      "quote_volume_24h_usdt": 4138790.18,
+      "abs_change_24h_percent": 2.26,
+      "gate_last_usdt": 0.02461,
+      "second_venue": "okx",
+      "second_venue_quote_volume_24h_usdt": 3825681.79,
+      "second_venue_last_usdt": 0.02459,
+      "ticker_price_disagreement_percent": 0.081,
+      "validated_spot_venues": [
+        "gate",
+        "okx"
+      ],
+      "verified_same_closed_15m_candle_utc": "2026-12-08T15:15:00+00:00",
+      "closed_15m_quote_volume_usdt": {
+        "gate": 54644.19,
+        "okx": 76895.66
+      },
+      "closed_15m_price_disagreement_percent": 0.041,
+      "source_urls": {
+        "gate": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=XPL_USDT&interval=15m&limit=30",
+        "okx": "https://www.okx.com/api/v5/market/candles?instId=XPL-USDT&bar=15m&limit=30"
+      },
+      "two_venue_ohlcv_verified": true
+    },
+    {
+      "symbol": "OKBUSDT",
+      "quote_volume_24h_usdt": 2498601.01,
+      "abs_change_24h_percent": 0.27,
+      "gate_last_usdt": 77.78,
+      "second_venue": "okx",
+      "second_venue_quote_volume_24h_usdt": 7179357.85,
+      "second_venue_last_usdt": 77.88,
+      "ticker_price_disagreement_percent": 0.129,
+      "validated_spot_venues": [
+        "gate",
+        "okx"
+      ],
+      "verified_same_closed_15m_candle_utc": "2026-12-08T15:15:00+00:00",
+      "closed_15m_quote_volume_usdt": {
+        "gate": 33252.22,
+        "okx": 184808.23
+      },
+      "closed_15m_price_disagreement_percent": 0.219,
+      "source_urls": {
+        "gate": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=OKB_USDT&interval=15m&limit=30",
+        "okx": "https://www.okx.com/api/v5/market/candles?instId=OKB-USDT&bar=15m&limit=30"
+      },
+      "two_venue_ohlcv_verified": true
+    }
+  ],
   "selection_rules": {
     "independent_venues": 2,
     "min_gate_quote_24h_usdt": 2000000,
@@ -24,11 +175,20 @@
     "okx"
   ],
   "diagnostics": {
-    "gate_shortlist": 28,
-    "ticker_correlated": 0,
+    "gate_shortlist": 27,
+    "ticker_correlated": 8,
     "okx_bitget_pairs": 0,
-    "candle_checked": 0,
-    "candle_rejected": [],
-    "validated": 0
+    "candle_checked": 8,
+    "candle_rejected": [
+      {
+        "symbol": "ZROUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "PAXGUSDT",
+        "reason": "ValueError: okx:insufficient_closed_15m_quote_volume"
+      }
+    ],
+    "validated": 6
   }
 }
