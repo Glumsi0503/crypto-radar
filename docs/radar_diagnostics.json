@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-09T20:29:27.889482+00:00",
-  "latest_generated_at_utc": "2026-12-09T20:28:24+00:00",
-  "latest_age_minutes": 1.06,
+  "generated_at_utc": "2026-12-09T21:45:25.591243+00:00",
+  "latest_generated_at_utc": "2026-12-09T21:44:38+00:00",
+  "latest_age_minutes": 0.79,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
     "checks": 150,
     "valid": 137,
-    "volume_1_8x": 10,
+    "volume_1_8x": 6,
     "invalid": 13,
     "invalid_ValueError": 6,
     "invalid_HTTPError": 7
@@ -16,11 +16,36 @@
   "single_venue_watchlist_total": 0,
   "discovery_status": "no_correlated_candidates",
   "discovery_diagnostics": {
-    "gate_shortlist": 29,
-    "ticker_correlated": 0,
+    "gate_shortlist": 31,
+    "ticker_correlated": 6,
     "okx_bitget_pairs": 0,
-    "candle_checked": 0,
-    "candle_rejected": [],
+    "candle_checked": 6,
+    "candle_rejected": [
+      {
+        "symbol": "EDENUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "TRUSTUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "DGAIUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "BNBUSDT",
+        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "XPLUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "PAXGUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      }
+    ],
     "validated": 0
   },
   "discovery_venue_fetch_errors": {},
