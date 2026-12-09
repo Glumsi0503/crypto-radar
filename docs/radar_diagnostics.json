@@ -1,26 +1,57 @@
 {
-  "generated_at_utc": "2026-12-09T06:47:44.064393+00:00",
-  "latest_generated_at_utc": "2026-12-09T06:46:41+00:00",
-  "latest_age_minutes": 1.05,
+  "generated_at_utc": "2026-12-09T08:55:51.844671+00:00",
+  "latest_generated_at_utc": "2026-12-09T08:54:55+00:00",
+  "latest_age_minutes": 0.95,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
     "checks": 150,
     "valid": 137,
-    "volume_1_8x": 18,
+    "volume_1_8x": 26,
     "invalid": 13,
     "invalid_ValueError": 6,
-    "invalid_HTTPError": 7
+    "invalid_HTTPError": 7,
+    "gain_1_5": 3
   },
-  "single_venue_watchlist": [],
-  "single_venue_watchlist_total": 0,
+  "single_venue_watchlist": [
+    {
+      "symbol": "FETUSDT",
+      "venue": "gate",
+      "candle_start_utc": "2026-12-09T08:30:00+00:00",
+      "gain_percent": 1.79856,
+      "volume_multiplier": 1.5305,
+      "quote_volume_usdt": 95464.36,
+      "reference_price_usdt": 0.07924,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    }
+  ],
+  "single_venue_watchlist_total": 1,
   "discovery_status": "no_correlated_candidates",
   "discovery_diagnostics": {
     "gate_shortlist": 24,
-    "ticker_correlated": 0,
+    "ticker_correlated": 4,
     "okx_bitget_pairs": 0,
-    "candle_checked": 0,
-    "candle_rejected": [],
+    "candle_checked": 4,
+    "candle_rejected": [
+      {
+        "symbol": "STRKUSDT",
+        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "BSVUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "BNBUSDT",
+        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "EVAAUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      }
+    ],
     "validated": 0
   },
   "discovery_venue_fetch_errors": {},
