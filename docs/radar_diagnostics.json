@@ -1,26 +1,44 @@
 {
-  "generated_at_utc": "2026-12-11T00:39:12.068553+00:00",
-  "latest_generated_at_utc": "2026-12-11T00:38:10+00:00",
-  "latest_age_minutes": 1.03,
+  "generated_at_utc": "2026-12-11T15:49:22.898496+00:00",
+  "latest_generated_at_utc": "2026-12-11T15:48:31+00:00",
+  "latest_age_minutes": 0.86,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
     "checks": 150,
     "valid": 137,
-    "volume_1_8x": 1,
+    "volume_1_8x": 37,
     "invalid": 13,
     "invalid_ValueError": 6,
     "invalid_HTTPError": 7
   },
-  "single_venue_watchlist": [],
-  "single_venue_watchlist_total": 0,
+  "single_venue_watchlist": [
+    {
+      "symbol": "XLMUSDT",
+      "venue": "okx",
+      "candle_start_utc": "2026-12-11T15:30:00+00:00",
+      "gain_percent": 1.05785,
+      "volume_multiplier": 2.8324,
+      "quote_volume_usdt": 188492.99,
+      "reference_price_usdt": 0.12037,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    }
+  ],
+  "single_venue_watchlist_total": 1,
   "discovery_status": "no_correlated_candidates",
   "discovery_diagnostics": {
-    "gate_shortlist": 30,
-    "ticker_correlated": 0,
+    "gate_shortlist": 28,
+    "ticker_correlated": 1,
     "okx_bitget_pairs": 0,
-    "candle_checked": 0,
-    "candle_rejected": [],
+    "candle_checked": 1,
+    "candle_rejected": [
+      {
+        "symbol": "EDENUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      }
+    ],
     "validated": 0
   },
   "discovery_venue_fetch_errors": {},
@@ -29,8 +47,8 @@
     "gate",
     "okx"
   ],
-  "feed_current_candidates": 0,
-  "feed_recent_events_3h": 0,
+  "feed_current_candidates": 1,
+  "feed_recent_events_3h": 1,
   "trade_ready": false,
   "auto_push_connected": false,
   "note": "Diagnostic counts only. No independent live validation, fills or trading signals."
