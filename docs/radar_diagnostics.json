@@ -1,45 +1,48 @@
 {
-  "generated_at_utc": "2026-12-11T15:49:22.898496+00:00",
-  "latest_generated_at_utc": "2026-12-11T15:48:31+00:00",
-  "latest_age_minutes": 0.86,
+  "generated_at_utc": "2026-12-12T07:56:03.520412+00:00",
+  "latest_generated_at_utc": "2026-12-12T07:55:09+00:00",
+  "latest_age_minutes": 0.91,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
-    "checks": 150,
-    "valid": 137,
-    "volume_1_8x": 37,
+    "checks": 153,
+    "valid": 140,
+    "volume_1_8x": 41,
     "invalid": 13,
     "invalid_ValueError": 6,
     "invalid_HTTPError": 7
   },
-  "single_venue_watchlist": [
-    {
-      "symbol": "XLMUSDT",
-      "venue": "okx",
-      "candle_start_utc": "2026-12-11T15:30:00+00:00",
-      "gain_percent": 1.05785,
-      "volume_multiplier": 2.8324,
-      "quote_volume_usdt": 188492.99,
-      "reference_price_usdt": 0.12037,
-      "two_venue_confirmed": false,
-      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
-      "not_a_buy_signal": true
-    }
-  ],
-  "single_venue_watchlist_total": 1,
-  "discovery_status": "no_correlated_candidates",
+  "single_venue_watchlist": [],
+  "single_venue_watchlist_total": 0,
+  "discovery_status": "ok",
   "discovery_diagnostics": {
-    "gate_shortlist": 28,
-    "ticker_correlated": 1,
+    "gate_shortlist": 23,
+    "ticker_correlated": 6,
     "okx_bitget_pairs": 0,
-    "candle_checked": 1,
+    "candle_checked": 6,
     "candle_rejected": [
       {
-        "symbol": "EDENUSDT",
+        "symbol": "POWERUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "BTWUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "XPLUSDT",
+        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "GRAMUSDT",
+        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
+      },
+      {
+        "symbol": "ALGOUSDT",
         "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
       }
     ],
-    "validated": 0
+    "validated": 1
   },
   "discovery_venue_fetch_errors": {},
   "discovery_venues_reached": [
@@ -47,8 +50,8 @@
     "gate",
     "okx"
   ],
-  "feed_current_candidates": 1,
-  "feed_recent_events_3h": 1,
+  "feed_current_candidates": 0,
+  "feed_recent_events_3h": 0,
   "trade_ready": false,
   "auto_push_connected": false,
   "note": "Diagnostic counts only. No independent live validation, fills or trading signals."
