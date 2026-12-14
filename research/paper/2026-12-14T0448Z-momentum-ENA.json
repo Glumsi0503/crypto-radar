@@ -1,0 +1,53 @@
+{
+  "id": "momentum-ENA-20261214T0415Z",
+  "recorded_at_utc": "2026-12-14T04:48:57Z",
+  "candle_end_utc": "2026-12-14T04:15:00Z",
+  "status": "candidate_only",
+  "symbol": "ENAUSDT",
+  "venue": "gate",
+  "source": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ENA_USDT&interval=15m&limit=30",
+  "reference_usdt": 0.10455,
+  "trigger": 0.10533,
+  "invalidation": 0.10348,
+  "volume_ratio": 1.3567,
+  "compression_ratio": 0.40985,
+  "return_1h_pct": 0.307,
+  "return_4h_pct": 3.249,
+  "relative_btc_4h_pp": 4.116,
+  "secondary": {
+    "venue": "bitget",
+    "reference": 0.10463,
+    "volume_ratio": 1.2929,
+    "source": "https://api.bitget.com/api/v3/market/candles?category=SPOT&symbol=ENAUSDT&interval=15m&limit=30"
+  },
+  "capital_eur": 1000,
+  "notional_eur": 100,
+  "fill": null,
+  "costs": null,
+  "variants": {
+    "hours": [
+      2,
+      4,
+      12,
+      24
+    ],
+    "stop_pct": [
+      3,
+      5,
+      8,
+      10
+    ],
+    "target_pct": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  "review_hours": [
+    24,
+    72
+  ],
+  "control": "BTC same observation and subsequent execution window; no fill yet",
+  "limitations": "GitHub snapshot only; no direct current quote, spread or contract verification; experimental thresholds not calibrated"
+}
