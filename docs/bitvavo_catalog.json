@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T19:12:01.459646+00:00",
+  "generated_at_utc": "2026-12-14T21:02:35.173930+00:00",
   "source_urls": {
     "markets": "https://api.bitvavo.com/v2/markets",
     "assets": "https://api.bitvavo.com/v2/assets"
@@ -11,8 +11,8 @@
   "mandatory_trade_filter": false,
   "universe_source": "Public Bitvavo EUR market metadata, not German account entitlements",
   "counts": {
-    "eur_markets": 416,
-    "public_trading_eur_markets": 414,
+    "eur_markets": 413,
+    "public_trading_eur_markets": 410,
     "core_radar_coins": 50,
     "core_radar_with_public_trading_eur_market": 47
   },
@@ -141,7 +141,7 @@
       "symbol": "AF",
       "name": null,
       "market": "AF-EUR",
-      "public_market_status": "auction"
+      "public_market_status": "halted"
     },
     {
       "symbol": "AGI",
@@ -1002,6 +1002,12 @@
       "public_market_status": "trading"
     },
     {
+      "symbol": "GEN",
+      "name": null,
+      "market": "GEN-EUR",
+      "public_market_status": "auction"
+    },
+    {
       "symbol": "GIGA",
       "name": "Gigachad",
       "market": "GIGA-EUR",
@@ -1011,12 +1017,6 @@
       "symbol": "GLM",
       "name": "Golem",
       "market": "GLM-EUR",
-      "public_market_status": "trading"
-    },
-    {
-      "symbol": "GLMR",
-      "name": "Glimmer",
-      "market": "GLMR-EUR",
       "public_market_status": "trading"
     },
     {
@@ -1035,12 +1035,6 @@
       "symbol": "GNO",
       "name": "Gnosis",
       "market": "GNO-EUR",
-      "public_market_status": "trading"
-    },
-    {
-      "symbol": "GNS",
-      "name": "Gains Network",
-      "market": "GNS-EUR",
       "public_market_status": "trading"
     },
     {
@@ -1095,12 +1089,6 @@
       "symbol": "HBAR",
       "name": "Hedera",
       "market": "HBAR-EUR",
-      "public_market_status": "trading"
-    },
-    {
-      "symbol": "HEI",
-      "name": "Heima",
-      "market": "HEI-EUR",
       "public_market_status": "trading"
     },
     {
@@ -1533,12 +1521,6 @@
       "symbol": "MOVE",
       "name": "Movement",
       "market": "MOVE-EUR",
-      "public_market_status": "trading"
-    },
-    {
-      "symbol": "MOVR",
-      "name": "Moonriver",
-      "market": "MOVR-EUR",
       "public_market_status": "trading"
     },
     {
