@@ -1,0 +1,45 @@
+{
+  "early": {
+    "cash": 1000.0,
+    "pending": {
+      "early:AEUR:1797233400000": {
+        "symbol": "AEUR",
+        "source": "Kraken EUR OHLC",
+        "timestamp_ms": 1797233400000,
+        "price_eur": 0.05127,
+        "id": "early:AEUR:1797233400000",
+        "status": "PAPER_RESEARCH_CANDIDATE",
+        "strategy": "early"
+      },
+      "early:ZBTEUR:1797233400000": {
+        "symbol": "ZBTEUR",
+        "source": "Kraken EUR OHLC",
+        "timestamp_ms": 1797233400000,
+        "price_eur": 0.04604,
+        "id": "early:ZBTEUR:1797233400000",
+        "status": "PAPER_RESEARCH_CANDIDATE",
+        "strategy": "early"
+      }
+    },
+    "open": {},
+    "closed": [],
+    "seen": [
+      "early:AEUR:1797233400000",
+      "early:ZBTEUR:1797233400000"
+    ]
+  },
+  "momentum": {
+    "cash": 1000.0,
+    "pending": {},
+    "open": {},
+    "closed": [],
+    "seen": []
+  },
+  "reversal": {
+    "cash": 1000.0,
+    "pending": {},
+    "open": {},
+    "closed": [],
+    "seen": []
+  }
+}
