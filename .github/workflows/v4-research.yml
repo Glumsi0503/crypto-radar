@@ -2,17 +2,36 @@ name: V4 research tests
 on:
   push:
     branches: [crypto-radar-v4]
-    paths: ['v4/**', '.github/workflows/v4-research.yml']
+    paths: ['v4/*.py', '.github/workflows/v4-research.yml']
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: v4-paper-ledger
+  cancel-in-progress: false
 jobs:
   tests:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: crypto-radar-v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m compileall -q v4
       - run: python -m unittest discover -s v4 -v
+      - run: python v4/run_paper.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v4-paper-state
+          path: v4/state/
+      - name: Persist research ledger
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add v4/state/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Persist V4 paper observations"
+          git push origin HEAD:crypto-radar-v4
