@@ -1,5 +1,5 @@
 import unittest
-from backtest import backtest,PERIOD
+from backtest import backtest,PERIOD,filter_audit,variant_metrics
 
 def bars(n=360):
     out=[]
@@ -37,5 +37,20 @@ class BacktestTests(unittest.TestCase):
         sample[10]["ts"]+=100
         # Gap invalidates the first candidate's lookback.
         self.assertEqual(backtest(sample),[])
+
+    def test_volume_sweep_and_exclusive_blocker(self):
+        sample=bars()
+        for b in sample[:20]:
+            b["volume"]=100000
+        sample[20]["volume"]=150000
+        sample[22]["high"]=110
+        self.assertEqual(backtest(sample),[])
+        self.assertEqual(len(backtest(sample,1.5)),1)
+        self.assertEqual(filter_audit(sample,3)["only_relative_volume"],1)
+        self.assertEqual(filter_audit(sample,1.5)["all_pass"],1)
+
+    def test_empty_variant_metrics(self):
+        self.assertIsNone(variant_metrics([])["profit_factor"])
+        self.assertEqual(variant_metrics([])["completed_trades"],0)
 
 if __name__=="__main__":unittest.main()
