@@ -39,7 +39,7 @@ def gate_bars(payload,now=None):
         except (TypeError,ValueError,OverflowError):continue
     return sorted({b["ts"]:b for b in bars}.values(),key=lambda x:x["ts"])
 
-def backtest(bars):
+def backtest(bars, volume_multiple=3):
     """Signal from CLOSED bar i, fill no earlier than next bar OPEN; conservative collision."""
     trades=[]
     idx=20
@@ -50,7 +50,7 @@ def backtest(bars):
         base=sum(x["volume"] for x in sample[:-1])/20
         signal=sample[-1]
         gain=100*(signal["close"]/signal["open"]-1)
-        if base<=0 or not (3<=gain<=8 and signal["volume"]>=3*base and signal["volume"]>=MIN_15M_QUOTE_VOLUME):
+        if base<=0 or not (3<=gain<=8 and signal["volume"]>=volume_multiple*base and signal["volume"]>=MIN_15M_QUOTE_VOLUME):
             idx+=1;continue
         if bars[idx+1]["ts"]-signal["ts"]!=PERIOD:idx+=1;continue
         entry=bars[idx+1]["open"]*(1+SLIPPAGE)
@@ -85,6 +85,36 @@ def backtest(bars):
         idx=exit_idx+1
     return trades
 
+VOLUME_VARIANTS=(3,2,1.5,1.25,1.0)
+
+def filter_audit(bars, multiple):
+    counts=dict(windows=0,gap=0,zero_base=0,gain=0,relative_volume=0,absolute_volume=0,all_pass=0,only_gain=0,only_relative_volume=0,only_absolute_volume=0)
+    for i in range(20,len(bars)-1):
+        sample=bars[i-20:i+2]
+        counts["windows"]+=1
+        if any(b["ts"]-a["ts"]!=PERIOD for a,b in zip(sample,sample[1:])):
+            counts["gap"]+=1
+            continue
+        base=sum(x["volume"] for x in sample[:20])/20
+        if base<=0:
+            counts["zero_base"]+=1
+            continue
+        b=bars[i]
+        failed=[name for name,ok in (("gain",3<=100*(b["close"]/b["open"]-1)<=8),("relative_volume",b["volume"]>=multiple*base),("absolute_volume",b["volume"]>=MIN_15M_QUOTE_VOLUME)) if not ok]
+        for name in failed:counts[name]+=1
+        if len(failed)==1:counts["only_"+failed[0]]+=1
+        if not failed:counts["all_pass"]+=1
+    return counts
+
+def variant_metrics(trades):
+    values=[t["net_percent"] for t in trades]
+    wins=sum(v>0 for v in values)
+    losses=-sum(v for v in values if v<0)
+    return dict(completed_trades=len(values),wins=wins,win_rate=wins/len(values) if values else None,
+                mean_net_percent=sum(values)/len(values) if values else None,
+                median_net_percent=median(values) if values else None,
+                profit_factor=sum(v for v in values if v>0)/losses if losses else None)
+
 def main():
     result={"generated_at_utc":dt.datetime.now(UTC).isoformat(),
         "research_only":True,"source":"Gate.io spot 15m historical candles",
@@ -106,6 +136,10 @@ def main():
             bars=gate_bars(raw)
             if len(bars)<310:raise ValueError("insufficient_closed_history")
             trades=backtest(bars)
+            row["volume_experiments"]={}
+            for multiple in VOLUME_VARIANTS:
+                variant=trades if multiple==3 else backtest(bars,multiple)
+                row["volume_experiments"][str(multiple)]={"filters":filter_audit(bars,multiple),"metrics":variant_metrics(variant),"trades":variant}
             changes=[x["net_percent"] for x in trades]
             row.update({"status":"ok","bars":len(bars),
                 "start_utc":dt.datetime.fromtimestamp(bars[0]["ts"],UTC).isoformat(),
@@ -123,6 +157,16 @@ def main():
         "median_net_percent":round(median(all_returns),4) if all_returns else None,
         "sufficient_sample":len(all_returns)>=100,
         "statistically_valid_strategy":False}
+    result["volume_experiments"]={}
+    for multiple in VOLUME_VARIANTS:
+        rows=[r["volume_experiments"][str(multiple)] for r in result["coins"] if "volume_experiments" in r]
+        trades=[t for r in rows for t in r["trades"]]
+        result["volume_experiments"][str(multiple)]={"metrics":variant_metrics(trades),
+            "filters":{k:sum(r["filters"][k] for r in rows) for k in filter_audit([],multiple)},
+            "research_only":True}
+    result["volume_experiment_notes"]=["Actual historical baseline is 3x, not 2x; all other entry and exit parameters unchanged.",
+        "Filter counts overlap; only_* counts exclusive blockers. all_pass is raw opportunities, not executed or closed trades.",
+        "Same fetched bars across variants; exploratory in-sample, no OOS or portfolio validation. No real orders."]
     output=Path("docs/backtest.json")
     output.parent.mkdir(exist_ok=True)
     output.write_text(json.dumps(result,indent=2,ensure_ascii=False)+"\n")
