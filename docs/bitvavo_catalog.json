@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T11:01:23.812324+00:00",
+  "generated_at_utc": "2026-12-18T10:38:26.386129+00:00",
   "source_urls": {
     "markets": "https://api.bitvavo.com/v2/markets",
     "assets": "https://api.bitvavo.com/v2/assets"
@@ -11,8 +11,8 @@
   "mandatory_trade_filter": false,
   "universe_source": "Public Bitvavo EUR market metadata, not German account entitlements",
   "counts": {
-    "eur_markets": 413,
-    "public_trading_eur_markets": 411,
+    "eur_markets": 414,
+    "public_trading_eur_markets": 410,
     "core_radar_coins": 50,
     "core_radar_with_public_trading_eur_market": 47
   },
@@ -1701,7 +1701,7 @@
       "symbol": "PNUT",
       "name": "Peanut the Squirrel",
       "market": "PNUT-EUR",
-      "public_market_status": "trading"
+      "public_market_status": "halted"
     },
     {
       "symbol": "POL",
@@ -2470,6 +2470,12 @@
       "name": "ZEROBASE",
       "market": "ZBT-EUR",
       "public_market_status": "trading"
+    },
+    {
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "market": "ZEC-EUR",
+      "public_market_status": "auction"
     },
     {
       "symbol": "ZEN",
