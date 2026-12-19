@@ -43,14 +43,17 @@ def advance(account,quote):
             account["closed"].append(dict(pos,exit=price,exit_ms=t,net=proceeds-pos["cost"],exit_source=quote["source"]))
             del account["open"][symbol]
     for key,event in list(account["pending"].items()):
+        if event["symbol"]!=symbol:
+            continue
         delay=t-event["timestamp_ms"]
         if delay>3600000:
+            account.setdefault("expired",[]).append(dict(event, expiry_observed_ms=t, expiry_reason="NO_VERIFIED_QUOTE_WITHIN_60M"))
             del account["pending"][key]
             continue
-        if event["symbol"]!=symbol or delay<900000 or symbol in account["open"]:
+        if delay<900000 or symbol in account["open"]:
             continue
-        budget=min(100,account["cash"])
-        if budget<10 or len(account["open"])>=5:
+        budget=100.0
+        if account["cash"]<budget or len(account["open"])>=5:
             continue
         account["cash"]-=budget
         account["open"][symbol]={"id":key,"symbol":symbol,"entry":price,"cost":budget,
