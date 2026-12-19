@@ -1,18 +1,18 @@
 {
   "early": {
-    "cash": 1000.0,
-    "pending": {
-      "early:DOTEUR:1797711300000": {
-        "symbol": "DOTEUR",
-        "source": "Kraken EUR OHLC",
-        "timestamp_ms": 1797711300000,
-        "price_eur": 0.5546,
+    "cash": 900.0,
+    "pending": {},
+    "open": {
+      "DOTEUR": {
         "id": "early:DOTEUR:1797711300000",
-        "status": "PAPER_RESEARCH_CANDIDATE",
-        "strategy": "early"
+        "symbol": "DOTEUR",
+        "entry": 0.5546,
+        "cost": 100.0,
+        "qty": 179.68124905779644,
+        "timestamp_ms": 1797712200000,
+        "source": "Kraken EUR OHLC"
       }
     },
-    "open": {},
     "closed": [],
     "seen": [
       "early:AEUR:1797233400000",
