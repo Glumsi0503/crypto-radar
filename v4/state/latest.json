@@ -1,26 +1,22 @@
 {
-  "timestamp_ms": 1797233723312,
+  "timestamp_ms": 1797712145476,
   "paper_only": true,
   "candidates": [
     {
-      "symbol": "AEUR",
+      "symbol": "DOTEUR",
       "source": "Kraken EUR OHLC",
-      "timestamp_ms": 1797233400000,
-      "price_eur": 0.05127,
-      "id": "early:AEUR:1797233400000",
-      "status": "PAPER_RESEARCH_CANDIDATE",
-      "strategy": "early"
-    },
-    {
-      "symbol": "ZBTEUR",
-      "source": "Kraken EUR OHLC",
-      "timestamp_ms": 1797233400000,
-      "price_eur": 0.04604,
-      "id": "early:ZBTEUR:1797233400000",
+      "timestamp_ms": 1797711300000,
+      "price_eur": 0.5546,
+      "id": "early:DOTEUR:1797711300000",
       "status": "PAPER_RESEARCH_CANDIDATE",
       "strategy": "early"
     }
   ],
-  "errors": [],
-  "markets": 40
+  "errors": [
+    {
+      "symbol": "DOLOEUR",
+      "error": "stale or empty candles"
+    }
+  ],
+  "markets": 41
 }

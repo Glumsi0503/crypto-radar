@@ -2,21 +2,12 @@
   "early": {
     "cash": 1000.0,
     "pending": {
-      "early:AEUR:1797233400000": {
-        "symbol": "AEUR",
+      "early:DOTEUR:1797711300000": {
+        "symbol": "DOTEUR",
         "source": "Kraken EUR OHLC",
-        "timestamp_ms": 1797233400000,
-        "price_eur": 0.05127,
-        "id": "early:AEUR:1797233400000",
-        "status": "PAPER_RESEARCH_CANDIDATE",
-        "strategy": "early"
-      },
-      "early:ZBTEUR:1797233400000": {
-        "symbol": "ZBTEUR",
-        "source": "Kraken EUR OHLC",
-        "timestamp_ms": 1797233400000,
-        "price_eur": 0.04604,
-        "id": "early:ZBTEUR:1797233400000",
+        "timestamp_ms": 1797711300000,
+        "price_eur": 0.5546,
+        "id": "early:DOTEUR:1797711300000",
         "status": "PAPER_RESEARCH_CANDIDATE",
         "strategy": "early"
       }
@@ -25,7 +16,32 @@
     "closed": [],
     "seen": [
       "early:AEUR:1797233400000",
-      "early:ZBTEUR:1797233400000"
+      "early:ZBTEUR:1797233400000",
+      "early:DOTEUR:1797711300000"
+    ],
+    "expired": [
+      {
+        "symbol": "AEUR",
+        "source": "Kraken EUR OHLC",
+        "timestamp_ms": 1797233400000,
+        "price_eur": 0.05127,
+        "id": "early:AEUR:1797233400000",
+        "status": "PAPER_RESEARCH_CANDIDATE",
+        "strategy": "early",
+        "expiry_observed_ms": 1797711300000,
+        "expiry_reason": "NO_VERIFIED_QUOTE_WITHIN_60M"
+      },
+      {
+        "symbol": "ZBTEUR",
+        "source": "Kraken EUR OHLC",
+        "timestamp_ms": 1797233400000,
+        "price_eur": 0.04604,
+        "id": "early:ZBTEUR:1797233400000",
+        "status": "PAPER_RESEARCH_CANDIDATE",
+        "strategy": "early",
+        "expiry_observed_ms": 1797711300000,
+        "expiry_reason": "NO_VERIFIED_QUOTE_WITHIN_60M"
+      }
     ]
   },
   "momentum": {
