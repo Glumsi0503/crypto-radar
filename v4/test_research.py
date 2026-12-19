@@ -20,3 +20,21 @@ class ResearchTests(unittest.TestCase):
     def test_stale(self):
         b=[[i*900000,100,101,99,100,10000] for i in range(65)]
         self.assertEqual(evaluate(b,b,100*900000)["status"],"INVALID_OR_STALE")
+
+    def test_pending_expiry_is_symbol_specific(self):
+        from paper import queue, advance
+        a={"cash":1000,"pending":{},"open":{},"closed":[],"seen":[]}
+        e={"id":"a","symbol":"A","source":"test","timestamp_ms":0,"status":"PAPER_RESEARCH_CANDIDATE"}
+        self.assertTrue(queue(a,e))
+        advance(a,{"symbol":"B","source":"test","timestamp_ms":4500000,"price_eur":1})
+        self.assertIn("a",a["pending"])
+        advance(a,{"symbol":"A","source":"test","timestamp_ms":4500000,"price_eur":1})
+        self.assertNotIn("a",a["pending"])
+        self.assertEqual(a["expired"][0]["id"],"a")
+    def test_fixed_stake(self):
+        from paper import queue, advance
+        a={"cash":99,"pending":{},"open":{},"closed":[],"seen":[]}
+        queue(a,{"id":"a","symbol":"A","source":"test","timestamp_ms":0,"status":"PAPER_RESEARCH_CANDIDATE"})
+        advance(a,{"symbol":"A","source":"test","timestamp_ms":900000,"price_eur":1})
+        self.assertEqual(a["cash"],99)
+        self.assertFalse(a["open"])
