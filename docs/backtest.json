@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T09:13:52.280805+00:00",
+  "generated_at_utc": "2026-12-20T09:23:33.161468+00:00",
   "research_only": true,
   "source": "Gate.io spot 15m historical candles",
   "model": "Single-venue historical, forward walk; signal on closed bar, next-open entry.",
@@ -27,10 +27,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 956,
+            "relative_volume": 958,
             "absolute_volume": 0,
             "all_pass": 0,
-            "only_gain": 22,
+            "only_gain": 20,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -50,658 +50,8 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 908,
+            "relative_volume": 913,
             "absolute_volume": 0,
-            "all_pass": 0,
-            "only_gain": 70,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "1.5": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 845,
-            "absolute_volume": 0,
-            "all_pass": 0,
-            "only_gain": 133,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "1.25": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 760,
-            "absolute_volume": 0,
-            "all_pass": 0,
-            "only_gain": 218,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "1.0": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 589,
-            "absolute_volume": 0,
-            "all_pass": 0,
-            "only_gain": 389,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        }
-      },
-      "bars": 999,
-      "start_utc": "2026-12-08T23:15:00+00:00",
-      "end_utc": "2026-12-19T08:45:00+00:00",
-      "completed_trades": 0,
-      "median_net_percent": null,
-      "mean_net_percent": null,
-      "sufficient_sample": false,
-      "trades": []
-    },
-    {
-      "symbol": "ETHUSDT",
-      "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ETH_USDT&interval=15m&limit=1000",
-      "status": "ok",
-      "volume_experiments": {
-        "3": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 956,
-            "absolute_volume": 0,
-            "all_pass": 0,
-            "only_gain": 22,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "2": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 908,
-            "absolute_volume": 0,
-            "all_pass": 0,
-            "only_gain": 70,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "1.5": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 815,
-            "absolute_volume": 0,
-            "all_pass": 0,
-            "only_gain": 163,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "1.25": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 742,
-            "absolute_volume": 0,
-            "all_pass": 0,
-            "only_gain": 236,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "1.0": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 607,
-            "absolute_volume": 0,
-            "all_pass": 0,
-            "only_gain": 371,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        }
-      },
-      "bars": 999,
-      "start_utc": "2026-12-08T23:15:00+00:00",
-      "end_utc": "2026-12-19T08:45:00+00:00",
-      "completed_trades": 0,
-      "median_net_percent": null,
-      "mean_net_percent": null,
-      "sufficient_sample": false,
-      "trades": []
-    },
-    {
-      "symbol": "SOLUSDT",
-      "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SOL_USDT&interval=15m&limit=1000",
-      "status": "ok",
-      "volume_experiments": {
-        "3": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 959,
-            "absolute_volume": 0,
-            "all_pass": 0,
-            "only_gain": 19,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "2": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 903,
-            "absolute_volume": 0,
-            "all_pass": 0,
-            "only_gain": 75,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "1.5": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 819,
-            "absolute_volume": 0,
-            "all_pass": 0,
-            "only_gain": 159,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "1.25": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 735,
-            "absolute_volume": 0,
-            "all_pass": 0,
-            "only_gain": 243,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "1.0": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 581,
-            "absolute_volume": 0,
-            "all_pass": 0,
-            "only_gain": 397,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        }
-      },
-      "bars": 999,
-      "start_utc": "2026-12-08T23:15:00+00:00",
-      "end_utc": "2026-12-19T08:45:00+00:00",
-      "completed_trades": 0,
-      "median_net_percent": null,
-      "mean_net_percent": null,
-      "sufficient_sample": false,
-      "trades": []
-    },
-    {
-      "symbol": "LINKUSDT",
-      "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=LINK_USDT&interval=15m&limit=1000",
-      "status": "ok",
-      "volume_experiments": {
-        "3": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 949,
-            "absolute_volume": 839,
-            "all_pass": 0,
-            "only_gain": 18,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "2": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 883,
-            "absolute_volume": 839,
-            "all_pass": 0,
-            "only_gain": 63,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "1.5": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 778,
-            "absolute_volume": 839,
-            "all_pass": 0,
-            "only_gain": 109,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "1.25": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 683,
-            "absolute_volume": 839,
-            "all_pass": 0,
-            "only_gain": 130,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "1.0": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 561,
-            "absolute_volume": 839,
-            "all_pass": 0,
-            "only_gain": 139,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        }
-      },
-      "bars": 999,
-      "start_utc": "2026-12-08T23:15:00+00:00",
-      "end_utc": "2026-12-19T08:45:00+00:00",
-      "completed_trades": 0,
-      "median_net_percent": null,
-      "mean_net_percent": null,
-      "sufficient_sample": false,
-      "trades": []
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=AAVE_USDT&interval=15m&limit=1000",
-      "status": "ok",
-      "volume_experiments": {
-        "3": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 957,
-            "absolute_volume": 868,
-            "all_pass": 0,
-            "only_gain": 10,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "2": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 922,
-            "absolute_volume": 868,
-            "all_pass": 0,
-            "only_gain": 34,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "1.5": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 837,
-            "absolute_volume": 868,
-            "all_pass": 0,
-            "only_gain": 71,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "1.25": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 735,
-            "absolute_volume": 868,
-            "all_pass": 0,
-            "only_gain": 91,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "1.0": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 553,
-            "absolute_volume": 868,
-            "all_pass": 0,
-            "only_gain": 104,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        }
-      },
-      "bars": 999,
-      "start_utc": "2026-12-08T23:15:00+00:00",
-      "end_utc": "2026-12-19T08:45:00+00:00",
-      "completed_trades": 0,
-      "median_net_percent": null,
-      "mean_net_percent": null,
-      "sufficient_sample": false,
-      "trades": []
-    },
-    {
-      "symbol": "SUIUSDT",
-      "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SUI_USDT&interval=15m&limit=1000",
-      "status": "ok",
-      "volume_experiments": {
-        "3": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 923,
-            "absolute_volume": 868,
-            "all_pass": 0,
-            "only_gain": 34,
-            "only_relative_volume": 0,
-            "only_absolute_volume": 0
-          },
-          "metrics": {
-            "completed_trades": 0,
-            "wins": 0,
-            "win_rate": null,
-            "mean_net_percent": null,
-            "median_net_percent": null,
-            "profit_factor": null
-          },
-          "trades": []
-        },
-        "2": {
-          "filters": {
-            "windows": 978,
-            "gap": 0,
-            "zero_base": 0,
-            "gain": 978,
-            "relative_volume": 836,
-            "absolute_volume": 868,
             "all_pass": 0,
             "only_gain": 65,
             "only_relative_volume": 0,
@@ -723,10 +73,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 754,
-            "absolute_volume": 868,
+            "relative_volume": 852,
+            "absolute_volume": 0,
             "all_pass": 0,
-            "only_gain": 90,
+            "only_gain": 126,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -746,10 +96,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 687,
-            "absolute_volume": 868,
+            "relative_volume": 767,
+            "absolute_volume": 0,
             "all_pass": 0,
-            "only_gain": 99,
+            "only_gain": 211,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -769,10 +119,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 589,
-            "absolute_volume": 868,
+            "relative_volume": 601,
+            "absolute_volume": 0,
             "all_pass": 0,
-            "only_gain": 109,
+            "only_gain": 377,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -788,8 +138,8 @@
         }
       },
       "bars": 999,
-      "start_utc": "2026-12-08T23:15:00+00:00",
-      "end_utc": "2026-12-19T08:45:00+00:00",
+      "start_utc": "2026-12-09T23:30:00+00:00",
+      "end_utc": "2026-12-20T09:00:00+00:00",
       "completed_trades": 0,
       "median_net_percent": null,
       "mean_net_percent": null,
@@ -797,8 +147,138 @@
       "trades": []
     },
     {
-      "symbol": "INJUSDT",
-      "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=INJ_USDT&interval=15m&limit=1000",
+      "symbol": "ETHUSDT",
+      "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ETH_USDT&interval=15m&limit=1000",
+      "status": "ok",
+      "volume_experiments": {
+        "3": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 955,
+            "absolute_volume": 0,
+            "all_pass": 0,
+            "only_gain": 23,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "2": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 910,
+            "absolute_volume": 0,
+            "all_pass": 0,
+            "only_gain": 68,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "1.5": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 823,
+            "absolute_volume": 0,
+            "all_pass": 0,
+            "only_gain": 155,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "1.25": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 749,
+            "absolute_volume": 0,
+            "all_pass": 0,
+            "only_gain": 229,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "1.0": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 616,
+            "absolute_volume": 0,
+            "all_pass": 0,
+            "only_gain": 362,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        }
+      },
+      "bars": 999,
+      "start_utc": "2026-12-09T23:30:00+00:00",
+      "end_utc": "2026-12-20T09:00:00+00:00",
+      "completed_trades": 0,
+      "median_net_percent": null,
+      "mean_net_percent": null,
+      "sufficient_sample": false,
+      "trades": []
+    },
+    {
+      "symbol": "SOLUSDT",
+      "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SOL_USDT&interval=15m&limit=1000",
       "status": "ok",
       "volume_experiments": {
         "3": {
@@ -808,9 +288,139 @@
             "zero_base": 0,
             "gain": 978,
             "relative_volume": 958,
-            "absolute_volume": 967,
+            "absolute_volume": 0,
             "all_pass": 0,
-            "only_gain": 3,
+            "only_gain": 20,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "2": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 902,
+            "absolute_volume": 0,
+            "all_pass": 0,
+            "only_gain": 76,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "1.5": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 825,
+            "absolute_volume": 0,
+            "all_pass": 0,
+            "only_gain": 153,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "1.25": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 744,
+            "absolute_volume": 0,
+            "all_pass": 0,
+            "only_gain": 234,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "1.0": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 597,
+            "absolute_volume": 0,
+            "all_pass": 0,
+            "only_gain": 381,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        }
+      },
+      "bars": 999,
+      "start_utc": "2026-12-09T23:30:00+00:00",
+      "end_utc": "2026-12-20T09:00:00+00:00",
+      "completed_trades": 0,
+      "median_net_percent": null,
+      "mean_net_percent": null,
+      "sufficient_sample": false,
+      "trades": []
+    },
+    {
+      "symbol": "LINKUSDT",
+      "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=LINK_USDT&interval=15m&limit=1000",
+      "status": "ok",
+      "volume_experiments": {
+        "3": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 948,
+            "absolute_volume": 856,
+            "all_pass": 0,
+            "only_gain": 17,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -831,9 +441,9 @@
             "zero_base": 0,
             "gain": 978,
             "relative_volume": 884,
-            "absolute_volume": 967,
+            "absolute_volume": 856,
             "all_pass": 0,
-            "only_gain": 9,
+            "only_gain": 59,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -853,10 +463,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 791,
-            "absolute_volume": 967,
+            "relative_volume": 786,
+            "absolute_volume": 856,
             "all_pass": 0,
-            "only_gain": 11,
+            "only_gain": 97,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -876,10 +486,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 695,
-            "absolute_volume": 967,
+            "relative_volume": 694,
+            "absolute_volume": 856,
             "all_pass": 0,
-            "only_gain": 11,
+            "only_gain": 114,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -899,10 +509,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 557,
-            "absolute_volume": 967,
+            "relative_volume": 581,
+            "absolute_volume": 856,
             "all_pass": 0,
-            "only_gain": 11,
+            "only_gain": 122,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -918,8 +528,398 @@
         }
       },
       "bars": 999,
-      "start_utc": "2026-12-08T23:15:00+00:00",
-      "end_utc": "2026-12-19T08:45:00+00:00",
+      "start_utc": "2026-12-09T23:30:00+00:00",
+      "end_utc": "2026-12-20T09:00:00+00:00",
+      "completed_trades": 0,
+      "median_net_percent": null,
+      "mean_net_percent": null,
+      "sufficient_sample": false,
+      "trades": []
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=AAVE_USDT&interval=15m&limit=1000",
+      "status": "ok",
+      "volume_experiments": {
+        "3": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 958,
+            "absolute_volume": 886,
+            "all_pass": 0,
+            "only_gain": 9,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "2": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 924,
+            "absolute_volume": 886,
+            "all_pass": 0,
+            "only_gain": 31,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "1.5": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 833,
+            "absolute_volume": 886,
+            "all_pass": 0,
+            "only_gain": 65,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "1.25": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 735,
+            "absolute_volume": 886,
+            "all_pass": 0,
+            "only_gain": 78,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "1.0": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 551,
+            "absolute_volume": 886,
+            "all_pass": 0,
+            "only_gain": 87,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        }
+      },
+      "bars": 999,
+      "start_utc": "2026-12-09T23:30:00+00:00",
+      "end_utc": "2026-12-20T09:00:00+00:00",
+      "completed_trades": 0,
+      "median_net_percent": null,
+      "mean_net_percent": null,
+      "sufficient_sample": false,
+      "trades": []
+    },
+    {
+      "symbol": "SUIUSDT",
+      "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SUI_USDT&interval=15m&limit=1000",
+      "status": "ok",
+      "volume_experiments": {
+        "3": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 918,
+            "absolute_volume": 876,
+            "all_pass": 0,
+            "only_gain": 38,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "2": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 831,
+            "absolute_volume": 876,
+            "all_pass": 0,
+            "only_gain": 69,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "1.5": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 756,
+            "absolute_volume": 876,
+            "all_pass": 0,
+            "only_gain": 88,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "1.25": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 691,
+            "absolute_volume": 876,
+            "all_pass": 0,
+            "only_gain": 94,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "1.0": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 600,
+            "absolute_volume": 876,
+            "all_pass": 0,
+            "only_gain": 101,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        }
+      },
+      "bars": 999,
+      "start_utc": "2026-12-09T23:30:00+00:00",
+      "end_utc": "2026-12-20T09:00:00+00:00",
+      "completed_trades": 0,
+      "median_net_percent": null,
+      "mean_net_percent": null,
+      "sufficient_sample": false,
+      "trades": []
+    },
+    {
+      "symbol": "INJUSDT",
+      "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=INJ_USDT&interval=15m&limit=1000",
+      "status": "ok",
+      "volume_experiments": {
+        "3": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 959,
+            "absolute_volume": 974,
+            "all_pass": 0,
+            "only_gain": 2,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "2": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 883,
+            "absolute_volume": 974,
+            "all_pass": 0,
+            "only_gain": 4,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "1.5": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 784,
+            "absolute_volume": 974,
+            "all_pass": 0,
+            "only_gain": 4,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "1.25": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 687,
+            "absolute_volume": 974,
+            "all_pass": 0,
+            "only_gain": 4,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        },
+        "1.0": {
+          "filters": {
+            "windows": 978,
+            "gap": 0,
+            "zero_base": 0,
+            "gain": 978,
+            "relative_volume": 554,
+            "absolute_volume": 974,
+            "all_pass": 0,
+            "only_gain": 4,
+            "only_relative_volume": 0,
+            "only_absolute_volume": 0
+          },
+          "metrics": {
+            "completed_trades": 0,
+            "wins": 0,
+            "win_rate": null,
+            "mean_net_percent": null,
+            "median_net_percent": null,
+            "profit_factor": null
+          },
+          "trades": []
+        }
+      },
+      "bars": 999,
+      "start_utc": "2026-12-09T23:30:00+00:00",
+      "end_utc": "2026-12-20T09:00:00+00:00",
       "completed_trades": 0,
       "median_net_percent": null,
       "mean_net_percent": null,
@@ -937,10 +937,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 921,
-            "absolute_volume": 965,
+            "relative_volume": 923,
+            "absolute_volume": 978,
             "all_pass": 0,
-            "only_gain": 5,
+            "only_gain": 0,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -960,10 +960,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 853,
-            "absolute_volume": 965,
+            "relative_volume": 855,
+            "absolute_volume": 978,
             "all_pass": 0,
-            "only_gain": 9,
+            "only_gain": 0,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -983,10 +983,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 781,
-            "absolute_volume": 965,
+            "relative_volume": 788,
+            "absolute_volume": 978,
             "all_pass": 0,
-            "only_gain": 12,
+            "only_gain": 0,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1006,10 +1006,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 726,
-            "absolute_volume": 965,
+            "relative_volume": 738,
+            "absolute_volume": 978,
             "all_pass": 0,
-            "only_gain": 13,
+            "only_gain": 0,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1029,10 +1029,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 665,
-            "absolute_volume": 965,
+            "relative_volume": 678,
+            "absolute_volume": 978,
             "all_pass": 0,
-            "only_gain": 13,
+            "only_gain": 0,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1048,8 +1048,8 @@
         }
       },
       "bars": 999,
-      "start_utc": "2026-12-08T23:15:00+00:00",
-      "end_utc": "2026-12-19T08:45:00+00:00",
+      "start_utc": "2026-12-09T23:30:00+00:00",
+      "end_utc": "2026-12-20T09:00:00+00:00",
       "completed_trades": 0,
       "median_net_percent": null,
       "mean_net_percent": null,
@@ -1067,10 +1067,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 974,
-            "absolute_volume": 57,
+            "relative_volume": 971,
+            "absolute_volume": 98,
             "all_pass": 0,
-            "only_gain": 4,
+            "only_gain": 7,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1090,10 +1090,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 937,
-            "absolute_volume": 57,
+            "relative_volume": 939,
+            "absolute_volume": 98,
             "all_pass": 0,
-            "only_gain": 41,
+            "only_gain": 39,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1114,7 +1114,7 @@
             "zero_base": 0,
             "gain": 978,
             "relative_volume": 842,
-            "absolute_volume": 57,
+            "absolute_volume": 98,
             "all_pass": 0,
             "only_gain": 136,
             "only_relative_volume": 0,
@@ -1136,10 +1136,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 747,
-            "absolute_volume": 57,
+            "relative_volume": 751,
+            "absolute_volume": 98,
             "all_pass": 0,
-            "only_gain": 231,
+            "only_gain": 227,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1159,10 +1159,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 562,
-            "absolute_volume": 57,
+            "relative_volume": 571,
+            "absolute_volume": 98,
             "all_pass": 0,
-            "only_gain": 414,
+            "only_gain": 405,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1178,8 +1178,8 @@
         }
       },
       "bars": 999,
-      "start_utc": "2026-12-08T23:15:00+00:00",
-      "end_utc": "2026-12-19T08:45:00+00:00",
+      "start_utc": "2026-12-09T23:30:00+00:00",
+      "end_utc": "2026-12-20T09:00:00+00:00",
       "completed_trades": 0,
       "median_net_percent": null,
       "mean_net_percent": null,
@@ -1197,10 +1197,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 909,
-            "absolute_volume": 947,
+            "relative_volume": 911,
+            "absolute_volume": 951,
             "all_pass": 0,
-            "only_gain": 22,
+            "only_gain": 19,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1220,10 +1220,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 829,
-            "absolute_volume": 947,
+            "relative_volume": 830,
+            "absolute_volume": 951,
             "all_pass": 0,
-            "only_gain": 28,
+            "only_gain": 24,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1243,10 +1243,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 763,
-            "absolute_volume": 947,
+            "relative_volume": 766,
+            "absolute_volume": 951,
             "all_pass": 0,
-            "only_gain": 31,
+            "only_gain": 27,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1266,10 +1266,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 724,
-            "absolute_volume": 947,
+            "relative_volume": 721,
+            "absolute_volume": 951,
             "all_pass": 0,
-            "only_gain": 31,
+            "only_gain": 27,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1289,10 +1289,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 670,
-            "absolute_volume": 947,
+            "relative_volume": 663,
+            "absolute_volume": 951,
             "all_pass": 0,
-            "only_gain": 31,
+            "only_gain": 27,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1308,8 +1308,8 @@
         }
       },
       "bars": 999,
-      "start_utc": "2026-12-08T23:15:00+00:00",
-      "end_utc": "2026-12-19T08:45:00+00:00",
+      "start_utc": "2026-12-09T23:30:00+00:00",
+      "end_utc": "2026-12-20T09:00:00+00:00",
       "completed_trades": 0,
       "median_net_percent": null,
       "mean_net_percent": null,
@@ -1327,8 +1327,8 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 927,
-            "absolute_volume": 833,
+            "relative_volume": 928,
+            "absolute_volume": 845,
             "all_pass": 0,
             "only_gain": 39,
             "only_relative_volume": 0,
@@ -1350,8 +1350,8 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 826,
-            "absolute_volume": 833,
+            "relative_volume": 830,
+            "absolute_volume": 845,
             "all_pass": 0,
             "only_gain": 81,
             "only_relative_volume": 0,
@@ -1373,10 +1373,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 745,
-            "absolute_volume": 833,
+            "relative_volume": 751,
+            "absolute_volume": 845,
             "all_pass": 0,
-            "only_gain": 109,
+            "only_gain": 106,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1396,10 +1396,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 680,
-            "absolute_volume": 833,
+            "relative_volume": 685,
+            "absolute_volume": 845,
             "all_pass": 0,
-            "only_gain": 121,
+            "only_gain": 116,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1419,10 +1419,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 580,
-            "absolute_volume": 833,
+            "relative_volume": 586,
+            "absolute_volume": 845,
             "all_pass": 0,
-            "only_gain": 136,
+            "only_gain": 127,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1438,8 +1438,8 @@
         }
       },
       "bars": 999,
-      "start_utc": "2026-12-08T23:15:00+00:00",
-      "end_utc": "2026-12-19T08:45:00+00:00",
+      "start_utc": "2026-12-09T23:30:00+00:00",
+      "end_utc": "2026-12-20T09:00:00+00:00",
       "completed_trades": 0,
       "median_net_percent": null,
       "mean_net_percent": null,
@@ -1457,10 +1457,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 952,
-            "absolute_volume": 275,
+            "relative_volume": 946,
+            "absolute_volume": 335,
             "all_pass": 0,
-            "only_gain": 26,
+            "only_gain": 32,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1481,7 +1481,7 @@
             "zero_base": 0,
             "gain": 978,
             "relative_volume": 885,
-            "absolute_volume": 275,
+            "absolute_volume": 335,
             "all_pass": 0,
             "only_gain": 93,
             "only_relative_volume": 0,
@@ -1503,10 +1503,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 804,
-            "absolute_volume": 275,
+            "relative_volume": 810,
+            "absolute_volume": 335,
             "all_pass": 0,
-            "only_gain": 169,
+            "only_gain": 162,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1526,10 +1526,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 735,
-            "absolute_volume": 275,
+            "relative_volume": 747,
+            "absolute_volume": 335,
             "all_pass": 0,
-            "only_gain": 236,
+            "only_gain": 223,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1549,10 +1549,10 @@
             "gap": 0,
             "zero_base": 0,
             "gain": 978,
-            "relative_volume": 601,
-            "absolute_volume": 275,
+            "relative_volume": 622,
+            "absolute_volume": 335,
             "all_pass": 0,
-            "only_gain": 356,
+            "only_gain": 334,
             "only_relative_volume": 0,
             "only_absolute_volume": 0
           },
@@ -1568,8 +1568,8 @@
         }
       },
       "bars": 999,
-      "start_utc": "2026-12-08T23:15:00+00:00",
-      "end_utc": "2026-12-19T08:45:00+00:00",
+      "start_utc": "2026-12-09T23:30:00+00:00",
+      "end_utc": "2026-12-20T09:00:00+00:00",
       "completed_trades": 0,
       "median_net_percent": null,
       "mean_net_percent": null,
@@ -1599,10 +1599,10 @@
         "gap": 0,
         "zero_base": 0,
         "gain": 11736,
-        "relative_volume": 11341,
-        "absolute_volume": 6619,
+        "relative_volume": 11333,
+        "absolute_volume": 6799,
         "all_pass": 0,
-        "only_gain": 224,
+        "only_gain": 226,
         "only_relative_volume": 0,
         "only_absolute_volume": 0
       },
@@ -1622,10 +1622,10 @@
         "gap": 0,
         "zero_base": 0,
         "gain": 11736,
-        "relative_volume": 10574,
-        "absolute_volume": 6619,
+        "relative_volume": 10586,
+        "absolute_volume": 6799,
         "all_pass": 0,
-        "only_gain": 638,
+        "only_gain": 609,
         "only_relative_volume": 0,
         "only_absolute_volume": 0
       },
@@ -1645,10 +1645,10 @@
         "gap": 0,
         "zero_base": 0,
         "gain": 11736,
-        "relative_volume": 9574,
-        "absolute_volume": 6619,
+        "relative_volume": 9616,
+        "absolute_volume": 6799,
         "all_pass": 0,
-        "only_gain": 1193,
+        "only_gain": 1119,
         "only_relative_volume": 0,
         "only_absolute_volume": 0
       },
@@ -1668,10 +1668,10 @@
         "gap": 0,
         "zero_base": 0,
         "gain": 11736,
-        "relative_volume": 8649,
-        "absolute_volume": 6619,
+        "relative_volume": 8709,
+        "absolute_volume": 6799,
         "all_pass": 0,
-        "only_gain": 1660,
+        "only_gain": 1557,
         "only_relative_volume": 0,
         "only_absolute_volume": 0
       },
@@ -1691,10 +1691,10 @@
         "gap": 0,
         "zero_base": 0,
         "gain": 11736,
-        "relative_volume": 7115,
-        "absolute_volume": 6619,
+        "relative_volume": 7220,
+        "absolute_volume": 6799,
         "all_pass": 0,
-        "only_gain": 2470,
+        "only_gain": 2327,
         "only_relative_volume": 0,
         "only_absolute_volume": 0
       },
