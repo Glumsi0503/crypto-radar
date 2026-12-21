@@ -1,0 +1,73 @@
+{
+  "rows": [
+    2255,
+    2582
+  ],
+  "overlap": 1505,
+  "first": "2017-11-09T00:00:00.000Z",
+  "last": "2021-12-22T00:00:00.000Z",
+  "gaps": 0,
+  "groups": {
+    "2018-2020_strong": {
+      "normal": {
+        "n": 39,
+        "mean": -0.0023573933220953944,
+        "wins": 15,
+        "pf": 0.9214230690787889
+      },
+      "stress": {
+        "n": 39,
+        "mean": -0.0103573933220954,
+        "wins": 12,
+        "pf": 0.7072117222236391
+      }
+    },
+    "2018-2020_control": {
+      "normal": {
+        "n": 99,
+        "mean": -0.006346723570076413,
+        "wins": 42,
+        "pf": 0.7883988252707707
+      },
+      "stress": {
+        "n": 99,
+        "mean": -0.014346723570076377,
+        "wins": 37,
+        "pf": 0.5879364166717709
+      }
+    },
+    "2021_strong": {
+      "normal": {
+        "n": 14,
+        "mean": 0.015188956399233757,
+        "wins": 9,
+        "pf": 1.4416668880247185
+      },
+      "stress": {
+        "n": 14,
+        "mean": 0.007188956399233759,
+        "wins": 9,
+        "pf": 1.1930065452396006
+      }
+    },
+    "2021_control": {
+      "normal": {
+        "n": 19,
+        "mean": 0.017831667345866473,
+        "wins": 12,
+        "pf": 1.9117035772430993
+      },
+      "stress": {
+        "n": 19,
+        "mean": 0.009831667345866473,
+        "wins": 11,
+        "pf": 1.4357448651348603
+      }
+    }
+  },
+  "urls": [
+    "https://raw.githubusercontent.com/bryan-ortiz0/crypto-forecast-analysis/103e98e6b91f3340b466fc2dce141776efb44a0e/data/Bitstamp_ETHUSD_d.csv",
+    "https://raw.githubusercontent.com/moazim1993/PlotlyDataViz/main/Bitstamp_BTCUSD_d.csv"
+  ],
+  "limitations": "development only; final BTC candle excluded by future-window requirement except exit may touch partial final candle; no portfolio DD or uncertainty; source BTC main mutable; no CI; no paper fills"
+}
