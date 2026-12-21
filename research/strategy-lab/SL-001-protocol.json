@@ -1,0 +1,19 @@
+{
+  "id": "SL-001",
+  "registered": "2026-12-21T05:53:21Z",
+  "hypothesis": "BTC daily volume >=1.5 times prior 20-day median while absolute close-to-close return <=1% predicts positive next 3-day return versus flat-return-only controls",
+  "source": "Bitstamp BTC/USD daily OHLCV via rcaljouw/btc-price-history",
+  "entry": "next daily open proxy",
+  "exit": "third daily close, fixed horizon diagnostic only",
+  "costs": [
+    0.007,
+    0.015
+  ],
+  "development": "2021-2024",
+  "validation": "2025",
+  "holdout": "2026 untouched until independent review",
+  "minimum": 100,
+  "embargo_days": 4,
+  "comparison": "flat-return-only without volume threshold; nonoverlapping 4-day spacing; cash zero",
+  "decision": "exploratory only; no paper fills"
+}
