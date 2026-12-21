@@ -1,0 +1,22 @@
+{
+  "id": "SL-001B",
+  "registered": "2026-12-21",
+  "hypothesis": "SL-001 volume filter retains positive net return versus low-volume flat days with a conservative one-day publication delay and matched calendar-year controls",
+  "entry": "open two days after signal",
+  "exit": "close four days after signal",
+  "signal": "abs close return <=1%, volume >=1.5 prior 20 median",
+  "control": "same flat condition, volume below threshold",
+  "spacing": "5 days globally across both cohorts",
+  "periods": [
+    "2021-2024",
+    "2025"
+  ],
+  "holdout": "2026 untouched",
+  "costs": [
+    0.007,
+    0.015
+  ],
+  "minimum": 100,
+  "decision": "exploratory; no actual fills",
+  "uncertainty": "calendar-month cluster bootstrap of difference in means, 2000 replicates, fixed seed"
+}
