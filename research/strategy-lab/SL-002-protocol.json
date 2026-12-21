@@ -1,0 +1,17 @@
+{
+  "id": "SL-002",
+  "date": "2026-12-21",
+  "hypothesis": "After flat high-volume BTC days, a close above the setup day's high within the next two days improves net return per original setup versus immediate entry.",
+  "source": "public GitHub snapshot moazim1993/PlotlyDataViz Bitstamp_BTCUSD_d.csv; BTC USD daily proxy",
+  "setup": "abs daily return <=1%, BTC volume >=1.5 times prior 20-day median; all flat events spaced >=7 days",
+  "trigger": "first close above setup high in next two days; enter following open; otherwise zero",
+  "exit": "third close inclusive after entry, fixed time proxy",
+  "control": "immediate next open, third close; cash zero; flat low volume descriptive control",
+  "period": "2017-2021 through last complete available day; development only; 2026 untouched",
+  "costs": [
+    0.007,
+    0.015
+  ],
+  "minimum": 100,
+  "decision": "exploratory; no paper fills; no parameter tuning"
+}
