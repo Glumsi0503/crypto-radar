@@ -1,0 +1,17 @@
+{
+  "id": "SL-003",
+  "date": "2026-12-21",
+  "hypothesis": "ETH relative 7-day strength vs BTC of at least 3 percentage points, with ETH daily return between -1% and +1%, predicts positive 3-day ETH net return and beats flat ETH days without relative strength.",
+  "period": "2018-2025 development only; no 2026",
+  "entry": "next daily open proxy",
+  "exit": "third daily close; separate fixed-time proxy",
+  "spacing": "all flat eligible events spaced at least 5 days before classification",
+  "costs": [
+    0.007,
+    0.015
+  ],
+  "minimum": 100,
+  "control": "flat ETH days with relative strength below 3pp; cash zero; descriptive not matched",
+  "decision": "exploratory only; no paper fills; no tuning",
+  "sources": "public pinned GitHub Bitstamp ETH and BTC daily CSV snapshots"
+}
