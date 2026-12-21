@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'research/offensive_candidates.py'
       - 'market_data.py'
       - 'discovery.py'
       - 'signal_feed.py'
@@ -55,6 +56,10 @@ jobs:
         if: always()
         continue-on-error: true
         run: python derivatives.py
+      - name: Scan experimental E/F watchlist (no fills)
+        if: always() && github.ref == 'refs/heads/main'
+        run: |
+          if test -f /tmp/crypto_radar_fresh_market; then python -m unittest discover -s tests -p test_offensive_candidates.py -v && python research/offensive_candidates.py; else echo 'No fresh collection: skip experimental scan'; fi
       - name: Evaluate research-only paper strategy
         if: always()
         run: |
