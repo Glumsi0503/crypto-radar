@@ -1,0 +1,79 @@
+{
+  "source_blob": "16f56e00c2f5dabbda8aacb00b21f7c98fbf1fae",
+  "source_rows": 5604,
+  "results": {
+    "development": {
+      "signal": {
+        "n": 42,
+        "metrics": [
+          {
+            "cost": 0.007,
+            "mean": 0.005942967127252162,
+            "wins": 22,
+            "pf": 1.3523859984729978
+          },
+          {
+            "cost": 0.015,
+            "mean": -0.0020570328727478417,
+            "wins": 19,
+            "pf": 0.9018449957345652
+          }
+        ]
+      },
+      "control": {
+        "n": 250,
+        "metrics": [
+          {
+            "cost": 0.007,
+            "mean": -0.0039097377871397335,
+            "wins": 103,
+            "pf": 0.7921298279301923
+          },
+          {
+            "cost": 0.015,
+            "mean": -0.011909737787139739,
+            "wins": 87,
+            "pf": 0.49931416777145093
+          }
+        ]
+      }
+    },
+    "validation": {
+      "signal": {
+        "n": 10,
+        "metrics": [
+          {
+            "cost": 0.007,
+            "mean": 0.014444595258038187,
+            "wins": 7,
+            "pf": 2.349884440006851
+          },
+          {
+            "cost": 0.015,
+            "mean": 0.006444595258038184,
+            "wins": 6,
+            "pf": 1.4736489078081874
+          }
+        ]
+      },
+      "control": {
+        "n": 68,
+        "metrics": [
+          {
+            "cost": 0.007,
+            "mean": -0.0036488627199617735,
+            "wins": 32,
+            "pf": 0.7665316331623737
+          },
+          {
+            "cost": 0.015,
+            "mean": -0.01164886271996178,
+            "wins": 18,
+            "pf": 0.4394507763016258
+          }
+        ]
+      }
+    }
+  },
+  "limitations": "Daily fixed horizon proxy; no actual fills, no intraday exits, no EUR verification; independent spacing per cohort; not matched controls; holdout not analyzed."
+}
