@@ -13,6 +13,12 @@ def read(name):
 def age(stamp,now):
     return (now-dt.datetime.fromisoformat(stamp.replace("Z","+00:00"))).total_seconds()
 
+def fresh_derivative(row,now):
+    try:
+        return all(0<=age(row[k],now)<=1800 for k in ("funding_timestamp_utc","oi_timestamp_utc"))
+    except (KeyError,ValueError,TypeError):
+        return False
+
 def scan(report,derivatives,now):
     if not 0<=age(report["generated_at_utc"],now)<=2400:
         return [],"stale_source"
@@ -38,7 +44,7 @@ def scan(report,derivatives,now):
         rel=median(d["change_percent"] for d in valid.values())-median(d["change_percent"] for d in btc.values()) if len(btc)>=2 else None
         row={"id":sym+":"+t,"symbol":sym,"candle_start_utc":t,"detected_at_utc":now.isoformat(),"venues":sorted(valid),"reference_usdt":median(prices),"relative_strength_15m_pp":rel,"variants":["E"],"bitvavo_de_verified":False,"status":"WATCHLIST_NO_FILL"}
         der=ds.get(sym[:-4],{})
-        if rel is not None and rel>0 and (der.get("oi_change_4h_percent") or 0)>0 and (der.get("funding_rate_percent") or 0)<0:
+        if rel is not None and rel>0 and fresh_derivative(der,now) and (der.get("oi_change_4h_percent") or 0)>0 and (der.get("funding_rate_percent") or 0)<0:
             row["variants"].append("F")
             row["derivatives"]=der
         result.append(row)
@@ -49,4 +55,4 @@ if __name__=="__main__":
     try: derivatives=read("derivatives")
     except (OSError,ValueError): derivatives=None
     rows,status=scan(read("latest"),derivatives,now)
-    Path("research/experimental_candidates.json").write_text(json.dumps({"generated_at_utc":now.isoformat(),"status":status,"research_only":True,"candidates":rows,"no_fills":True},indent=2)+"\n")
+    Path("docs/experimental_candidates.json").write_text(json.dumps({"generated_at_utc":now.isoformat(),"status":status,"research_only":True,"candidates":rows,"no_fills":True},indent=2)+"\n")
