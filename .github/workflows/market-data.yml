@@ -37,7 +37,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: Verify OHLCV calculations
-        continue-on-error: true
+        id: verify
         run: python -m unittest discover -s tests -v
       - name: Discover additional liquid spot candidates
         continue-on-error: true
@@ -49,44 +49,44 @@ jobs:
           python market_data.py
           touch /tmp/crypto_radar_fresh_market
       - name: Enrich independent 1h and daily spot data plus fundamental diagnostics
-        if: always()
+        if: always() && steps.verify.outcome == 'success'
         continue-on-error: true
         run: python enrichment.py
       - name: Collect independent derivatives diagnostics
-        if: always()
+        if: always() && steps.verify.outcome == 'success'
         continue-on-error: true
         run: python derivatives.py
       - name: Scan experimental E/F watchlist (no fills)
-        if: always() && github.ref == 'refs/heads/main'
+        if: always() && steps.verify.outcome == 'success' && github.ref == 'refs/heads/main'
         run: |
           if test -f /tmp/crypto_radar_fresh_market; then python -m unittest discover -s tests -p test_offensive_candidates.py -v && python research/offensive_candidates.py; else echo 'No fresh collection: skip experimental scan'; fi
       - name: Evaluate research-only paper strategy
-        if: always()
+        if: always() && steps.verify.outcome == 'success'
         run: |
           if test -f /tmp/crypto_radar_fresh_market; then python strategy.py; else echo 'No fresh collection: skip paper evaluation'; fi
       - name: Build deduplicated research feed
-        if: always()
+        if: always() && steps.verify.outcome == 'success'
         run: |
           if test -f /tmp/crypto_radar_fresh_market; then python signal_feed.py; else echo 'No fresh OHLCV: skip feed'; fi
       - name: Evaluate five strategies conservatively
-        if: always()
+        if: always() && steps.verify.outcome == 'success'
         run: |
           if test -f /tmp/crypto_radar_fresh_market; then python five_method_audit.py; else echo 'No fresh OHLCV: skip audit'; fi
       - name: Build time-checked radar reader inbox
-        if: always()
+        if: always() && steps.verify.outcome == 'success'
         run: |
           if test -f /tmp/crypto_radar_fresh_market; then python radar_inbox.py; else echo 'No fresh spot: skip reader inbox'; fi
       - name: Evaluate timestamped paper outcomes
-        if: always()
+        if: always() && steps.verify.outcome == 'success'
         run: |
           if test -f /tmp/crypto_radar_fresh_market; then python observed_outcomes.py; else echo 'No fresh market: skip outcomes'; fi
       - name: Record candidate funnel diagnostics
-        if: always()
+        if: always() && steps.verify.outcome == 'success'
         continue-on-error: true
         run: python radar_diagnostics.py
       - name: Audit report freshness and quality
-        if: always()
+        if: always() && steps.verify.outcome == 'success'
         run: python healthcheck.py
       - name: Publish validated research reports (conflict-safe)
-        if: always() && github.ref == 'refs/heads/main'
+        if: always() && steps.verify.outcome == 'success' && github.ref == 'refs/heads/main'
         run: python publish_reports.py
