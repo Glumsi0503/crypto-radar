@@ -78,6 +78,7 @@ def build(report, history, now):
                 groups.setdefault(d["candle_start_utc"],[]).append((venue,d))
         for candle,group in groups.items():
             if (symbol,candle) in existing:continue
+            if len({v for v,_ in group})<2:continue
             prices=[d["spot_close_usdt"] for _,d in group]
             if min(prices)<=0 or max(prices)/min(prices)>1.01:continue
             research.append({"symbol":symbol,"candle_start_utc":candle,
