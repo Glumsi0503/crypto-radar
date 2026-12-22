@@ -19,6 +19,17 @@ class MarketDataTest(unittest.TestCase):
         result=evaluate(fixture(),int(time.time()*1000))
         self.assertTrue(result["valid"])
         self.assertTrue(result["pattern_met"])
+    def test_nonfinite_prices_rejected(self):
+        # Synthetic OHLCV fixture, fixed clock; never market data.
+        now = 1800000000000
+        for field in ("open", "close"):
+            for value in (float("nan"), float("inf"), float("-inf")):
+                with self.subTest(field=field, value=value):
+                    bars = [{"ts": now-(21-i)*CANDLE_MS, "open": 100.0,
+                             "close": 100.0, "volume": 1000.0, "confirmed": True}
+                            for i in range(21)]
+                    bars[-1][field] = value
+                    self.assertEqual(evaluate(bars, now), {"valid": False, "reason": "invalid_ohlcv"})
     def test_missing_volume(self):
         result=evaluate(fixture(multiple=2),int(time.time()*1000))
         self.assertFalse(result["pattern_met"])
