@@ -1,0 +1,14 @@
+{
+  "id": "SL-005",
+  "hypothesis": "SL-004 SMA100 filter improves net return per original flat-day signal versus unfiltered baseline on 2022–2025 unseen-to-SL-004 data, including bear market; historical development only because prior SL-001 examined this period",
+  "rule": "abs(close/open-1)<=.01; SMA100 inclusive; next UTC open proxy, exit open 3 days later; 96h signal spacing across all signals; cash for below SMA; no optimization",
+  "period": "2022–2025; 2026 excluded; yearly breakdown; 96h purge at year boundaries",
+  "costs": [
+    0.007,
+    0.015
+  ],
+  "minimum": 100,
+  "criterion": "positive net per original signal and better than baseline under both costs, PF>1.5; no promotion without independent holdout and full simulation",
+  "source": "rcaljouw/btc-price-history data/btc-usd-daily.csv",
+  "uncertainty": "quarter cluster bootstrap paired differences; exploratory"
+}
