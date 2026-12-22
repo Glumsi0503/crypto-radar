@@ -1,0 +1,17 @@
+{
+  "id": "SL-009",
+  "utc": "2026-12-22T21:36:11Z",
+  "hypothesis": "Excluding compression from SL-006 improves net return per original candidate versus all candidates, including stress; exploratory inverse filter, not independent validation.",
+  "source": "SL-006-result.json",
+  "trigger": "Existing positive 6h momentum; trade only if 24h range >2%; no trade otherwise",
+  "exit": "Existing next-hour open and 72h time exit proxy; no intrabar claims",
+  "costs": [
+    0.007,
+    0.015
+  ],
+  "minTrades": 100,
+  "criteria": "positive net, PF>1.5, better than all and cash at both costs; quarterly cluster bootstrap 95% interval of paired difference above zero; no promotion without untouched holdout",
+  "invalid": "missing or nonfinite event, spacing <96h; abort",
+  "comparison": "same original events, skipped return zero",
+  "tests": 1
+}
