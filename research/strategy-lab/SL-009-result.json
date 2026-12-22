@@ -1,0 +1,52 @@
+{
+  "source_blob": "9202c1ac829e17b611ceaf8788c04386450862eb",
+  "protocol_commit": "dc300c9385e2d1508547dff1679c73cfa4fddbaa",
+  "metrics": [
+    {
+      "cost": 0.007,
+      "all": {
+        "n": 257,
+        "mean": -0.0003324683399840476,
+        "perCandidate": -0.0003324683399840476,
+        "pf": 0.985817451399586,
+        "win": 0.4669260700389105
+      },
+      "inverse": {
+        "n": 228,
+        "mean": 0.0017579788147917962,
+        "perCandidate": 0.0015596076644845507,
+        "pf": 1.0758712515232332,
+        "win": 0.4780701754385965
+      },
+      "quarters": 12,
+      "ci": [
+        0.0003629080912093463,
+        0.0037996545624215433
+      ]
+    },
+    {
+      "cost": 0.015,
+      "all": {
+        "n": 257,
+        "mean": -0.008332468339984038,
+        "perCandidate": -0.008332468339984038,
+        "pf": 0.7024859020676493,
+        "win": 0.3968871595330739
+      },
+      "inverse": {
+        "n": 228,
+        "mean": -0.006242021185208154,
+        "perCandidate": -0.005537668600106845,
+        "pf": 0.7742774792258396,
+        "win": 0.41228070175438597
+      },
+      "quarters": 12,
+      "ci": [
+        0.0009541830731255556,
+        0.005273794346978912
+      ]
+    }
+  ],
+  "code": "function analyze(events){if(events.some((e,i)=>!Number.isFinite(e.gross)||typeof e.signal!==\"boolean\"||!Number.isFinite(Date.parse(e.t))||(i&&Date.parse(e.t)-Date.parse(events[i-1].t)<96*3600000)))throw Error(\"invalid events\");let seed=902;let rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);return [.007,.015].map(cost=>{let metric=es=>{let a=es.map(e=>e.gross-cost),sum=a.reduce((s,x)=>s+x,0);return {n:a.length,mean:sum/a.length,perCandidate:sum/events.length,pf:a.filter(x=>x>0).reduce((s,x)=>s+x,0)/-a.filter(x=>x<0).reduce((s,x)=>s+x,0),win:a.filter(x=>x>0).length/a.length}};let q={};for(let e of events){let t=new Date(e.t),k=t.getUTCFullYear()+\"Q\"+Math.floor(t.getUTCMonth()/3);let a=q[k]??=[0,0];a[0]++;a[1]+=e.signal?cost-e.gross:0}let rows=Object.values(q),b=[];for(let i=0;i<10000;i++){let n=0,s=0;for(let j=0;j<rows.length;j++){let a=rows[Math.floor(rand()*rows.length)];n+=a[0];s+=a[1]}b.push(s/n)}b.sort((a,b)=>a-b);return {cost,all:metric(events),inverse:metric(events.filter(e=>!e.signal)),quarters:rows.length,ci:[b[250],b[9750]]}})}",
+  "status": "reject standalone; exploratory reused data"
+}
