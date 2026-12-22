@@ -2,6 +2,7 @@
 """Public spot-market OHLCV diagnostics; NEVER an order or trading signal."""
 import datetime as dt
 import json
+import math
 import time
 import urllib.request
 from pathlib import Path
@@ -55,7 +56,7 @@ def evaluate(bars, now_ms):
     last=sample[-1]
     if now_ms-(last["ts"]+CANDLE_MS)>CANDLE_MS*2:
         return {"valid":False,"reason":"stale_candle"}
-    if any(b["open"]<=0 or b["close"]<=0 or b["volume"]<0 or not (float("-inf") < b["volume"] < float("inf")) for b in sample):
+    if any(not math.isfinite(b["open"]) or not math.isfinite(b["close"]) or b["open"]<=0 or b["close"]<=0 or b["volume"]<0 or not (float("-inf") < b["volume"] < float("inf")) for b in sample):
         return {"valid":False,"reason":"invalid_ohlcv"}
     base=sum(b["volume"] for b in sample[:-1])/20
     if base<=0:return {"valid":False,"reason":"zero_baseline_volume"}
