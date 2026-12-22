@@ -1,0 +1,9 @@
+{
+  "id": "SL-004",
+  "hypothesis": "BTC flat-day volume signals have higher 72h proxy net returns when close exceeds trailing 100-day SMA; compare below SMA and flat-day controls within regime.",
+  "period": "2017-2021-12-17 development only",
+  "signal": "abs(close/open-1)<=.01; BTC volume >=1.5 prior 20 median; verify volume units; use USD-independent BTC volume reconstructed from USD/close if inconsistent? Instead avoid volume entirely: flat-day regime test only.",
+  "final_rule": "flat day abs(close/open-1)<=.01; regime close>100-day SMA inclusive; entry next day open proxy; exit open 3 days later; chronological 4-day spacing across all flat signals; compare above/below, cash and all flat signals; costs .007/.015; min 100 per regime for robust candidate; no holdout or promotion",
+  "uncertainty": "calendar quarter cluster bootstrap, exploratory",
+  "invalid": "missing or invalid OHLC, gaps, incomplete last day"
+}
