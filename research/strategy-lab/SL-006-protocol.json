@@ -1,0 +1,18 @@
+{
+  "id": "SL-006",
+  "date": "2026-12-22",
+  "hypothesis": "BTC 24h range <=2% and positive 6h return predicts higher next 72h net return than positive 6h return alone",
+  "source": "hamzahanif5595/BitcoinHourlyDatasetOHCLV Bitstamp_BTCUSD_1h (2).csv",
+  "entry": "next hour open proxy",
+  "exit": "fixed 72h open proxy, separately registered simplified exit",
+  "spacingHours": 96,
+  "costs": [
+    0.007,
+    0.015
+  ],
+  "minimumTrades": 100,
+  "period": "all available before 2021-04-02, development only",
+  "control": "positive 6h return, same spaced candidate timestamps; skipped entries zero",
+  "decision": "exploratory only; no release without independent validation and full RRS simulation",
+  "invalid": "missing or invalid OHLC or nonconsecutive hours"
+}
