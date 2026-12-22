@@ -1,0 +1,25 @@
+{
+  "id": "S1-risk-sensitivity-01",
+  "date": "2026-12-22",
+  "hypothesis": "At identical nominal exposure and account risk, leverage changes margin but not pre-liquidation P&L under identical costs.",
+  "equity": 1000,
+  "risk": 0.005,
+  "stops": [
+    0.006,
+    0.01,
+    0.015
+  ],
+  "costs": [
+    0.007,
+    0.015
+  ],
+  "leverages": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "exit": "50% at net 1R per unit, remainder net 2R per unit or net break-even; no market simulation",
+  "status": "hypothetical algebra only; funding and venue rules unverified",
+  "selection": "all 24 combinations; reject leverage as independent source of return under assumptions"
+}
