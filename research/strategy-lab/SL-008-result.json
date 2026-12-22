@@ -1,0 +1,97 @@
+{
+  "source_blob": "9202c1ac829e17b611ceaf8788c04386450862eb",
+  "protocol_commit": "4a359edc4902dd48f830d011fcfdef27642c1c8d",
+  "total": 257,
+  "quarters": [
+    [
+      "2018Q2",
+      [
+        1,
+        1,
+        11,
+        2
+      ]
+    ],
+    [
+      "2018Q4",
+      [
+        9,
+        2,
+        14,
+        6
+      ]
+    ],
+    [
+      "2019Q1",
+      [
+        5,
+        1,
+        17,
+        3
+      ]
+    ],
+    [
+      "2019Q2",
+      [
+        1,
+        0,
+        21,
+        9
+      ]
+    ],
+    [
+      "2019Q4",
+      [
+        3,
+        0,
+        19,
+        8
+      ]
+    ],
+    [
+      "2020Q1",
+      [
+        3,
+        2,
+        20,
+        8
+      ]
+    ],
+    [
+      "2020Q2",
+      [
+        1,
+        0,
+        21,
+        7
+      ]
+    ],
+    [
+      "2020Q3",
+      [
+        4,
+        0,
+        18,
+        1
+      ]
+    ],
+    [
+      "2020Q4",
+      [
+        2,
+        0,
+        21,
+        8
+      ]
+    ]
+  ],
+  "matchedCompression": 29,
+  "matchedControl": 162,
+  "difference": -0.10794840072089991,
+  "ci": [
+    -0.25396825396825395,
+    0.0730009069018357
+  ],
+  "excludedQuarters": 3,
+  "code": "function analyze(events){let q={};for(const e of events){let d=new Date(e.t),k=d.getUTCFullYear()+\"Q\"+(1+Math.floor(d.getUTCMonth()/3));let a=q[k]??=[0,0,0,0];let i=e.signal?0:2;a[i]++;a[i+1]+=Math.abs(e.gross)>=.05?1:0;}let rows=Object.entries(q).filter(([k,a])=>a[0]&&a[2]);let diff=rs=>rs.reduce((s,[k,a])=>s+a[1]-a[0]*a[3]/a[2],0)/rs.reduce((s,[k,a])=>s+a[0],0);let seed=831;let rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);let b=Array.from({length:10000},()=>diff(rows.map(()=>rows[Math.floor(rand()*rows.length)]))).sort((a,b)=>a-b);return {total:events.length,quarters:rows,matchedCompression:rows.reduce((s,[k,a])=>s+a[0],0),matchedControl:rows.reduce((s,[k,a])=>s+a[2],0),difference:diff(rows),ci:[b[250],b[9750]],excludedQuarters:Object.keys(q).length-rows.length};}"
+}
