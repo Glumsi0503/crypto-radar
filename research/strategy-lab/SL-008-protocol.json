@@ -1,0 +1,11 @@
+{
+  "id": "SL-008",
+  "date": "2026-12-22",
+  "hypothesis": "SL-006 compression events have lower probability of terminal absolute 72h return >=5% than noncompression events even after calendar-quarter stratification",
+  "direction": "negative",
+  "source_blob": "9202c1ac829e17b611ceaf8788c04386450862eb",
+  "method": "quarter-stratified risk difference weighted by compression event count; resample quarters 10000 times seed 831; only quarters with both groups; no threshold tuning",
+  "minimum": 100,
+  "decision": "exploratory only; no trading simulation or release",
+  "limitations": "same development events as SL-007; terminal return not intrawindow excursion; retrospective follow-up, not independent confirmation"
+}
