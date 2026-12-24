@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T11:35:19.491464+00:00",
+  "generated_at_utc": "2026-12-24T11:38:24.586801+00:00",
   "source_urls": {
     "markets": "https://api.bitvavo.com/v2/markets",
     "assets": "https://api.bitvavo.com/v2/assets"
@@ -12,9 +12,9 @@
   "universe_source": "Public Bitvavo EUR market metadata, not German account entitlements",
   "counts": {
     "eur_markets": 414,
-    "public_trading_eur_markets": 410,
+    "public_trading_eur_markets": 411,
     "core_radar_coins": 50,
-    "core_radar_with_public_trading_eur_market": 47
+    "core_radar_with_public_trading_eur_market": 48
   },
   "core_radar_public_trading_symbols": [
     "AAVE",
@@ -63,12 +63,12 @@
     "WIF",
     "XLM",
     "XRP",
+    "ZEC",
     "ZORA"
   ],
   "core_radar_not_publicly_trading_symbols": [
     "STORJ",
-    "TON",
-    "ZEC"
+    "TON"
   ],
   "markets": [
     {
@@ -2475,7 +2475,7 @@
       "symbol": "ZEC",
       "name": "Zcash",
       "market": "ZEC-EUR",
-      "public_market_status": "halted"
+      "public_market_status": "trading"
     },
     {
       "symbol": "ZEN",
