@@ -1,19 +1,59 @@
 {
-  "generated_at_utc": "2026-12-27T01:54:59.961179+00:00",
-  "latest_generated_at_utc": "2026-12-27T01:54:02+00:00",
+  "generated_at_utc": "2026-12-27T08:44:34.402419+00:00",
+  "latest_generated_at_utc": "2026-12-27T08:43:36+00:00",
   "latest_age_minutes": 0.97,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
     "checks": 150,
     "valid": 137,
-    "volume_1_8x": 6,
+    "volume_1_8x": 50,
+    "gain_1_5": 4,
+    "single_venue_early": 3,
     "invalid": 13,
     "invalid_ValueError": 6,
-    "invalid_HTTPError": 7
+    "invalid_HTTPError": 7,
+    "two_venue_early": 1
   },
-  "single_venue_watchlist": [],
-  "single_venue_watchlist_total": 0,
+  "single_venue_watchlist": [
+    {
+      "symbol": "UNIUSDT",
+      "venue": "okx",
+      "candle_start_utc": "2026-12-27T08:15:00+00:00",
+      "gain_percent": 2.11283,
+      "volume_multiplier": 7.2916,
+      "quote_volume_usdt": 414229.89,
+      "reference_price_usdt": 4.688,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "UNIUSDT",
+      "venue": "bitget",
+      "candle_start_utc": "2026-12-27T08:15:00+00:00",
+      "gain_percent": 2.22222,
+      "volume_multiplier": 5.2968,
+      "quote_volume_usdt": 25105.61,
+      "reference_price_usdt": 4.692,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    },
+    {
+      "symbol": "UNIUSDT",
+      "venue": "gate",
+      "candle_start_utc": "2026-12-27T08:15:00+00:00",
+      "gain_percent": 2.11329,
+      "volume_multiplier": 2.9537,
+      "quote_volume_usdt": 117884.38,
+      "reference_price_usdt": 4.687,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    }
+  ],
+  "single_venue_watchlist_total": 3,
   "discovery_status": "no_correlated_candidates",
   "discovery_diagnostics": {
     "gate_shortlist": 10,
@@ -29,8 +69,8 @@
     "gate",
     "okx"
   ],
-  "feed_current_candidates": 0,
-  "feed_recent_events_3h": 0,
+  "feed_current_candidates": 1,
+  "feed_recent_events_3h": 1,
   "trade_ready": false,
   "auto_push_connected": false,
   "note": "Diagnostic counts only. No independent live validation, fills or trading signals."
