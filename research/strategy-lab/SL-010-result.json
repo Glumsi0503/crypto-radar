@@ -1,0 +1,188 @@
+{
+  "source_blob": "9202c1ac829e17b611ceaf8788c04386450862eb",
+  "protocol_commit": "6607ac2708ac861423237678f5c80fd1ab7c914b",
+  "metrics": [
+    {
+      "year": "2018",
+      "n": 57,
+      "metrics": [
+        {
+          "cost": 0.007,
+          "baseline": {
+            "n": 57,
+            "mean": -0.019368929702679102,
+            "perCandidate": -0.019368929702679102,
+            "pf": 0.39184538114141376
+          },
+          "inverse": {
+            "n": 47,
+            "mean": -0.016415403229114275,
+            "perCandidate": -0.013535507925760894,
+            "pf": 0.4655053393855577
+          }
+        },
+        {
+          "cost": 0.015,
+          "baseline": {
+            "n": 57,
+            "mean": -0.0273689297026791,
+            "perCandidate": -0.0273689297026791,
+            "pf": 0.257771939827697
+          },
+          "inverse": {
+            "n": 47,
+            "mean": -0.024415403229114264,
+            "perCandidate": -0.02013199915383106,
+            "pf": 0.3111719603319895
+          }
+        }
+      ]
+    },
+    {
+      "year": "2019",
+      "n": 88,
+      "metrics": [
+        {
+          "cost": 0.007,
+          "baseline": {
+            "n": 88,
+            "mean": 0.003435300573628705,
+            "perCandidate": 0.003435300573628705,
+            "pf": 1.1671963300094943
+          },
+          "inverse": {
+            "n": 79,
+            "mean": 0.003992771779668625,
+            "perCandidate": 0.0035844201203843336,
+            "pf": 1.1856716885358303
+          }
+        },
+        {
+          "cost": 0.015,
+          "baseline": {
+            "n": 88,
+            "mean": -0.004564699426371299,
+            "perCandidate": -0.004564699426371299,
+            "pf": 0.8215400966787856
+          },
+          "inverse": {
+            "n": 79,
+            "mean": -0.004007228220331377,
+            "perCandidate": -0.0035973980614338497,
+            "pf": 0.8494436398419786
+          }
+        }
+      ]
+    },
+    {
+      "year": "2020",
+      "n": 90,
+      "metrics": [
+        {
+          "cost": 0.007,
+          "baseline": {
+            "n": 90,
+            "mean": 0.002470641742198502,
+            "perCandidate": 0.002470641742198502,
+            "pf": 1.1184890375028747
+          },
+          "inverse": {
+            "n": 80,
+            "mean": 0.004537421606843321,
+            "perCandidate": 0.004033263650527396,
+            "pf": 1.2246200990448262
+          }
+        },
+        {
+          "cost": 0.015,
+          "baseline": {
+            "n": 90,
+            "mean": -0.0055293582578015005,
+            "perCandidate": -0.0055293582578015005,
+            "pf": 0.7794675033166695
+          },
+          "inverse": {
+            "n": 80,
+            "mean": -0.003462578393156686,
+            "perCandidate": -0.0030778474605837208,
+            "pf": 0.85779125437957
+          }
+        }
+      ]
+    },
+    {
+      "year": "2021",
+      "n": 22,
+      "metrics": [
+        {
+          "cost": 0.007,
+          "baseline": {
+            "n": 22,
+            "mean": 0.022450928290891535,
+            "perCandidate": 0.022450928290891535,
+            "pf": 1.941636119562385
+          },
+          "inverse": {
+            "n": 22,
+            "mean": 0.022450928290891535,
+            "perCandidate": 0.022450928290891535,
+            "pf": 1.941636119562385
+          }
+        },
+        {
+          "cost": 0.015,
+          "baseline": {
+            "n": 22,
+            "mean": 0.01445092829089153,
+            "perCandidate": 0.01445092829089153,
+            "pf": 1.5401901539461524
+          },
+          "inverse": {
+            "n": 22,
+            "mean": 0.01445092829089153,
+            "perCandidate": 0.01445092829089153,
+            "pf": 1.5401901539461524
+          }
+        }
+      ]
+    },
+    {
+      "year": "all",
+      "n": 257,
+      "metrics": [
+        {
+          "cost": 0.007,
+          "baseline": {
+            "n": 257,
+            "mean": -0.0003324683399840476,
+            "perCandidate": -0.0003324683399840476,
+            "pf": 0.985817451399586
+          },
+          "inverse": {
+            "n": 228,
+            "mean": 0.0017579788147917962,
+            "perCandidate": 0.0015596076644845507,
+            "pf": 1.0758712515232332
+          }
+        },
+        {
+          "cost": 0.015,
+          "baseline": {
+            "n": 257,
+            "mean": -0.008332468339984038,
+            "perCandidate": -0.008332468339984038,
+            "pf": 0.7024859020676493
+          },
+          "inverse": {
+            "n": 228,
+            "mean": -0.006242021185208154,
+            "perCandidate": -0.005537668600106845,
+            "pf": 0.7742774792258396
+          }
+        }
+      ]
+    }
+  ],
+  "code": "function analyze(es){if(es.some((e,i)=>!Number.isFinite(e.gross)||!Number.isFinite(Date.parse(e.t))||typeof e.signal!==\"boolean\"||(i&&Date.parse(e.t)-Date.parse(es[i-1].t)<96*3600000)))throw Error(\"invalid\");const groups={all:es};for(const e of es)(groups[e.t.slice(0,4)]??=[]).push(e);return Object.entries(groups).map(([year,a])=>({year,n:a.length,metrics:[.007,.015].map(cost=>{const calc=b=>{const x=b.map(e=>e.gross-cost),s=x.reduce((s,v)=>s+v,0),loss=-x.filter(v=>v<0).reduce((s,v)=>s+v,0);return {n:b.length,mean:s/b.length,perCandidate:s/a.length,pf:loss?x.filter(v=>v>0).reduce((s,v)=>s+v,0)/loss:null}};return {cost,baseline:calc(a),inverse:calc(a.filter(e=>!e.signal))}})}))}",
+  "status": "reject standalone; reused development data; no fills, no independent uncertainty estimate"
+}
