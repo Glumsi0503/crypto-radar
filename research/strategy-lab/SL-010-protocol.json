@@ -1,0 +1,20 @@
+{
+  "id": "SL-010",
+  "utc": "2026-12-29T01:36:10Z",
+  "hypothesis": "SL-009 inverse compression filter has positive net expectancy in every calendar year with at least 20 trades at both costs; failure indicates temporal instability, not independent validation",
+  "source": "SL-006-result.json",
+  "source_blob": "9202c1ac829e17b611ceaf8788c04386450862eb",
+  "trigger": "positive 6h momentum, 24h range >2%; existing 96h spaced events",
+  "exit": "existing next-hour open to 72h open proxy",
+  "costs": [
+    0.007,
+    0.015
+  ],
+  "control": "all original events, skipped zero, cash zero",
+  "minimum": 100,
+  "year_minimum": 20,
+  "criteria": "positive in every eligible year, overall PF>1.5 both costs; no promotion on reused data",
+  "invalid": "nonfinite gross or timestamp, spacing below 96h",
+  "tests": 1,
+  "scope": "development diagnostic only; no equity simulation or paper fills"
+}
