@@ -1,57 +1,27 @@
 {
-  "generated_at_utc": "2026-12-30T23:33:09.180794+00:00",
-  "latest_generated_at_utc": "2026-12-30T23:32:15+00:00",
-  "latest_age_minutes": 0.9,
+  "generated_at_utc": "2026-12-31T03:53:35.971987+00:00",
+  "latest_generated_at_utc": "2026-12-31T03:52:38+00:00",
+  "latest_age_minutes": 0.97,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
-    "checks": 153,
-    "valid": 139,
-    "volume_1_8x": 10,
-    "invalid": 14,
-    "invalid_ValueError": 7,
+    "checks": 150,
+    "valid": 137,
+    "invalid": 13,
+    "invalid_ValueError": 6,
     "invalid_HTTPError": 7,
-    "gain_1_5": 3
+    "volume_1_8x": 2
   },
   "single_venue_watchlist": [],
   "single_venue_watchlist_total": 0,
-  "discovery_status": "ok",
+  "discovery_status": "no_correlated_candidates",
   "discovery_diagnostics": {
-    "gate_shortlist": 25,
-    "ticker_correlated": 8,
+    "gate_shortlist": 26,
+    "ticker_correlated": 0,
     "okx_bitget_pairs": 0,
-    "candle_checked": 8,
-    "candle_rejected": [
-      {
-        "symbol": "STRKUSDT",
-        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "BTWUSDT",
-        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "GENUSDT",
-        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "HOMEUSDT",
-        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "CCUSDT",
-        "reason": "ValueError: gate:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "BNBUSDT",
-        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
-      },
-      {
-        "symbol": "XAUTUSDT",
-        "reason": "ValueError: bitget:insufficient_closed_15m_quote_volume"
-      }
-    ],
-    "validated": 1
+    "candle_checked": 0,
+    "candle_rejected": [],
+    "validated": 0
   },
   "discovery_venue_fetch_errors": {},
   "discovery_venues_reached": [
