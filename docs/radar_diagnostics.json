@@ -1,22 +1,35 @@
 {
-  "generated_at_utc": "2027-01-01T16:05:35.246720+00:00",
-  "latest_generated_at_utc": "2027-01-01T16:04:33+00:00",
-  "latest_age_minutes": 1.04,
+  "generated_at_utc": "2027-01-01T22:14:21.562979+00:00",
+  "latest_generated_at_utc": "2027-01-01T22:13:22+00:00",
+  "latest_age_minutes": 0.99,
   "source_classification": "CURRENT_RESEARCH",
   "research_only": true,
   "counts": {
     "checks": 150,
     "valid": 137,
-    "volume_1_8x": 14,
+    "volume_1_8x": 31,
     "invalid": 13,
     "invalid_ValueError": 6,
     "invalid_HTTPError": 7
   },
-  "single_venue_watchlist": [],
-  "single_venue_watchlist_total": 0,
+  "single_venue_watchlist": [
+    {
+      "symbol": "INJUSDT",
+      "venue": "gate",
+      "candle_start_utc": "2027-01-01T21:45:00+00:00",
+      "gain_percent": 1.05068,
+      "volume_multiplier": 1.608,
+      "quote_volume_usdt": 53980.0,
+      "reference_price_usdt": 4.905,
+      "two_venue_confirmed": false,
+      "classification": "UNCONFIRMED_SINGLE_VENUE_RESEARCH",
+      "not_a_buy_signal": true
+    }
+  ],
+  "single_venue_watchlist_total": 1,
   "discovery_status": "no_correlated_candidates",
   "discovery_diagnostics": {
-    "gate_shortlist": 18,
+    "gate_shortlist": 14,
     "ticker_correlated": 0,
     "okx_bitget_pairs": 0,
     "candle_checked": 0,
